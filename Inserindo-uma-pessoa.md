@@ -18,3 +18,19 @@ Payload:
   }
 }
 ```
+
+Retorno:
+
+> Status code: 201
+
+```Javascript
+{
+   "success":true,
+   "data":{
+      "SocialAPI":{
+         "pf_id":"aabbccdd",
+         "timestamp":123456
+      }
+   }
+}
+```
