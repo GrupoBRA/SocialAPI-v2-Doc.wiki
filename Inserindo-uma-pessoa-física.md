@@ -36,4 +36,6 @@ Retorno:
 }
 ```
 
+***
+
 Issue de referência: https://github.com/BRAConsultoria/SocialAPI-v2/issues/2
