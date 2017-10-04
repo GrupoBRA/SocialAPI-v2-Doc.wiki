@@ -1,4 +1,4 @@
-### Endpoint: /v1/pessoa-fisica/perfil/{pd_id}/
+### Endpoint: /v1/pessoa-fisica/perfil/{pf_id}/
 
 > Método: GET
 
