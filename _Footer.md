@@ -1,1 +1,1 @@
-Referência: https://github.com/BRAConsultoria/SocialAPI-v2/issues/6
+Repositório: https://github.com/BRAConsultoria/SocialAPI-v2/
