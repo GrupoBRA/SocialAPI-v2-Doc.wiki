@@ -1,0 +1,1 @@
+Referência: https://github.com/BRAConsultoria/SocialAPI-v2/issues/6
