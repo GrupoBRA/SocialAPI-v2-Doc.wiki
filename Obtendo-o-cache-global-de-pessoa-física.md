@@ -1,5 +1,7 @@
 ### Endpoint: /v1/pessoa-fisica/search/cache-results/
 
+O endpoint "cache-results" retorna os últimos cadastros pesquisados considerando a chave **{oid}** do usuário em sessão. 
+
 > Método: GET
 
 Retorno:
