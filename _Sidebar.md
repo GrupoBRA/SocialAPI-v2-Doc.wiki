@@ -1,5 +1,5 @@
 ### Pessoa física
-* [Pesquisando uma pessoa pelo CPF](#)
+* [Pesquisando pelo CPF](#)
 * [Obtendo o cache global](#)
 * [Obtendo o cache individual](#)
 * [Inserindo uma pessoa](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Inserindo-uma-pessoa-f%C3%ADsica)
