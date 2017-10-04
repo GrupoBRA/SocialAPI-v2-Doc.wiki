@@ -2,6 +2,8 @@
 
 Payload:
 
+> Método: POST
+
 ```Javascript
 {
   "nome": "Vinicius Pozzebon",
