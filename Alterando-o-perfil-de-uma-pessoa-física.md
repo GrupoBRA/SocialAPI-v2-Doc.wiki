@@ -9,7 +9,7 @@ Payload:
    "nome":"Novo nome da pessoa",
    "nome_social":"Novo nome social",
    "nascimento":"2001-01-01",
-   "sexo":"M|F|O",
+   "sexo":"M",
    "escol_meta":"hash",
    "est_civil_meta":"hash",
    "device":{
