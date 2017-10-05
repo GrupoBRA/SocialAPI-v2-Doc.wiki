@@ -1,3 +1,11 @@
+# Obtendo fotos de uma pessoa
+
+### Endpoint: /v1/pessoa-fisica/foto/{pf_id}/
+
+> Método: GET
+
+
+
 **Modelo de funcionamento**
 
 Estes endpoints consideram que [você já fez o upload](https://github.com/BRAConsultoria/StorageAPI-Doc/wiki/Manipulando-documentos#upload-com-promise) da imagem para StorageAPI e recebeu a chave pública {file_id} que identifica o arquivo de imagem enviado. 
@@ -17,7 +25,14 @@ Payload:
 ```Javascript
 {
    "pf_id":"{pf_id}",
-   "file_id":"{file_id}"
+   "file_id":"{file_id}",
+   "device":{
+      "id":"7df0723b4c86ab59711ea26c66642c47",
+      "log":{
+         "lat":"-7.9839111",
+         "lon":"-34.8387671"
+      }
+   }
 }
 ```
 # Removendo uma foto
@@ -30,6 +45,13 @@ Payload:
 
 ```Javascript
 {
-   "file_id":"{file_id}"
+   "file_id":"{file_id}",
+   "device":{
+      "id":"7df0723b4c86ab59711ea26c66642c47",
+      "log":{
+         "lat":"-7.9839111",
+         "lon":"-34.8387671"
+      }
+   }
 }
 ```
