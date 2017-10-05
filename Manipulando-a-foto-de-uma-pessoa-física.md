@@ -72,6 +72,25 @@ Payload:
    }
 }
 ```
+# Alterando uma foto
+
+### Endpoint: /v1/pessoa-fisica/foto/{pf_id}/{file_id}/
+
+> Método: PATCH
+
+```Javascript
+{
+   "privacy":"[public|private]",
+   "device":{
+      "id":"7df0723b4c86ab59711ea26c66642c47",
+      "log":{
+         "lat":"-7.9839111",
+         "lon":"-34.8387671"
+      }
+   }
+}
+```
+
 # Removendo uma foto
 
 ### Endpoint: /v1/pessoa-fisica/foto/{pf_id}/
