@@ -20,3 +20,16 @@ Payload:
    "file_id":"{file_id}"
 }
 ```
+# Removendo uma foto
+
+### Endpoint: /v1/pessoa-fisica/foto/{pf_id}/
+
+> Método: DELETE
+
+Payload:
+
+```Javascript
+{
+   "file_id":"{file_id}"
+}
+```
