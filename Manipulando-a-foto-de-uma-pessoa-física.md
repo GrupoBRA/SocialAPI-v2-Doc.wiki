@@ -4,7 +4,41 @@
 
 > Método: GET
 
+Retorno:
 
+```Javascript
+{
+   "success":true,
+   "data":{
+      "SocialAPI":{
+         "public":[
+            {
+               "file_id":"{file_id}",
+               "foto":"url-foto.jpg",
+               "author":{
+                  "oid":"{oid}",
+                  "uupfid":"{uupfid}",
+                  "nome":"Vinicius Pozzebon",
+                  "timestamp":"{data_hora}"
+               }
+            }
+         ],
+         "private":[
+            {
+               "file_id":"{file_id}",
+               "foto":"url-foto.jpg",
+               "author":{
+                  "oid":"{oid}",
+                  "uupfid":"{uupfid}",
+                  "nome":"Vinicius Pozzebon",
+                  "timestamp":123123123
+               }
+            }
+         ]
+      }
+   }
+}
+```
 
 **Modelo de funcionamento**
 
