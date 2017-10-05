@@ -8,7 +8,7 @@ Com a chave pública em mãos, prossiga com as requisições abaixo.
 
 # Inserindo uma foto
 
-### Endpoint: /v1/pessoa-fisica/foto/inserir/
+### Endpoint: /v1/pessoa-fisica/foto/
 
 > Método: POST
 
