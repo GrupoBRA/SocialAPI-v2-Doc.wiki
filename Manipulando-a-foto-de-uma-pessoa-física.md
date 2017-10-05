@@ -40,6 +40,8 @@ Retorno:
 }
 ```
 
+# Modificando
+
 **Modelo de funcionamento**
 
 Estes endpoints consideram que [você já fez o upload](https://github.com/BRAConsultoria/StorageAPI-Doc/wiki/Manipulando-documentos#upload-com-promise) da imagem para StorageAPI e recebeu a chave pública {file_id} que identifica o arquivo de imagem enviado. 
