@@ -11,8 +11,8 @@ Retorno:
    "success":true,
    "data":{
       "SocialAPI":{
-         "pf_rg_hist_id":"qwerty123",
-         "pf_rg_id":"abcde123",
+         "pf_rg_hist_id":"{id}",
+         "pf_rg_id":"{id}",
          "pf_rg":"123123XX",
          "pf_rg_emissao":"2001-01-01",
          "pf_rg_uf":"MT",
@@ -38,8 +38,8 @@ Retorno:
       },
       "revisions":[
          {
-            "pf_rg_hist_id":"qwerty122",
-            "pf_rg_id":"abcde123",
+            "pf_rg_hist_id":"{id}",
+            "pf_rg_id":"{id}",
             "pf_rg":"123123XX",
             "pf_rg_emissao":"2001-01-01",
             "pf_rg_uf":"MT",
@@ -54,7 +54,7 @@ Retorno:
       ],
       "others":[
          {
-            "pf_rg_id":"abcde123",
+            "pf_rg_id":"{id}",
             "pf_rg":"123123XX",
             "pf_rg_emissao":"2001-01-01",
             "pf_rg_uf":"MT",
@@ -108,7 +108,7 @@ Payload:
 
 ```Javascript
 {
-   "pf_rg_hist_id":"{pf_rg_hist_id}",    
+   "pf_rg_hist_id":"{id}",    
    "pf_id":"{pf_id}",
    "pf_rg":"123123XX",
    "pf_rg_emissao":"2001-01-01",
