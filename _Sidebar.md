@@ -21,4 +21,4 @@
 * [Obtendo a identidade](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Identidade#obtendo-a-identidade-de-uma-pessoa)
 * [Inserindo a identidade](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Identidade#inserindo-uma-identidade)
 * [Alterando a identidade](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Identidade#alterando-uma-identidade)
-* [Alterando fotos da identidade]()
+* [Vinculando uma imagem a uma identidade](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Identidade#vinculando-uma-imagem-a-uma-identidade)
