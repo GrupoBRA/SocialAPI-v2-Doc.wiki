@@ -8,6 +8,6 @@
 * [Obter atualizações mais recentes](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Obter-atualiza%C3%A7%C3%B5es-mais-recentes-do-perfil)
 * [Alterando o perfil de uma pessoa](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Alterando-o-perfil-de-uma-pessoa-f%C3%ADsica)
 ### Foto do perfil
-* [Inserindo uma foto para a pessoa]()
+* [Inserindo uma foto para a pessoa](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Manipulando-a-foto-de-uma-pessoa-f%C3%ADsica#inserindo-uma-foto)
 * [Alterando a foto de uma pessoa](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Manipulando-a-foto-de-uma-pessoa-f%C3%ADsica#alterando-uma-foto)
-* [Removendo a foto de uma pessoa]()
+* [Removendo a foto de uma pessoa](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Manipulando-a-foto-de-uma-pessoa-f%C3%ADsica#removendo-uma-foto)
