@@ -74,6 +74,8 @@ Payload:
 ```
 # Alterando uma foto
 
+O atributo privacidade da foto do perfil de uma pessoa pode ser alterado através deste endpoint.
+
 ### Endpoint: /v1/pessoa-fisica/foto/{pf_id}/{file_id}/
 
 > Método: PATCH
