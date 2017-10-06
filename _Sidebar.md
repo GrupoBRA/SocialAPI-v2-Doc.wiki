@@ -18,7 +18,7 @@
 ## Documentos
 
 ### Identidade
-* [Obtendo a identidade]()
+* [Obtendo a identidade](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Identidade#obtendo-a-identidade-de-uma-pessoa)
 * [Inserindo a identidade]()
 * [Alterando a identidade]()
 * [Alterando fotos da identidade]()
