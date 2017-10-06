@@ -110,7 +110,7 @@ Retorno:
 
 # Removendo uma foto
 
-### Endpoint: /v1/pessoa-fisica/foto/{pf_id}/
+### Endpoint: /v1/pessoa-fisica/foto/{pf_id}/{pf_foto_id}/
 
 > Método: DELETE
 
