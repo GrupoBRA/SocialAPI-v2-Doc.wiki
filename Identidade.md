@@ -1,3 +1,11 @@
+# Obtendo a identidade de uma pessoa
+
+### Endpoint: /v1/pessoa-fisica/identidade/{pf_id}/
+
+> Método: GET
+
+Retorno:
+
 ```Javascript
 {
    "success":true,
