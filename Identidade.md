@@ -149,3 +149,31 @@ Payload:
    }
 }
 ```
+
+Retorno:
+
+> Status code: 201
+
+# Removendo a imagem de uma identidade
+
+### Endpoint: /v1/pessoa-fisica/identidade/{pf_id}/{pf_rg_file_id}/
+
+> DELETE
+
+Payload:
+
+```Javascript
+{
+   "device":{
+      "id":"7df0723b4c86ab59711ea26c66642c47",
+      "log":{
+         "lat":"-7.9839111",
+         "lon":"-34.8387671"
+      }
+   }
+}
+```
+
+Retorno:
+
+> Status code: 200
