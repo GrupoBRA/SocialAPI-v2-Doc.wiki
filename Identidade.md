@@ -127,3 +127,25 @@ Payload:
 Retorno:
 
 > Status code: 200
+
+# Vinculando uma imagem a uma identidade
+
+### Endpoint: /v1/pessoa-fisica/identidade/doc/
+
+> POST
+
+Payload:
+
+```Javascript
+{
+   "pf_rg_id":"{pf_rg_id}",
+   "file_id":"{file_id}",
+   "device":{
+      "id":"7df0723b4c86ab59711ea26c66642c47",
+      "log":{
+         "lat":"-7.9839111",
+         "lon":"-34.8387671"
+      }
+   }
+}
+```
