@@ -118,7 +118,6 @@ Payload:
 
 ```Javascript
 {
-   "file_id":"{file_id}",
    "device":{
       "id":"7df0723b4c86ab59711ea26c66642c47",
       "log":{
