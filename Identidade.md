@@ -71,3 +71,33 @@ Retorno:
    }
 }
 ```
+
+# Inserindo uma identidade
+
+### Endpoint: /v1/pessoa-fisica/identidade/
+
+> POST
+
+Payload:
+
+```Javascript
+{
+   "pf_id":"{pf_id}",
+   "pf_rg":"123123XX",
+   "pf_rg_emissao":"2001-01-01",
+   "pf_rg_uf":"MT",
+   "pf_rg_ent_classe_meta":"{hash}",
+   "device":{
+      "id":"7df0723b4c86ab59711ea26c66642c47",
+      "log":{
+         "lat":"-7.9839111",
+         "lon":"-34.8387671"
+      }
+   }
+}
+```
+
+Retorno:
+
+> Status code: 201
+
