@@ -123,3 +123,7 @@ Payload:
    }
 }
 ```
+
+Retorno:
+
+> Status code: 200
