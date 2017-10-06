@@ -44,7 +44,7 @@
             }
          }
       ],
-      "other_versions":[
+      "others":[
          {
             "pf_rg_id":"abcde123",
             "pf_rg":"123123XX",
