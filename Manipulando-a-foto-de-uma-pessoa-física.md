@@ -13,7 +13,7 @@ Retorno:
       "SocialAPI":{
          "public":[
             {
-               "file_id":"{file_id}",
+               "pf_foto_id":"{pf_foto_id}",
                "foto":"url-foto.jpg",
                "author":{
                   "oid":"{oid}",
@@ -25,7 +25,7 @@ Retorno:
          ],
          "private":[
             {
-               "file_id":"{file_id}",
+               "pf_foto_id":"{pf_foto_id}",
                "foto":"url-foto.jpg",
                "author":{
                   "oid":"{oid}",
@@ -72,11 +72,22 @@ Payload:
    }
 }
 ```
+
+Retorno:
+
+> Status code: 201
+
+```Javascript
+{
+    "pf_foto_id": "{pf_foto_id}"
+}
+```
+
 # Alterando uma foto
 
 O atributo privacidade da foto do perfil de uma pessoa pode ser alterado através deste endpoint.
 
-### Endpoint: /v1/pessoa-fisica/foto/{pf_id}/{file_id}/
+### Endpoint: /v1/pessoa-fisica/foto/{pf_id}/{pf_foto_id}/
 
 > Método: PATCH
 
@@ -92,6 +103,10 @@ O atributo privacidade da foto do perfil de uma pessoa pode ser alterado atravé
    }
 }
 ```
+
+Retorno:
+
+> Status code: 200
 
 # Removendo uma foto
 
@@ -113,3 +128,7 @@ Payload:
    }
 }
 ```
+
+Retorno:
+
+> Status code: 200
