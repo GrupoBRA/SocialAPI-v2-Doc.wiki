@@ -81,3 +81,29 @@ Payload:
 Retorno:
 
 > Status code: 200
+
+# Vinculando uma imagem a um nome
+
+### Endpoint: /v1/pessoa-fisica/nome/doc/
+
+> POST
+
+Payload:
+
+```Javascript
+{
+   "pf_id":"{pf_id}",
+   "file_id":"{file_id}",
+   "device":{
+      "id":"7df0723b4c86ab59711ea26c66642c47",
+      "log":{
+         "lat":"-7.9839111",
+         "lon":"-34.8387671"
+      }
+   }
+}
+```
+
+Retorno:
+
+> Status code: 201
