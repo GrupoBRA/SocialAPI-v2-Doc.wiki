@@ -2,7 +2,7 @@
 
 > Método: GET
 
-Retorno conforme [este endpoint](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Obtendo-o-perfil-de-uma-pessoa-f%C3%ADsica).
+Retorno conforme [este endpoint](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Obtendo-o-cache-global-de-pessoa-f%C3%ADsica#endpoint-v1pessoa-fisicasearchcache-results).
 
 ***
 
