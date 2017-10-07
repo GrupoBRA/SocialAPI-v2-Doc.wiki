@@ -29,3 +29,9 @@
 * [Alterando a identidade](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Identidade#alterando-uma-identidade)
 * [Vinculando uma imagem a uma identidade](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Identidade#vinculando-uma-imagem-a-uma-identidade)
 * [Desvinculando uma imagem de uma identidade](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Identidade#removendo-a-imagem-de-uma-identidade)
+
+### CTPS
+* [Obtendo a lista de CTPS's](#)
+* [Inserindo uma CTPS](#)
+* [Alterando uma CTPS](#)
+* [Removendo uma CTPS](#)
