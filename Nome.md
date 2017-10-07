@@ -11,14 +11,16 @@ Retorno:
    "success":true,
    "data":{
       "SocialAPI":{
-         "pf_nome":"Nome da pessoa",
-         "author":{
-            "oid":"{oid}",
-            "uupfid":"{uupfid}",
-            "nome":"Nome do autor",
-            "timestamp":123123
-         },
          "revisions":[
+            {
+               "pf_nome":"Nome da pessoa",
+               "author":{
+                  "oid":"{oid}",
+                  "uupfid":"{uupfid}",
+                  "nome":"Nome do autor",
+                  "timestamp":123123
+               }
+            },
             {
                "pf_nome":"Nome da pessoa",
                "author":{
@@ -43,14 +45,12 @@ Retorno:
          ]
       },
       "others":{
-         "{oid1}":{
-            "pf_nome":"Nome da pessoa",
-            "author":{
-               "oid":"{oid}",
-               "uupfid":"{uupfid}",
-               "nome":"Nome do autor",
-               "timestamp":123123
-            }
+         "pf_nome":"Nome da pessoa",
+         "author":{
+            "oid":"{oid}",
+            "uupfid":"{uupfid}",
+            "nome":"Nome do autor",
+            "timestamp":123123
          }
       }
    }
