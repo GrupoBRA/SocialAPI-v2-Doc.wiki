@@ -56,3 +56,28 @@ Retorno:
    }
 }
 ```
+
+# Alterando o nome de uma pessoa
+
+### Endpoint: /v1/pessoa-fisica/nome/{pf_id}/
+
+> PUT
+
+Payload:
+
+```Javascript
+{
+   "pf_nome":"Novo nome da pessoa",
+   "device":{
+      "id":"7df0723b4c86ab59711ea26c66642c47",
+      "log":{
+         "lat":"-7.9839111",
+         "lon":"-34.8387671"
+      }
+   }
+}
+```
+
+Retorno:
+
+> Status code: 200
