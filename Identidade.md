@@ -34,11 +34,26 @@ Retorno:
                   "timestamp":123123
                }
             }
+         ],
+         "revisions":[
+            {
+               "pf_rg_hist_id":"{id}",
+               "pf_rg_id":"{id}",
+               "pf_rg":"123123XX",
+               "pf_rg_emissao":"2001-01-01",
+               "pf_rg_uf":"MT",
+               "pf_rg_ent_classe_meta":"{hash}",
+               "author":{
+                  "oid":"{oid}",
+                  "uupfid":"{uupfid}",
+                  "nome":"Nome do autor",
+                  "timestamp":123123
+               }
+            }
          ]
       },
-      "revisions":[
-         {
-            "pf_rg_hist_id":"{id}",
+      "others":{
+         "{oid1}":{
             "pf_rg_id":"{id}",
             "pf_rg":"123123XX",
             "pf_rg_emissao":"2001-01-01",
@@ -51,22 +66,7 @@ Retorno:
                "timestamp":123123
             }
          }
-      ],
-      "others":[
-         {
-            "pf_rg_id":"{id}",
-            "pf_rg":"123123XX",
-            "pf_rg_emissao":"2001-01-01",
-            "pf_rg_uf":"MT",
-            "pf_rg_ent_classe_meta":"{hash}",
-            "author":{
-               "oid":"{oid}",
-               "uupfid":"{uupfid}",
-               "nome":"Nome do autor",
-               "timestamp":123123
-            }
-         }
-      ]
+      }
    }
 }
 ```
