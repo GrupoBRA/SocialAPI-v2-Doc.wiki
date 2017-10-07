@@ -31,6 +31,7 @@ Retorno:
          ],
          "files":[
             {
+               "pf_nome_file_id":"{id}",
                "file_url":"url-image.jpg",
                "author":{
                   "oid":"{oid}",
