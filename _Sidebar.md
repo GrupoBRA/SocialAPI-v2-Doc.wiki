@@ -17,10 +17,10 @@
 
 ## Data de nascimento
 
-* [Obtendo a data de nascimento]()
-* [Alterando a data de nascimento]()
-* [Vinculando uma imagem]()
-* [Removendo uma imagem vinculada]()
+* [Obtendo a data de nascimento](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Data-de-nascimento#obtendo-a-data-de-nascimento)
+* [Alterando a data de nascimento](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Data-de-nascimento#alterando-a-data-de-nascimento)
+* [Vinculando uma imagem](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Data-de-nascimento#vinculando-uma-imagem-a-uma-data-de-nascimento)
+* [Removendo uma imagem vinculada](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Data-de-nascimento#removendo-uma-imagem-vinculada)
 
 ## Perfil
 * [Inserindo uma pessoa](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Inserindo-uma-pessoa-f%C3%ADsica)
