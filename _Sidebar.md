@@ -29,6 +29,14 @@
 * [Vinculando uma imagem](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Data-de-%C3%B3bito#vinculando-uma-imagem-a-uma-data-de-%C3%B3bito)
 * [Removendo uma imagem vinculada](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Data-de-%C3%B3bito#removendo-uma-imagem-vinculada)
 
+
+## Estado civil
+
+* [Obtendo o estado civil](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Estado-civil#obtendo-o-estado-civil)
+* [Alterando o estado civil](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Estado-civil#alterando-o-estado-civil)
+* [Vinculando uma imagem](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Estado-civil#vinculando-uma-imagem-ao-estado-civil)
+* [Removendo uma imagem vinculada](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Estado-civil#removendo-uma-imagem-vinculada)
+
 ## Perfil
 * [Inserindo uma pessoa](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Inserindo-uma-pessoa-f%C3%ADsica)
 * [Obtendo o perfil de uma pessoa](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Obtendo-o-perfil-de-uma-pessoa-f%C3%ADsica)
