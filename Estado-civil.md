@@ -1,0 +1,131 @@
+# Obtendo o estado civil
+
+### Endpoint: /v1/pessoa-fisica/estado_civil/{pf_id}/
+
+> GET
+
+Retorno: 
+
+```Javascript
+{
+   "success":true,
+   "data":{
+      "SocialAPI":{
+         "revisions":[
+            {
+               "pf_est_civil":"abcdef",
+               "author":{
+                  "oid":"{oid}",
+                  "uupfid":"{uupfid}",
+                  "nome":"Nome do autor",
+                  "timestamp":123123
+               }
+            },
+            {
+               "pf_est_civil":"abcdef",
+               "author":{
+                  "oid":"{oid}",
+                  "uupfid":"{uupfid}",
+                  "nome":"Nome do autor",
+                  "timestamp":123123
+               }
+            }
+         ],
+         "files":[
+            {
+               "pf_est_civil_file_id":"{id}",
+               "file_url":"url-image.jpg",
+               "author":{
+                  "oid":"{oid}",
+                  "uupfid":"{uupfid}",
+                  "nome":"Nome do autor",
+                  "timestamp":123123
+               }
+            }
+         ]
+      },
+      "others":{
+         "pf_est_civil":"abcdef",
+         "author":{
+            "oid":"{oid}",
+            "uupfid":"{uupfid}",
+            "nome":"Nome do autor",
+            "timestamp":123123
+         }
+      }
+   }
+}
+```
+
+# Alterando o estado civil
+
+### Endpoint: /v1/pessoa-fisica/estado_civil/{pf_id}/
+
+> PUT
+
+Payload:
+
+```Javascript
+{
+   "pf_est_civil":"abcdef",
+   "device":{
+      "id":"7df0723b4c86ab59711ea26c66642c47",
+      "log":{
+         "lat":"-7.9839111",
+         "lon":"-34.8387671"
+      }
+   }
+}
+```
+
+Retorno:
+
+> Status code: 200
+
+# Vinculando uma imagem ao estado civil
+
+### Endpoint: /v1/pessoa-fisica/estado_civil/doc/
+
+> POST
+
+Payload:
+
+```Javascript
+{
+   "pf_est_civil":"abcdef",
+   "file_id":"{file_id}",
+   "device":{
+      "id":"7df0723b4c86ab59711ea26c66642c47",
+      "log":{
+         "lat":"-7.9839111",
+         "lon":"-34.8387671"
+      }
+   }
+}
+```
+
+Retorno:
+
+> Status code: 201
+
+# Removendo uma imagem vinculada
+
+### Endpoint: /v1/pessoa-fisica/estado_civil/{pf_id}/{pf_est_civil_file_id}/
+
+> DELETE
+
+```Javascript
+{
+   "device":{
+      "id":"7df0723b4c86ab59711ea26c66642c47",
+      "log":{
+         "lat":"-7.9839111",
+         "lon":"-34.8387671"
+      }
+   }
+}
+```
+
+Retorno: 
+
+> Status code: 200
