@@ -22,6 +22,13 @@
 * [Vinculando uma imagem](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Data-de-nascimento#vinculando-uma-imagem-a-uma-data-de-nascimento)
 * [Removendo uma imagem vinculada](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Data-de-nascimento#removendo-uma-imagem-vinculada)
 
+## Data de óbito
+
+* [Obtendo a data de óbito](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Data-de-%C3%B3bito#obtendo-a-data-de-%C3%B3bito)
+* [Alterando a data de óbito](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Data-de-%C3%B3bito#alterando-a-data-de-%C3%B3bito)
+* [Vinculando uma imagem](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Data-de-%C3%B3bito#vinculando-uma-imagem-a-uma-data-de-%C3%B3bito)
+* [Removendo uma imagem vinculada](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Data-de-%C3%B3bito#removendo-uma-imagem-vinculada)
+
 ## Perfil
 * [Inserindo uma pessoa](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Inserindo-uma-pessoa-f%C3%ADsica)
 * [Obtendo o perfil de uma pessoa](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Obtendo-o-perfil-de-uma-pessoa-f%C3%ADsica)
