@@ -4,16 +4,23 @@
 * [Obtendo os últimos cadastros acessados pelo usuário](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Obtendo-os-%C3%BAltimos-cadastros-acessados-pelo-usu%C3%A1rio)
 
 ## Nome
-* [Obtendo o nome de uma pessoa](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Nome#obtendo-o-nome-de-uma-pessoa)
-* [Alterando o nome de uma pessoa](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Nome#alterando-o-nome-de-uma-pessoa)
-* [Vinculando uma imagem a um nome](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Nome#vinculando-uma-imagem-a-um-nome)
-* [Removendo uma imagem vinculada a um nome](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Nome#removendo-o-v%C3%ADnculo-de-uma-imagem-de-um-nome)
+* [Obtendo o nome](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Nome#obtendo-o-nome-de-uma-pessoa)
+* [Alterando o nome](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Nome#alterando-o-nome-de-uma-pessoa)
+* [Vinculando uma imagem](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Nome#vinculando-uma-imagem-a-um-nome)
+* [Removendo uma imagem vinculada](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Nome#removendo-o-v%C3%ADnculo-de-uma-imagem-de-um-nome)
 
 ## Nome social
-* [Obtendo o nome social de uma pessoa](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Nome-social#obtendo-o-nome-social-de-uma-pessoa)
-* [Alterando o nome social de uma pessoa](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Nome-social#alterando-o-nome-social-de-uma-pessoa)
-* [Vinculando uma imagem a um nome social](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Nome-social#vinculando-uma-imagem-a-um-nome-social)
-* [Removendo uma imagem vinculada a um nome social](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Nome-social#removendo-o-v%C3%ADnculo-de-uma-imagem-de-um-nome)
+* [Obtendo o nome social](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Nome-social#obtendo-o-nome-social-de-uma-pessoa)
+* [Alterando o nome social](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Nome-social#alterando-o-nome-social-de-uma-pessoa)
+* [Vinculando uma imagem](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Nome-social#vinculando-uma-imagem-a-um-nome-social)
+* [Removendo uma imagem vinculada](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Nome-social#removendo-o-v%C3%ADnculo-de-uma-imagem-de-um-nome)
+
+## Data de nascimento
+
+* [Obtendo a data de nascimento]()
+* [Alterando a data de nascimento]()
+* [Vinculando uma imagem]()
+* [Removendo uma imagem vinculada]()
 
 ## Perfil
 * [Inserindo uma pessoa](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Inserindo-uma-pessoa-f%C3%ADsica)
@@ -22,10 +29,10 @@
 * [Alterando o perfil de uma pessoa](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Alterando-o-perfil-de-uma-pessoa-f%C3%ADsica)
 
 ### Foto do perfil
-* [Obtendo fotos do perfil de uma pessoa](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Manipulando-a-foto-de-uma-pessoa-f%C3%ADsica#obtendo-fotos-de-uma-pessoa)
+* [Obtendo fotos do perfil](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Manipulando-a-foto-de-uma-pessoa-f%C3%ADsica#obtendo-fotos-de-uma-pessoa)
 * [Inserindo uma foto para a pessoa](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Manipulando-a-foto-de-uma-pessoa-f%C3%ADsica#inserindo-uma-foto)
-* [Alterando a foto de uma pessoa](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Manipulando-a-foto-de-uma-pessoa-f%C3%ADsica#alterando-uma-foto)
-* [Removendo a foto de uma pessoa](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Manipulando-a-foto-de-uma-pessoa-f%C3%ADsica#removendo-uma-foto)
+* [Alterando a foto](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Manipulando-a-foto-de-uma-pessoa-f%C3%ADsica#alterando-uma-foto)
+* [Removendo a foto](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Manipulando-a-foto-de-uma-pessoa-f%C3%ADsica#removendo-uma-foto)
 
 ## Documentos
 
