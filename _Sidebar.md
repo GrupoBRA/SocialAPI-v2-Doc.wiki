@@ -9,6 +9,12 @@
 * [Vinculando uma imagem a um nome](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Nome#vinculando-uma-imagem-a-um-nome)
 * [Removendo uma imagem vinculada a um nome](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Nome#removendo-o-v%C3%ADnculo-de-uma-imagem-de-um-nome)
 
+## Nome social
+* [Obtendo o nome social de uma pessoa](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Nome-social#obtendo-o-nome-social-de-uma-pessoa)
+* [Alterando o nome social de uma pessoa](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Nome-social#alterando-o-nome-social-de-uma-pessoa)
+* [Vinculando uma imagem a um nome social](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Nome-social#vinculando-uma-imagem-a-um-nome-social)
+* [Removendo uma imagem vinculada a um nome social](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Nome-social#removendo-o-v%C3%ADnculo-de-uma-imagem-de-um-nome)
+
 ## Perfil
 * [Inserindo uma pessoa](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Inserindo-uma-pessoa-f%C3%ADsica)
 * [Obtendo o perfil de uma pessoa](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Obtendo-o-perfil-de-uma-pessoa-f%C3%ADsica)
