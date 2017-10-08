@@ -37,6 +37,13 @@
 * [Vinculando uma imagem](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Estado-civil#vinculando-uma-imagem-ao-estado-civil)
 * [Removendo uma imagem vinculada](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Estado-civil#removendo-uma-imagem-vinculada)
 
+## Escolaridade
+
+* [Obtendo a escolaridade](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Escolaridade#obtendo-a-escolaridade)
+* [Alterando a escolaridade](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Escolaridade#alterando-a-escolaridade)
+* [Vinculando uma imagem](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Escolaridade#vinculando-uma-imagem-a-escolaridade)
+* [Removendo uma imagem vinculada](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Escolaridade#removendo-uma-imagem-vinculada)
+
 ## Perfil
 * [Inserindo uma pessoa](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Inserindo-uma-pessoa-f%C3%ADsica)
 * [Obtendo o perfil de uma pessoa](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Obtendo-o-perfil-de-uma-pessoa-f%C3%ADsica)
