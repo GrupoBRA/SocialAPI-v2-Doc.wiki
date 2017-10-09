@@ -17,43 +17,84 @@ Retorno:
          "pf_nome_social":"Vinícius Alpha Pozzebon Jr",
          "pf_nascimento":"1983-05-18",
          "pf_obito":null,
-         "pf_sexo":"M",
+         "pf_sexo":"hash",
          "pf_est_civil":"hash",
          "pf_escol":"hash",
          "timestamp":1504285146,
          "files":{
             "foto":{
-               "pf_foto_id":"{id}",
-               "file_url":"url-image.jpg",
-               "author":{
-                  "oid":"{oid}",
-                  "uupfid":"{uupfid}",
-                  "nome":"Nome do autor",
-                  "timestamp":123123
+               "public":[
+                  {
+                     "pf_foto_id":"{pf_foto_id}",
+                     "foto_url":"url-foto.jpg",
+                     "width":675,
+                     "height":325,
+                     "coordinate_x":90,
+                     "coordinate_y":120,
+                     "rotate":90.00,
+                     "author":{
+                        "oid":"{oid}",
+                        "uupfid":"{uupfid}",
+                        "nome":"Vinicius Pozzebon",
+                        "timestamp":"{data_hora}"
+                     }
+                  }
+               ],
+               "private":[
+                  {
+                     "pf_foto_id":"{pf_foto_id}",
+                     "foto_url":"url-foto.jpg",
+                     "width":675,
+                     "height":325,
+                     "coordinate_x":90,
+                     "coordinate_y":120,
+                     "rotate":90.00,
+                     "author":{
+                        "oid":"{oid}",
+                        "uupfid":"{uupfid}",
+                        "nome":"Vinicius Pozzebon",
+                        "timestamp":123123123
+                     }
+                  }
+               ]
+            },
+            "nome_social":[
+               {
+
                }
-            },
-            "nome_social":{
-
-            },
-            "nascimento":{
-               "pf_nasc_file_id":"{id}",
-               "file_url":"url-image.jpg",
-               "author":{
-                  "oid":"{oid}",
-                  "uupfid":"{uupfid}",
-                  "nome":"Nome do autor",
-                  "timestamp":123123
+            ],
+            "nascimento":[
+               {
+                  "pf_nasc_file_id":"{id}",
+                  "file_url":"url-image.jpg",
+                  "width":675,
+                  "height":325,
+                  "coordinate_x":90,
+                  "coordinate_y":120,
+                  "rotate":90.00,
+                  "author":{
+                     "oid":"{oid}",
+                     "uupfid":"{uupfid}",
+                     "nome":"Nome do autor",
+                     "timestamp":123123
+                  }
                }
-            },
-            "obito":{
+            ],
+            "obito":[
+               {
 
-            },
-            "est_civil":{
+               }
+            ],
+            "est_civil":[
+               {
 
-            },
-            "escol":{
+               }
+            ],
+            "escol":[
+               {
 
-            }
+               }
+            ]
          }
       }
    }
