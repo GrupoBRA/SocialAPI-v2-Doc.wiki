@@ -18,8 +18,8 @@ Retorno:
          "pf_nascimento":"1983-05-18",
          "pf_obito":null,
          "pf_sexo":"M",
-         "pf_est_civil_meta":"hash",
-         "pf_escol_meta":"hash",
+         "pf_est_civil":"hash",
+         "pf_escol":"hash",
          "timestamp":1504285146,
          "files":{
             "foto":{
