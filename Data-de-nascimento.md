@@ -108,6 +108,19 @@ Retorno:
 
 > Status code: 201
 
+```Javascript
+{
+   "success":true,
+   "data":{
+      "SocialAPI":{
+         "pf_nasc_file_id":"{id}",
+         "pf_id":"{id}",
+         "file_id":"{id}"
+      }
+   }
+}
+```
+
 # Removendo uma imagem vinculada
 
 ### Endpoint: /v1/pessoa-fisica/nascimento/{pf_id}/{pf_nasc_file_id}/
