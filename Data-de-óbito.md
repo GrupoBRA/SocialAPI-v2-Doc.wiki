@@ -123,7 +123,7 @@ Retorno:
 
 # Removendo uma imagem vinculada
 
-### Endpoint: /v1/pessoa-fisica/obito/{pf_id}/{pf_obito_file_id}/
+### Endpoint: /v1/pessoa-fisica/obito/doc/{pf_id}/{pf_obito_file_id}/
 
 > DELETE
 
