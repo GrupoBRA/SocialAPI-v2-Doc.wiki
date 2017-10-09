@@ -15,6 +15,11 @@ Retorno:
             {
                "pf_foto_id":"{pf_foto_id}",
                "foto":"url-foto.jpg",
+               "width":675,
+               "height":325,
+               "coordinate_x":90,
+               "coordinate_y":120,
+               "rotate":90.00,
                "author":{
                   "oid":"{oid}",
                   "uupfid":"{uupfid}",
@@ -27,6 +32,11 @@ Retorno:
             {
                "pf_foto_id":"{pf_foto_id}",
                "foto":"url-foto.jpg",
+               "width":675,
+               "height":325,
+               "coordinate_x":90,
+               "coordinate_y":120,
+               "rotate":90.00,
                "author":{
                   "oid":"{oid}",
                   "uupfid":"{uupfid}",
