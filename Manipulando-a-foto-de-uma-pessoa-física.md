@@ -14,7 +14,7 @@ Retorno:
          "public":[
             {
                "pf_foto_id":"{pf_foto_id}",
-               "foto":"url-foto.jpg",
+               "foto_url":"url-foto.jpg",
                "width":675,
                "height":325,
                "coordinate_x":90,
@@ -31,7 +31,7 @@ Retorno:
          "private":[
             {
                "pf_foto_id":"{pf_foto_id}",
-               "foto":"url-foto.jpg",
+               "foto_url":"url-foto.jpg",
                "width":675,
                "height":325,
                "coordinate_x":90,
