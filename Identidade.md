@@ -157,6 +157,19 @@ Retorno:
 
 > Status code: 201
 
+```Javascript
+{
+   "success":true,
+   "data":{
+      "SocialAPI":{
+         "pf_rg_file_id":"{id}",
+         "pf_id":"{id}",
+         "file_id":"{id}"
+      }
+   }
+}
+```
+
 # Removendo a imagem de uma identidade
 
 ### Endpoint: /v1/pessoa-fisica/identidade/{pf_id}/{pf_rg_file_id}/
