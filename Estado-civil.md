@@ -108,6 +108,19 @@ Retorno:
 
 > Status code: 201
 
+```Javascript
+{
+   "success":true,
+   "data":{
+      "SocialAPI":{
+         "pf_est_civil_file_id":"{id}",
+         "pf_id":"{id}",
+         "file_id":"{id}"
+      }
+   }
+}
+```
+
 # Removendo uma imagem vinculada
 
 ### Endpoint: /v1/pessoa-fisica/estado_civil/{pf_id}/{pf_est_civil_file_id}/
