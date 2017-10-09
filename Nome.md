@@ -108,6 +108,19 @@ Retorno:
 
 > Status code: 201
 
+```Javascript
+{
+   "success":true,
+   "data":{
+      "SocialAPI":{
+         "pf_nome_file_id":"{id}",
+         "pf_id":"{id}",
+         "file_id":"{id}"
+      }
+   }
+}
+```
+
 # Removendo o vínculo de uma imagem de um nome
 
 ### Endpoint: /v1/pessoa-fisica/nome/{pf_id}/{pf_nome_file_id}/
