@@ -1,4 +1,4 @@
-### Endpoint: /v1/pessoa-fisica/search/my-cache-results/
+### Endpoint: /v1/pessoa-fisica/my-cache-results/
 
 O endpoint "my-cache-results" retorna os últimos cadastros de pessoa física acessados pelo usuário em sessão.
 
