@@ -18,7 +18,42 @@ Retorno:
             "pf_nascimento":"1983-05-18",
             "timestamp":1504285146,
             "files":{
-               "file_url":"url-image.jpg"
+               "foto":{
+                  "public":[
+                     {
+                        "pf_foto_id":"{pf_foto_id}",
+                        "foto_url":"url-foto.jpg",
+                        "width":675,
+                        "height":325,
+                        "coordinate_x":90,
+                        "coordinate_y":120,
+                        "rotate":90.00,
+                        "author":{
+                           "oid":"{oid}",
+                           "uupfid":"{uupfid}",
+                           "nome":"Vinicius Pozzebon",
+                           "timestamp":"{data_hora}"
+                        }
+                     }
+                  ],
+                  "private":[
+                     {
+                        "pf_foto_id":"{pf_foto_id}",
+                        "foto_url":"url-foto.jpg",
+                        "width":675,
+                        "height":325,
+                        "coordinate_x":90,
+                        "coordinate_y":120,
+                        "rotate":90.00,
+                        "author":{
+                           "oid":"{oid}",
+                           "uupfid":"{uupfid}",
+                           "nome":"Vinicius Pozzebon",
+                           "timestamp":123123123
+                        }
+                     }
+                  ]
+               }
             }
          }
       ]
