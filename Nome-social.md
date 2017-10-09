@@ -123,7 +123,7 @@ Retorno:
 
 # Removendo o vínculo de uma imagem de um nome
 
-### Endpoint: /v1/pessoa-fisica/nome_social/{pf_id}/{pf_nome_social_file_id}/
+### Endpoint: /v1/pessoa-fisica/nome_social/doc/{pf_id}/{pf_nome_social_file_id}/
 
 > DELETE
 
