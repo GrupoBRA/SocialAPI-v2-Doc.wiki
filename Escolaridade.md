@@ -123,7 +123,7 @@ Retorno:
 
 # Removendo uma imagem vinculada
 
-### Endpoint: /v1/pessoa-fisica/escolaridade/{pf_id}/{pf_escol_file_id}/
+### Endpoint: /v1/pessoa-fisica/escolaridade/doc/{pf_id}/{pf_escol_file_id}/
 
 > DELETE
 
