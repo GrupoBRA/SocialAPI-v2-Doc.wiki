@@ -79,7 +79,14 @@ Retorno:
 
 ```Javascript
 {
-    "pf_foto_id": "{pf_foto_id}"
+   "success":true,
+   "data":{
+      "SocialAPI":{
+         "pf_foto_id":"{id}",
+         "pf_id":"{id}",
+         "file_id":"{id}"
+      }
+   }
 }
 ```
 
