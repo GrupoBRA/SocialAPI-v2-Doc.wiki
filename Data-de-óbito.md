@@ -13,6 +13,7 @@ Retorno:
       "SocialAPI":{
          "revisions":[
             {
+               "id": "{id}",
                "pf_obito":"1999-12-31",
                "author":{
                   "oid":"{oid}",
@@ -22,6 +23,7 @@ Retorno:
                }
             },
             {
+               "id": "{id}",
                "pf_obito":"1999-12-31",
                "author":{
                   "oid":"{oid}",
@@ -68,6 +70,30 @@ Payload:
 ```Javascript
 {
    "pf_obito":"1999-12-31",
+   "device":{
+      "id":"7df0723b4c86ab59711ea26c66642c47",
+      "log":{
+         "lat":"-7.9839111",
+         "lon":"-34.8387671"
+      }
+   }
+}
+```
+
+Retorno:
+
+> Status code: 200
+
+# Removendo uma data de óbito
+
+### Endpoint: /v1/pessoa-fisica/obito/{pf_id}/{id}/
+
+> DELETE
+
+Payload:
+
+```Javascript
+{
    "device":{
       "id":"7df0723b4c86ab59711ea26c66642c47",
       "log":{
