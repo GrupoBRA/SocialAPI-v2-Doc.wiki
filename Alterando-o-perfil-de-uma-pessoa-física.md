@@ -11,8 +11,8 @@ Payload:
    "nascimento":"2001-01-01",
    "obito":"2100-01-01",
    "sexo":"M",
-   "escol_meta":"hash",
-   "est_civil_meta":"hash",
+   "escol":"hash",
+   "est_civil":"hash",
    "device":{
       "id":"7df0723b4c86ab59711ea26c66642c47",
       "log":{
