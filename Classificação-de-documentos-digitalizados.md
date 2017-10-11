@@ -6,6 +6,8 @@
 
 Retorno:
 
+> Status code: 200|404
+
 ```Javascript
 {
    "success":true,
