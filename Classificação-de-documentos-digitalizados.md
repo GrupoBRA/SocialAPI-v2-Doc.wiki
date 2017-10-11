@@ -33,3 +33,18 @@ Retorno:
    }
 }
 ```
+
+# Definição das hashes via MetaAPI
+
+- s4ljz9 -> [pf_nome_file]
+- cnbbg1 -> [pf_nome_social_file]
+- me1zbp -> [pf_cpf_file]
+- kilwf3 -> [pf_est_civil_file]
+- cjiy3i -> [pf_escol_file]
+- j8rzfu -> [pf_nasc_file]
+- b1f25k -> [pf_obito_file]
+- wa9tia -> [pf_foto]
+- dhar00 -> [pf_rg_file]
+- ydog05 -> [pf_ctps_file]
+- uw7l3t -> [pf_ctps_contr_file]
+- rfgp1s -> [end_file]
