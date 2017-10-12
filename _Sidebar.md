@@ -110,9 +110,9 @@
 
 * Contratos de uma CTC
 
-  * [Obtendo os contratos]()
-  * [Inserindo um contrato]()
-  * [Alterando um contrato]()
-  * [Removendo um contrato]()
-  * [Vinculando uma imagem]()
-  * [Desvinculando uma imagem]()
+  * [Obtendo os contratos](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/CTC-Contratos#obtendo-os-contratos-de-uma-ctc)
+  * [Inserindo um contrato](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/CTC-Contratos#inserindo-um-contrato-para-uma-ctc)
+  * [Alterando um contrato](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/CTC-Contratos#alterando-um-contrato-de-uma-ctc)
+  * [Removendo um contrato](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/CTC-Contratos#removendo-um-contrato-de-uma-ctc)
+  * [Vinculando uma imagem](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/CTC-Contratos#vinculando-uma-imagem-a-um-contrato-de-uma-ctc)
+  * [Desvinculando uma imagem](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/CTC-Contratos#removendo-a-imagem-de-um-contrato-de-uma-ctc)
