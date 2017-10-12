@@ -220,7 +220,7 @@ Retorno:
 
 # Confirmando o código recebido via SMS
 
-### Endpoint: /v1/pessoa-fisica/telefones/validate/{pf_tel_id}/
+### Endpoint: /v1/pessoa-fisica/telefones/validate/
 
 > POST
 
@@ -228,6 +228,8 @@ Payload:
 
 ```Javascript
 {
+   "pf_id": "{pf_id}",
+   "pf_tel_id": "{pf_tel_id}",
    "validate-code": "abcd123"
 }
 ```
