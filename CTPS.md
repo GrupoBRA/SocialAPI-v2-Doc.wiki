@@ -13,6 +13,7 @@ Retorno:
       "SocialAPI":{
          "revisions":[
             {
+               "pf_ctps_hist_id":"{id}",
                "pf_ctps_id":"{id}",
                "pf_ctps":"123123XX",
                "pf_ctps_serie":"AB1",
@@ -26,6 +27,7 @@ Retorno:
                }
             },
             {
+               "pf_ctps_hist_id":"{id}",
                "pf_ctps_id":"{id}",
                "pf_ctps":"44444X",
                "pf_ctps_serie":"AB2",
@@ -74,7 +76,7 @@ Retorno:
 }
 ```
 
-# Inserindo uma identidade
+# Inserindo uma CTPS
 
 ### Endpoint: /v1/pessoa-fisica/ctps/
 
@@ -85,10 +87,10 @@ Payload:
 ```Javascript
 {
    "pf_id":"{pf_id}",
-   "pf_rg":"123123XX",
-   "pf_rg_emissao":"2001-01-01",
-   "pf_rg_uf":"MT",
-   "pf_rg_ent_classe_meta":"{hash}",
+   "pf_ctps":"123123XX",
+   "pf_ctps_emissao":"2001-01-01",
+   "pf_ctps_uf":"MT",
+   "pf_ctps_serie":"ABC1",
    "device":{
       "id":"7df0723b4c86ab59711ea26c66642c47",
       "log":{
@@ -103,9 +105,9 @@ Retorno:
 
 > Status code: 201
 
-# Alterando uma identidade
+# Alterando uma CTPS
 
-### Endpoint: /v1/pessoa-fisica/identidade/{pf_id}/{pf_rg_id}/
+### Endpoint: /v1/pessoa-fisica/ctps/{pf_id}/{pf_ctps_hist_id}/
 
 > PUT
 
@@ -113,10 +115,11 @@ Payload:
 
 ```Javascript
 {
-   "pf_rg":"123123XX",
-   "pf_rg_emissao":"2001-01-01",
-   "pf_rg_uf":"MT",
-   "pf_rg_ent_classe_meta":"{hash}",
+   "pf_id":"{pf_id}",
+   "pf_ctps":"123123XX",
+   "pf_ctps_emissao":"2001-01-01",
+   "pf_ctps_uf":"MT",
+   "pf_ctps_serie":"ABC1",
    "device":{
       "id":"7df0723b4c86ab59711ea26c66642c47",
       "log":{
@@ -131,9 +134,9 @@ Retorno:
 
 > Status code: 200
 
-# Vinculando uma imagem a uma identidade
+# Vinculando uma imagem a uma CTPS
 
-### Endpoint: /v1/pessoa-fisica/identidade/doc/
+### Endpoint: /v1/pessoa-fisica/ctps/doc/
 
 > POST
 
@@ -141,7 +144,7 @@ Payload:
 
 ```Javascript
 {
-   "pf_rg_id":"{pf_rg_id}",
+   "pf_ctps_id":"{pf_ctps_id}",
    "file_id":"{file_id}",
    "device":{
       "id":"7df0723b4c86ab59711ea26c66642c47",
@@ -162,7 +165,7 @@ Retorno:
    "success":true,
    "data":{
       "SocialAPI":{
-         "pf_rg_file_id":"{id}",
+         "pf_ctps_file_id":"{id}",
          "pf_id":"{id}",
          "file_id":"{id}"
       }
@@ -170,9 +173,9 @@ Retorno:
 }
 ```
 
-# Removendo a imagem de uma identidade
+# Removendo a imagem de uma CTPS
 
-### Endpoint: /v1/pessoa-fisica/identidade/{pf_id}/{pf_rg_file_id}/
+### Endpoint: /v1/pessoa-fisica/ctps/{pf_id}/{pf_ctps_file_id}/
 
 > DELETE
 
