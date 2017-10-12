@@ -90,7 +90,7 @@
 
 * Contratos de uma CTPS
 
-  * [Obtendo os contratos]()
+  * [Obtendo os contratos](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/CTPS-Contratos#obtendo-os-contratos-de-uma-ctps)
   * [Inserindo um contrato]()
   * [Alterando um contrato]()
   * [Removendo um contrato]()
