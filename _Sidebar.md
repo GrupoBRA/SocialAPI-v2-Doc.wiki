@@ -126,6 +126,8 @@
 * [Inserindo um telefone](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Telefones-da-pessoa-f%C3%ADsica#inserindo-um-telefone)
 * [Alterando um telefone](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Telefones-da-pessoa-f%C3%ADsica#alterando-um-telefone)
 * [Removendo um telefone](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Telefones-da-pessoa-f%C3%ADsica#removendo-um-telefone)
+* [Requisitando código de validação via SMS](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Telefones-da-pessoa-f%C3%ADsica#requisitando-disparo-de-c%C3%B3digo-via-sms)
+* [Confirmando o código recebido via SMS](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Telefones-da-pessoa-f%C3%ADsica#confirmando-o-c%C3%B3digo-recebido-via-sms)
 
 ### Emails
 
