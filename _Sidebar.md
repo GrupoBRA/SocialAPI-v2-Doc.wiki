@@ -131,4 +131,12 @@
 
 ### Emails
 
+* [Obtendo os emails]()
+  * [Flush]()
+* [Inserindo um email]()
+* [Alterando um email]()
+* [Removendo um email]()
+* [Requisitando código de validação por email]()
+* [Confirmando o código recebido via email]()
+
 ### Endereços
