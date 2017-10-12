@@ -20,6 +20,7 @@ Retorno:
                "tel_ddd":81,
                "tel_prefixo":"99777",
                "tel_sufixo":"6667",
+               "tel_verif":1,
                "author":{
                   "oid":"{oid}",
                   "uupfid":"{uupfid}",
@@ -35,6 +36,7 @@ Retorno:
                      "tel_ddd":81,
                      "tel_prefixo":"99777",
                      "tel_sufixo":"6669",
+                     "tel_verif":1,
                      "author":{
                         "oid":"{oid}",
                         "uupfid":"{uupfid}",
@@ -52,6 +54,7 @@ Retorno:
                "tel_ddd":81,
                "tel_prefixo":"3011",
                "tel_sufixo":"0702",
+               "tel_verif":0,
                "author":{
                   "oid":"{oid}",
                   "uupfid":"{uupfid}",
@@ -67,6 +70,7 @@ Retorno:
                      "tel_ddd":81,
                      "tel_prefixo":"3011",
                      "tel_sufixo":"0701",
+                     "tel_verif":0,
                      "author":{
                         "oid":"{oid}",
                         "uupfid":"{uupfid}",
@@ -85,6 +89,7 @@ Retorno:
             "tel_ddd":81,
             "tel_prefixo":"99777",
             "tel_sufixo":"6667",
+            "tel_verif":0,
             "author":{
                "oid":"{oid}",
                "uupfid":"{uupfid}",
