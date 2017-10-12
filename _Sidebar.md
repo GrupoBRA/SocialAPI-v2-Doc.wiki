@@ -101,12 +101,12 @@
 
 * Manipulando a CTC
 
-  * [Obtendo a lista de CTC's]()
-  * [Inserindo uma CTC]()
-  * [Alterando uma CTC]()
-  * [Removendo uma CTC]()
-  * [Vinculando uma imagem]()
-  * [Desvinculando uma imagem]()
+  * [Obtendo a lista de CTC's](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/CTC#obtendo-as-ctcs-de-uma-pessoa)
+  * [Inserindo uma CTC](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/CTC#inserindo-uma-ctc)
+  * [Alterando uma CTC](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/CTC#alterando-uma-ctc)
+  * [Removendo uma CTC](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/CTC#removendo-uma-ctc)
+  * [Vinculando uma imagem](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/CTC#vinculando-uma-imagem-a-uma-ctc)
+  * [Desvinculando uma imagem](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/CTC#removendo-a-imagem-de-uma-ctc)
 
 * Contratos de uma CTC
 
