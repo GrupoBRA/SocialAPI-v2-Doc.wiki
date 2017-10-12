@@ -24,7 +24,23 @@ Retorno:
                   "uupfid":"{uupfid}",
                   "nome":"Nome do autor",
                   "timestamp":123123
-               }
+               },
+               "revisions":[
+                  {
+                     "pf_ctps_hist_id":"{id}",
+                     "pf_ctps_id":"{id}",
+                     "pf_ctps":"123123XX",
+                     "pf_ctps_serie":"AB1",
+                     "pf_ctps_emissao":"2001-01-01",
+                     "pf_ctps_uf":"MT",
+                     "author":{
+                        "oid":"{oid}",
+                        "uupfid":"{uupfid}",
+                        "nome":"Nome do autor",
+                        "timestamp":123123
+                     }
+                  }
+               ]
             },
             {
                "pf_ctps_hist_id":"{id}",
@@ -38,7 +54,23 @@ Retorno:
                   "uupfid":"{uupfid}",
                   "nome":"Nome do autor",
                   "timestamp":123123
-               }
+               },
+               "revisions":[
+                  {
+                     "pf_ctps_hist_id":"{id}",
+                     "pf_ctps_id":"{id}",
+                     "pf_ctps":"123123XX",
+                     "pf_ctps_serie":"AB1",
+                     "pf_ctps_emissao":"2001-01-01",
+                     "pf_ctps_uf":"MT",
+                     "author":{
+                        "oid":"{oid}",
+                        "uupfid":"{uupfid}",
+                        "nome":"Nome do autor",
+                        "timestamp":123123
+                     }
+                  }
+               ]
             }
          ],
          "files":[
