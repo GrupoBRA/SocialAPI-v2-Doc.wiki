@@ -98,6 +98,14 @@ Retorno:
 }
 ```
 
+# Forçando o flush do cache
+
+### Endpoint: /v1/pessoa-fisica/ctc/contratos/flush/{pf_id}/
+
+> GET
+
+Retorno conforme [este endpoint](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/CTC-Contratos#obtendo-os-contratos-de-uma-ctc).
+
 # Inserindo um contrato para uma CTC
 
 ### Endpoint: /v1/pessoa-fisica/ctc/contratos/
