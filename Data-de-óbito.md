@@ -13,7 +13,7 @@ Retorno:
       "SocialAPI":{
          "revisions":[
             {
-               "id": "{id}",
+               "id":"{id}",
                "pf_obito":"1999-12-31",
                "author":{
                   "oid":"{oid}",
@@ -23,7 +23,7 @@ Retorno:
                }
             },
             {
-               "id": "{id}",
+               "id":"{id}",
                "pf_obito":"1999-12-31",
                "author":{
                   "oid":"{oid}",
@@ -37,6 +37,11 @@ Retorno:
             {
                "pf_obito_file_id":"{id}",
                "file_url":"url-image.jpg",
+               "width":675,
+               "height":325,
+               "coordinate_x":90,
+               "coordinate_y":120,
+               "rotate":90.00,
                "author":{
                   "oid":"{oid}",
                   "uupfid":"{uupfid}",
