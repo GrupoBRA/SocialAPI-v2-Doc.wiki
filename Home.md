@@ -1,4 +1,4 @@
-## Welcome to the SocialAPI-v2-Doc wiki!
+Welcome to the SocialAPI-v2-Doc wiki!
 
 Esta documentação cobre 100% dos endpoints da SocialAPI em sua versão 2.
 
