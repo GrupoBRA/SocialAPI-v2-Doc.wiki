@@ -172,7 +172,7 @@ Retorno:
 
 # Removendo a imagem de uma identidade
 
-### Endpoint: /v1/pessoa-fisica/identidade/{pf_id}/{pf_rg_file_id}/
+### Endpoint: /v1/pessoa-fisica/identidade/doc/{pf_id}/{pf_rg_file_id}/
 
 > DELETE
 
