@@ -204,9 +204,9 @@ Retorno:
 
 > Status code: 200
 
-# Validando um telefone
+### Validando um telefone
 
-**Requisitando disparo de código via SMS**
+# Requisitando disparo de código via SMS
 
 ### Endpoint: /v1/pessoa-fisica/telefones/validate/{pf_id}/{pf_tel_id}/
 
@@ -216,7 +216,7 @@ Retorno:
 
 > Status code: 206 (Conteúdo parcial)
 
-**Confirmando o código recebido via SMS**
+# Confirmando o código recebido via SMS
 
 ### Endpoint: /v1/pessoa-fisica/telefones/validate/{pf_tel_id}/
 
