@@ -91,9 +91,9 @@
 * Contratos de uma CTPS
 
   * [Obtendo os contratos](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/CTPS-Contratos#obtendo-os-contratos-de-uma-ctps)
-  * [Inserindo um contrato]()
-  * [Alterando um contrato]()
-  * [Removendo um contrato]()
-  * [Vinculando uma imagem]()
-  * [Desvinculando uma imagem]()
+  * [Inserindo um contrato](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/CTPS-Contratos#inserindo-um-contrato-para-uma-ctps)
+  * [Alterando um contrato](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/CTPS-Contratos#alterando-um-contrato-de-uma-ctps)
+  * [Removendo um contrato](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/CTPS-Contratos#removendo-um-contrato-de-uma-ctps)
+  * [Vinculando uma imagem](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/CTPS-Contratos#vinculando-uma-imagem-a-um-contrato-de-uma-ctps)
+  * [Desvinculando uma imagem](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/CTPS-Contratos#removendo-a-imagem-de-um-contrato-de-uma-ctps)
 
