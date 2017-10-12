@@ -97,6 +97,14 @@ Retorno:
 }
 ```
 
+# Forçando flush do cache
+
+### Endpoint /v1/pessoa-fisica/telefones/flush/{pf_id}/
+
+> GET
+
+Retorno conforme [este endpoint](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Telefones-da-pessoa-f%C3%ADsica#obtendo-os-telefones-de-uma-pessoa-f%C3%ADsica).
+
 # Inserindo um telefone
 
 ### Endpoint: /v1/pessoa-fisica/telefones/
