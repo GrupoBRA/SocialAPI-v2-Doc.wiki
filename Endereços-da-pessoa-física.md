@@ -271,7 +271,7 @@ Retorno:
 
 # Removendo a imagem de um endereço
 
-### Endpoint: /v1/pessoa-fisica/enderecos/{pf_id}/{end_file_id}/
+### Endpoint: /v1/pessoa-fisica/enderecos/doc/{pf_id}/{end_file_id}/
 
 > DELETE
 
