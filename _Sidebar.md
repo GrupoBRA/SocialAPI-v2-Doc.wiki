@@ -1,16 +1,21 @@
+* [Quick start](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki)
+
 # Pessoa física
+
 * [Pesquisando pelo CPF](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Pesquisando-pelo-CPF)
 * [Obtendo o cache global de pesquisas](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Obtendo-o-cache-global-de-pessoa-f%C3%ADsica)
 * [Obtendo os últimos cadastros acessados pelo usuário](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Obtendo-os-%C3%BAltimos-cadastros-acessados-pelo-usu%C3%A1rio)
 * [Obtendo a classificação de um documento](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Classifica%C3%A7%C3%A3o-de-documentos-digitalizados#obtendo-a-classifica%C3%A7%C3%A3o-de-um-documento)
 
 ## Nome
+
 * [Obtendo o nome](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Nome#obtendo-o-nome-de-uma-pessoa)
 * [Alterando o nome](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Nome#alterando-o-nome-de-uma-pessoa)
 * [Vinculando uma imagem](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Nome#vinculando-uma-imagem-a-um-nome)
 * [Removendo uma imagem](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Nome#removendo-o-v%C3%ADnculo-de-uma-imagem-de-um-nome)
 
 ## Nome social
+
 * [Obtendo o nome social](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Nome-social#obtendo-o-nome-social-de-uma-pessoa)
 * [Alterando o nome social](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Nome-social#alterando-o-nome-social-de-uma-pessoa)
 * [Vinculando uma imagem](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Nome-social#vinculando-uma-imagem-a-um-nome-social)
@@ -47,12 +52,14 @@
 * [Removendo uma imagem vinculada](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Escolaridade#removendo-uma-imagem-vinculada)
 
 ### Foto do perfil
+
 * [Obtendo fotos do perfil](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Manipulando-a-foto-de-uma-pessoa-f%C3%ADsica#obtendo-fotos-de-uma-pessoa)
 * [Inserindo uma foto para a pessoa](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Manipulando-a-foto-de-uma-pessoa-f%C3%ADsica#inserindo-uma-foto)
 * [Alterando a foto](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Manipulando-a-foto-de-uma-pessoa-f%C3%ADsica#alterando-uma-foto)
 * [Removendo a foto](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Manipulando-a-foto-de-uma-pessoa-f%C3%ADsica#removendo-uma-foto)
 
 ## Perfil
+
 * [Inserindo uma pessoa](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Inserindo-uma-pessoa-f%C3%ADsica)
 * [Obtendo o perfil de uma pessoa](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Obtendo-o-perfil-de-uma-pessoa-f%C3%ADsica)
 * [Obter atualizações mais recentes](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Obter-atualiza%C3%A7%C3%B5es-mais-recentes-do-perfil)
@@ -61,6 +68,7 @@
 ## Documentos
 
 ### Identidade
+
 * [Obtendo a identidade](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Identidade#obtendo-a-identidade-de-uma-pessoa)
 * [Inserindo a identidade](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Identidade#inserindo-uma-identidade)
 * [Alterando a identidade](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Identidade#alterando-uma-identidade)
@@ -68,6 +76,7 @@
 * [Desvinculando uma imagem de uma identidade](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Identidade#removendo-a-imagem-de-uma-identidade)
 
 ### CTPS
+
 * [Obtendo a lista de CTPS's](#)
 * [Inserindo uma CTPS](#)
 * [Alterando uma CTPS](#)
