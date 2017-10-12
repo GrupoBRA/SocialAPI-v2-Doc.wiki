@@ -203,3 +203,33 @@ Payload:
 Retorno:
 
 > Status code: 200
+
+# Validando um telefone
+
+## Requisitando disparo de código via SMS
+
+### Endpoint: /v1/pessoa-fisica/telefones/validate/{pf_tel_id}/
+
+> GET
+
+Retorno:
+
+> Status code: 206
+
+## Confirmando o código recebido via SMS
+
+### Endpoint: /v1/pessoa-fisica/telefones/validate/{pf_tel_id}/
+
+> POST
+
+Payload: 
+
+```Javascript
+{
+   "validate-code": "abcd123"
+}
+```
+
+Retorno:
+
+> Status code: 202
