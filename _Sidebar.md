@@ -146,5 +146,5 @@
 * [Inserindo um endereço](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Endere%C3%A7os-da-pessoa-f%C3%ADsica#inserindo-um-endere%C3%A7o)
 * [Alterando um endereço](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Endere%C3%A7os-da-pessoa-f%C3%ADsica#alterando-um-endere%C3%A7o)
 * [Removendo um endereço](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Endere%C3%A7os-da-pessoa-f%C3%ADsica#removendo-um-endere%C3%A7o)
-* [Vinculando uma imagem]()
-* [Desvinculando uma imagem]()
+* [Vinculando uma imagem](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Endere%C3%A7os-da-pessoa-f%C3%ADsica#vinculando-uma-imagem-a-um-endere%C3%A7o)
+* [Desvinculando uma imagem](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Endere%C3%A7os-da-pessoa-f%C3%ADsica#removendo-a-imagem-de-um-endere%C3%A7o)
