@@ -204,7 +204,9 @@ Retorno:
 
 > Status code: 200
 
-### Validando um telefone
+
+***
+
 
 # Requisitando disparo de código via SMS
 
