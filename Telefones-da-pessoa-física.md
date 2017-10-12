@@ -206,17 +206,17 @@ Retorno:
 
 # Validando um telefone
 
-## Requisitando disparo de código via SMS
+**Requisitando disparo de código via SMS**
 
-### Endpoint: /v1/pessoa-fisica/telefones/validate/{pf_tel_id}/
+### Endpoint: /v1/pessoa-fisica/telefones/validate/{pf_id}/{pf_tel_id}/
 
 > GET
 
 Retorno:
 
-> Status code: 206
+> Status code: 206 (Conteúdo parcial)
 
-## Confirmando o código recebido via SMS
+**Confirmando o código recebido via SMS**
 
 ### Endpoint: /v1/pessoa-fisica/telefones/validate/{pf_tel_id}/
 
@@ -232,4 +232,4 @@ Payload:
 
 Retorno:
 
-> Status code: 202
+> Status code: 202 (Aceito)
