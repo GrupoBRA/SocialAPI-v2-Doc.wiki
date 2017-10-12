@@ -88,7 +88,7 @@ Retorno:
 
 > GET
 
-Retorno conforme [este endpoint](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Telefones-da-pessoa-f%C3%ADsica#obtendo-os-telefones-de-uma-pessoa-f%C3%ADsica).
+Retorno conforme [este endpoint](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Emails-da-pessoa-f%C3%ADsica#obtendo-os-emails-de-uma-pessoa-f%C3%ADsica).
 
 # Inserindo um email
 
