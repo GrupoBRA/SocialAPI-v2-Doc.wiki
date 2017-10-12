@@ -140,7 +140,7 @@ Retorno:
 
 # Alterando um telefone
 
-### Endpoint: /v1/pessoa-fisica/telefones/{pf_id}/
+### Endpoint: /v1/pessoa-fisica/telefones/{pf_id}/{pf_tel_id}/
 
 > PUT
 
@@ -148,7 +148,6 @@ Payload:
 
 ```Javascript
 {
-   "pf_tel_id":"{id}",
    "tel_tipo":"F|M",
    "tel_ddi":55,
    "tel_ddd":81,
