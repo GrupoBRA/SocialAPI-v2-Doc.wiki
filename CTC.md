@@ -24,7 +24,10 @@ Retorno:
                   "uupfid":"{uupfid}",
                   "nome":"Nome do autor",
                   "timestamp":123123
-               }
+               },
+               "revisions":[
+
+               ]
             },
             {
                "pf_ctc_hist_id":"{id}",
@@ -38,7 +41,10 @@ Retorno:
                   "uupfid":"{uupfid}",
                   "nome":"Nome do autor",
                   "timestamp":123123
-               }
+               },
+               "revisions":[
+
+               ]
             }
          ],
          "files":[
