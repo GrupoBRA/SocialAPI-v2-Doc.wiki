@@ -14,10 +14,10 @@ Retorno:
          "revisions":[
             {
                "pf_ctps_id":"{id}",
-               "pf_rg":"123123XX",
-               "pf_rg_emissao":"2001-01-01",
-               "pf_rg_uf":"MT",
-               "pf_rg_ent_classe_meta":"{hash}",
+               "pf_ctps":"123123XX",
+               "pf_ctps_serie":"AB1",
+               "pf_ctps_emissao":"2001-01-01",
+               "pf_ctps_uf":"MT",
                "author":{
                   "oid":"{oid}",
                   "uupfid":"{uupfid}",
@@ -26,11 +26,11 @@ Retorno:
                }
             },
             {
-               "pf_rg_id":"{id}",
-               "pf_rg":"123123XX",
-               "pf_rg_emissao":"2001-01-01",
-               "pf_rg_uf":"MT",
-               "pf_rg_ent_classe_meta":"{hash}",
+               "pf_ctps_id":"{id}",
+               "pf_ctps":"44444X",
+               "pf_ctps_serie":"AB2",
+               "pf_ctps_emissao":"2001-01-01",
+               "pf_ctps_uf":"MT",
                "author":{
                   "oid":"{oid}",
                   "uupfid":"{uupfid}",
@@ -41,7 +41,7 @@ Retorno:
          ],
          "files":[
             {
-               "pf_rg_file_id":"{id}",
+               "pf_ctps_file_id":"{id}",
                "file_url":"url-image.jpg",
                "width":675,
                "height":325,
@@ -57,11 +57,11 @@ Retorno:
             }
          ],
          "others":{
-            "pf_rg_id":"{id}",
-            "pf_rg":"123123XX",
-            "pf_rg_emissao":"2001-01-01",
-            "pf_rg_uf":"MT",
-            "pf_rg_ent_classe_meta":"{hash}",
+            "pf_ctps_id":"{id}",
+            "pf_ctps":"44444X",
+            "pf_ctps_serie":"AB2",
+            "pf_ctps_emissao":"2001-01-01",
+            "pf_ctps_uf":"MT",
             "author":{
                "oid":"{oid}",
                "uupfid":"{uupfid}",
@@ -76,7 +76,7 @@ Retorno:
 
 # Inserindo uma identidade
 
-### Endpoint: /v1/pessoa-fisica/identidade/
+### Endpoint: /v1/pessoa-fisica/ctps/
 
 > POST
 
