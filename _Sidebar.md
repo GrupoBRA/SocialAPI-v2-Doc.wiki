@@ -121,6 +121,11 @@
 
 ### Telefones
 
+* [Obtendo os telefones](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Telefones-da-pessoa-f%C3%ADsica#obtendo-os-telefones-de-uma-pessoa-f%C3%ADsica)
+* [Inserindo um telefone](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Telefones-da-pessoa-f%C3%ADsica#inserindo-um-telefone)
+* [Alterando um telefone](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Telefones-da-pessoa-f%C3%ADsica#alterando-um-telefone)
+* [Removendo um telefone](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Telefones-da-pessoa-f%C3%ADsica#removendo-um-telefone)
+
 ### Emails
 
 ### Endereços
