@@ -74,9 +74,9 @@ Retorno:
 }
 ```
 
-# Inserindo uma CTPS
+# Inserindo um contrato para uma CTPS
 
-### Endpoint: /v1/pessoa-fisica/ctps/
+### Endpoint: /v1/pessoa-fisica/ctps/contratos/
 
 > POST
 
@@ -84,11 +84,11 @@ Payload:
 
 ```Javascript
 {
+   "pf_ctps_id":"{pf_ctps_id}",
    "pf_id":"{pf_id}",
-   "pf_ctps":"123123XX",
-   "pf_ctps_emissao":"2001-01-01",
-   "pf_ctps_uf":"MT",
-   "pf_ctps_serie":"ABC1",
+   "pf_ctps_contr_inicio":"2001-01-01",
+   "pf_ctps_contr_term":"2001-12-31",
+   "pf_ctps_contr_cnpj":"12658085000189",
    "device":{
       "id":"7df0723b4c86ab59711ea26c66642c47",
       "log":{
@@ -103,9 +103,9 @@ Retorno:
 
 > Status code: 201
 
-# Alterando uma CTPS
+# Alterando um contrato de uma CTPS
 
-### Endpoint: /v1/pessoa-fisica/ctps/{pf_id}/{pf_ctps_hist_id}/
+### Endpoint: /v1/pessoa-fisica/ctps/contratos/{pf_id}/{pf_ctps_contr_hist_id}/
 
 > PUT
 
@@ -113,10 +113,9 @@ Payload:
 
 ```Javascript
 {
-   "pf_ctps":"123123XX",
-   "pf_ctps_emissao":"2001-01-01",
-   "pf_ctps_uf":"MT",
-   "pf_ctps_serie":"ABC1",
+   "pf_ctps_contr_inicio":"2002-01-01",
+   "pf_ctps_contr_term":"2002-12-31",
+   "pf_ctps_contr_cnpj":"10582517000190",
    "device":{
       "id":"7df0723b4c86ab59711ea26c66642c47",
       "log":{
@@ -131,9 +130,9 @@ Retorno:
 
 > Status code: 200
 
-# Removendo uma CTPS
+# Removendo um contrato de uma CTPS
 
-### Endpoint: /v1/pessoa-fisica/ctps/{pf_id}/{pf_ctps_id}/
+### Endpoint: /v1/pessoa-fisica/ctps/contratos/{pf_id}/{pf_ctps_contr_id}/
 
 > DELETE
 
@@ -155,9 +154,9 @@ Retorno:
 
 > Status code: 200
 
-# Vinculando uma imagem a uma CTPS
+# Vinculando uma imagem a um contrato de uma CTPS
 
-### Endpoint: /v1/pessoa-fisica/ctps/doc/
+### Endpoint: /v1/pessoa-fisica/ctps/contratos/doc/
 
 > POST
 
@@ -165,7 +164,7 @@ Payload:
 
 ```Javascript
 {
-   "pf_ctps_id":"{pf_ctps_id}",
+   "pf_ctps_contr_id":"{pf_ctps_contr_id}",
    "file_id":"{file_id}",
    "device":{
       "id":"7df0723b4c86ab59711ea26c66642c47",
@@ -186,7 +185,7 @@ Retorno:
    "success":true,
    "data":{
       "SocialAPI":{
-         "pf_ctps_file_id":"{id}",
+         "pf_ctps_contr_file_id":"{id}",
          "pf_id":"{id}",
          "file_id":"{id}"
       }
@@ -194,9 +193,9 @@ Retorno:
 }
 ```
 
-# Removendo a imagem de uma CTPS
+# Removendo a imagem de um contrato de uma CTPS
 
-### Endpoint: /v1/pessoa-fisica/ctps/{pf_id}/{pf_ctps_file_id}/
+### Endpoint: /v1/pessoa-fisica/ctps/contratos/{pf_id}/{pf_ctps_contr_file_id}/
 
 > DELETE
 
