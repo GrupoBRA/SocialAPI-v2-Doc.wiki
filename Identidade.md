@@ -81,7 +81,7 @@ Retorno:
 
 ### Endpoint: /v1/pessoa-fisica/identidade/flush/{pf_id}/
 
-Retorno conforme [este endpoint]().
+Retorno conforme [este endpoint](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Identidade#obtendo-a-identidade-de-uma-pessoa).
 
 # Inserindo uma identidade
 
