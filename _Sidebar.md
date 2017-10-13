@@ -149,3 +149,13 @@
 * [Removendo um endereço](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Endere%C3%A7os-da-pessoa-f%C3%ADsica#removendo-um-endere%C3%A7o)
 * [Vinculando uma imagem](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Endere%C3%A7os-da-pessoa-f%C3%ADsica#vinculando-uma-imagem-a-um-endere%C3%A7o)
 * [Desvinculando uma imagem](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Endere%C3%A7os-da-pessoa-f%C3%ADsica#removendo-a-imagem-de-um-endere%C3%A7o)
+
+## Dependentes
+
+* [Obtendo os dependentes]()
+* [Inserindo um dependente do tipo pai]()
+* [Inserindo um dependente do tipo mãe]()
+* [Inserindo um dependente do tipo filho]()
+* [Inserindo um dependente do tipo filha]()
+* [Inserindo um dependente do tipo cônjuge]()
+* [Inserindo um dependente do tipo companheiro]()
