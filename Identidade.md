@@ -1,8 +1,8 @@
 # Obtendo a identidade de uma pessoa
 
-### Endpoint: /v1/pessoa-fisica/identidade/{pf_id}/
-
 > GET
+
+### Endpoint: /v1/pessoa-fisica/identidade/{pf_id}/
 
 Retorno:
 
@@ -11,6 +11,7 @@ Retorno:
    "success":true,
    "data":{
       "SocialAPI":{
+         "data_hora_cache": "2017-10-13 12:00:00",
          "revisions":[
             {
                "pf_rg_id":"{id}",
@@ -74,11 +75,19 @@ Retorno:
 }
 ```
 
+# Forçando flush do cache
+
+> GET
+
+### Endpoint: /v1/pessoa-fisica/identidade/flush/{pf_id}/
+
+Retorno conforme [este endpoint]().
+
 # Inserindo uma identidade
 
-### Endpoint: /v1/pessoa-fisica/identidade/
-
 > POST
+
+### Endpoint: /v1/pessoa-fisica/identidade/
 
 Payload:
 
@@ -105,9 +114,9 @@ Retorno:
 
 # Alterando uma identidade
 
-### Endpoint: /v1/pessoa-fisica/identidade/{pf_id}/{pf_rg_id}/
-
 > PUT
+
+### Endpoint: /v1/pessoa-fisica/identidade/{pf_id}/{pf_rg_id}/
 
 Payload:
 
@@ -133,9 +142,9 @@ Retorno:
 
 # Vinculando uma imagem a uma identidade
 
-### Endpoint: /v1/pessoa-fisica/identidade/doc/
-
 > POST
+
+### Endpoint: /v1/pessoa-fisica/identidade/doc/
 
 Payload:
 
@@ -172,9 +181,9 @@ Retorno:
 
 # Removendo a imagem de uma identidade
 
-### Endpoint: /v1/pessoa-fisica/identidade/doc/{pf_id}/{pf_rg_file_id}/
-
 > DELETE
+
+### Endpoint: /v1/pessoa-fisica/identidade/doc/{pf_id}/{pf_rg_file_id}/
 
 Payload:
 
