@@ -14,11 +14,10 @@ Retorno conforme [este endpoint](https://github.com/BRAConsultoria/SocialAPI-v2-
 
 ```Javascript
 {
-  "parent_id":"{id}",
-  "nome": "Vinicius Pozzebon",
-  "cpf": "00202880184",
+  "parent_id":"{pf_id_atual}",
+  "nome": "João Pedro Pozzebon",
   "sexo": "M",
-  "nascimento": "1983-05-18",
+  "nascimento": "2012-09-10",
   "device": {
     "id": "7df0723b4c86ab59711ea26c66642c47",
     "log": {
@@ -26,5 +25,21 @@ Retorno conforme [este endpoint](https://github.com/BRAConsultoria/SocialAPI-v2-
       "lon": -34.8387671
     }
   }
+}
+```
+
+Retorno:
+
+> Status code: 201
+
+```Javascript
+{
+   "success":true,
+   "data":{
+      "SocialAPI":{
+         "pf_id":"aabbccdd",
+         "timestamp":123456
+      }
+   }
 }
 ```
