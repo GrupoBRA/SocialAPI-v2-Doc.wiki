@@ -11,6 +11,7 @@ Retorno:
    "success":true,
    "data":{
       "SocialAPI":{
+         "data_hora_cache":"2017-10-13 11:32:43",
          "pf_id":"abcd123",
          "pf_cpf":"00202880184",
          "pf_nome":"Vinícius Alpha Pozzebon Jr",
