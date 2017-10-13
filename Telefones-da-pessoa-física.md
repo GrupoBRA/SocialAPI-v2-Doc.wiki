@@ -1,3 +1,5 @@
+Issue: https://github.com/BRAConsultoria/SocialAPI-v2/issues/43
+
 # Obtendo os telefones de uma pessoa física
 
 ### Endpoint: /v1/pessoa-fisica/telefones/{pf_id}/
