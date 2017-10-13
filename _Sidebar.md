@@ -152,7 +152,19 @@
 
 ## Dependentes
 
-* [Obtendo os dependentes]()
+### Filho
+
+* [Obtendo filhos]()
+* [Inserindo um filho]()
+* [Alterando um filho]()
+* [Removendo um filho]()
+* [Vinculando uma imagem]()
+* [Desvinculando uma imagem]()
+
+### Filha
+
+* [Obtendo filhas]()
+
 * [Inserindo um dependente do tipo pai]()
 * [Inserindo um dependente do tipo mãe]()
 * [Inserindo um dependente do tipo filho]()
