@@ -1,4 +1,4 @@
-Issue: https://github.com/BRAConsultoria/SocialAPI-v2/issues/43
+Issue: https://github.com/BRAConsultoria/SocialAPI-v2/issues/42
 
 # Obtendo os telefones de uma pessoa física
 
