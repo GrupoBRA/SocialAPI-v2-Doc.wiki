@@ -1,3 +1,5 @@
+Issue: https://github.com/BRAConsultoria/SocialAPI-v2/issues/43
+
 # Obtendo os emails de uma pessoa física
 
 ### Endpoint: /v1/pessoa-fisica/emails/{pf_id}/
