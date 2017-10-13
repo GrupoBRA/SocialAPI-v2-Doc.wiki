@@ -4,100 +4,27 @@
 
 ### Endpoint: /v1/pessoa-fisica/dependentes/filhos/{pf_id}/
 
-Retorno:
+Retorno conforme [este endpoint](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Obtendo-o-perfil-de-uma-pessoa-f%C3%ADsica).
+
+# Inserindo um filho
+
+> POST
+
+### Endpoint: /v1/pessoa-fisica/dependentes/filhos/inserir/
 
 ```Javascript
 {
-   "success":true,
-   "data":{
-      "SocialAPI":{
-         "data_hora_cache":"2017-10-13 11:32:43",
-         "pf_id":"{id}",
-         "pf_cpf":"99999999999",
-         "pf_nome":"João Pedro Pozzebon",
-         "pf_nome_social":null,
-         "pf_nascimento":"2012-09-10",
-         "pf_obito":null,
-         "pf_sexo":"hash",
-         "pf_est_civil":"hash",
-         "pf_escol":"hash",
-         "timestamp":1504285146,
-         "files":{
-            "foto":{
-               "public":[
-                  {
-                     "pf_foto_id":"{pf_foto_id}",
-                     "foto_url":"url-foto.jpg",
-                     "width":675,
-                     "height":325,
-                     "coordinate_x":90,
-                     "coordinate_y":120,
-                     "rotate":90.00,
-                     "author":{
-                        "oid":"{oid}",
-                        "uupfid":"{uupfid}",
-                        "nome":"Vinicius Pozzebon",
-                        "timestamp":"{data_hora}"
-                     }
-                  }
-               ],
-               "private":[
-                  {
-                     "pf_foto_id":"{pf_foto_id}",
-                     "foto_url":"url-foto.jpg",
-                     "width":675,
-                     "height":325,
-                     "coordinate_x":90,
-                     "coordinate_y":120,
-                     "rotate":90.00,
-                     "author":{
-                        "oid":"{oid}",
-                        "uupfid":"{uupfid}",
-                        "nome":"Vinicius Pozzebon",
-                        "timestamp":123123123
-                     }
-                  }
-               ]
-            },
-            "nome_social":[
-               {
-
-               }
-            ],
-            "nascimento":[
-               {
-                  "pf_nasc_file_id":"{id}",
-                  "file_url":"url-image.jpg",
-                  "width":675,
-                  "height":325,
-                  "coordinate_x":90,
-                  "coordinate_y":120,
-                  "rotate":90.00,
-                  "author":{
-                     "oid":"{oid}",
-                     "uupfid":"{uupfid}",
-                     "nome":"Nome do autor",
-                     "timestamp":123123
-                  }
-               }
-            ],
-            "obito":[
-               {
-
-               }
-            ],
-            "est_civil":[
-               {
-
-               }
-            ],
-            "escol":[
-               {
-
-               }
-            ]
-         }
-      }
-   }
+  "parent_id":"{id}",
+  "nome": "Vinicius Pozzebon",
+  "cpf": "00202880184",
+  "sexo": "M",
+  "nascimento": "1983-05-18",
+  "device": {
+    "id": "7df0723b4c86ab59711ea26c66642c47",
+    "log": {
+      "lat": -7.9839111,
+      "lon": -34.8387671
+    }
+  }
 }
 ```
