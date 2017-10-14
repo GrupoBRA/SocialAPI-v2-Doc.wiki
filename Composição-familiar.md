@@ -12,7 +12,7 @@ Retorno:
    "data":{
       "SocialAPI":{
          "data_hora_cache": "2017-10-13 16:57:23",
-         "filhos": [
+         "ytdld6": [
             {
                "pf_id": "{pf_id}",
                "pf_cpf":null,
@@ -35,32 +35,32 @@ Retorno:
                }               
             }
          ],
-         "pais": [
+         "f4p7xc": [
             {
             
             }
          ],
-         "conjuge": [
+         "w8tnca": [
             {
           
             }
          ],        
-         "companheiro": [
+         "tnarzl": [
             {
         
             }
          ],          
-         "pais": [
+         "orad47": [
             {
           
             }
          ],         
-         "netos": [
+         "all2rq": [
             {
 
             }
          ],     
-         "irmaos": [
+         "bqcsnt": [
             {
 
             }
