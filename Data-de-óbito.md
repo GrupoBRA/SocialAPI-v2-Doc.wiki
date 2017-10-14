@@ -111,7 +111,7 @@ Payload:
 
 Retorno:
 
-> Status code: 200
+> Status code: 204
 
 # Vinculando uma imagem a uma data de óbito
 
@@ -172,4 +172,4 @@ Retorno:
 
 Retorno: 
 
-> Status code: 200
+> Status code: 204
