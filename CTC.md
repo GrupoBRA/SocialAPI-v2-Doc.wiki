@@ -161,7 +161,7 @@ Payload:
 
 Retorno:
 
-> Status code: 200
+> Status code: 204
 
 # Vinculando uma imagem a uma CTC
 
@@ -204,7 +204,7 @@ Retorno:
 
 # Removendo a imagem de uma CTC
 
-### Endpoint: /v1/pessoa-fisica/ctc/{pf_id}/{pf_ctc_file_id}/
+### Endpoint: /v1/pessoa-fisica/ctc/doc/{pf_id}/{pf_ctc_file_id}/
 
 > DELETE
 
@@ -224,4 +224,4 @@ Payload:
 
 Retorno:
 
-> Status code: 200
+> Status code: 204
