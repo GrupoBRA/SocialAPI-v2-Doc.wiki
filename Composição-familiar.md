@@ -4,7 +4,71 @@
 
 ### Endpoint: /v1/pessoa-fisica/familia/{pf_id}/
 
-Retorno conforme [este endpoint](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Obtendo-o-perfil-de-uma-pessoa-f%C3%ADsica).
+Retorno:
+
+```Javascript
+{
+   "success":true,
+   "data":{
+      "SocialAPI":{
+         "data_hora_cache": "2017-10-13 16:57:23",
+         "filhos": [
+            {
+               "pf_id": "{pf_id}",
+               "pf_cpf":null,
+               "pf_nome":"Nome do filho",     
+               "pf_nascimento":"1983-05-18",
+               "timestamp":1504285146,
+               "files":{
+                  "foto":{
+                     "public":[
+                        {
+
+                        }
+                     ],
+                     "private":[
+                        {
+
+                        }
+                     ]
+                  }    
+               }               
+            }
+         ],
+         "pais": [
+            {
+            
+            }
+         ],
+         "conjuge": [
+            {
+          
+            }
+         ],        
+         "companheiro": [
+            {
+        
+            }
+         ],          
+         "pais": [
+            {
+          
+            }
+         ],         
+         "netos": [
+            {
+
+            }
+         ],     
+         "irmaos": [
+            {
+
+            }
+         ],              
+      }
+   }
+}
+```
 
 # Vinculando um integrante
 
