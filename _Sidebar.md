@@ -152,7 +152,7 @@
 
 ## Família
 
-* [Obtendo integrantes]()
-* [Vinculando um integrante]()
-* [Desvinculando um integrante]()
+* [Obtendo integrantes](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Composi%C3%A7%C3%A3o-familiar#obtendo-os-integrantes)
+* [Vinculando um integrante](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Composi%C3%A7%C3%A3o-familiar#vinculando-um-integrante)
+* [Desvinculando um integrante](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Composi%C3%A7%C3%A3o-familiar#desvinculando-um-integrante)
 
