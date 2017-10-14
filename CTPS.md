@@ -230,7 +230,7 @@ Retorno:
 
 # Removendo a imagem de uma CTPS
 
-### Endpoint: /v1/pessoa-fisica/ctps/{pf_id}/{pf_ctps_file_id}/
+### Endpoint: /v1/pessoa-fisica/ctps/doc/{pf_id}/{pf_ctps_file_id}/
 
 > DELETE
 
