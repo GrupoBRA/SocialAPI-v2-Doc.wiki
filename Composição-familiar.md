@@ -79,10 +79,8 @@ Retorno:
 ```Javascript
 {
   "pf_id": "{pf_id}",
-  "parent_id":"{pf_id}",
-  "classificacao": "",
-  "sexo": "M",
-  "nascimento": "2012-09-10",
+  "ref_id":"{pf_id}",
+  "clas": "ytdld6",
   "device": {
     "id": "7df0723b4c86ab59711ea26c66642c47",
     "log": {
@@ -97,17 +95,6 @@ Retorno:
 
 > Status code: 201
 
-```Javascript
-{
-   "success":true,
-   "data":{
-      "SocialAPI":{
-         "pf_id":"aabbccdd",
-         "timestamp":123456
-      }
-   }
-}
-```
 
 # Hashes de meta dados
 
