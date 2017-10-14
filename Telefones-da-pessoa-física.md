@@ -204,7 +204,7 @@ Payload:
 
 Retorno:
 
-> Status code: 200
+> Status code: 204
 
 
 ***
@@ -218,7 +218,7 @@ Retorno:
 
 Retorno:
 
-> Status code: 206 (Conteúdo parcial)
+> Status code: 204
 
 # Confirmando o código recebido via SMS
 
