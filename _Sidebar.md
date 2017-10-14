@@ -2,13 +2,18 @@
 
 - [Quick start](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki)
 
-# Pessoa física
+# Cached search
 
-* [Pesquisando pelo CPF](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Pesquisando-pelo-CPF)
-* [Pesquisando pelo nome](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Pesquisando-pelo-Nome)
 * [Obtendo o cache global de pesquisas](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Obtendo-o-cache-global-de-pessoa-f%C3%ADsica)
 * [Obtendo os últimos cadastros acessados pelo usuário](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Obtendo-os-%C3%BAltimos-cadastros-acessados-pelo-usu%C3%A1rio)
 * [Obtendo a classificação de um documento](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Classifica%C3%A7%C3%A3o-de-documentos-digitalizados#obtendo-a-classifica%C3%A7%C3%A3o-de-um-documento)
+
+# Pessoa física
+
+### Pesquisando
+
+* [Pesquisando pelo CPF](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Pesquisando-pelo-CPF)
+* [Pesquisando pelo nome](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Pesquisando-pelo-Nome)
 
 ### Nome
 
