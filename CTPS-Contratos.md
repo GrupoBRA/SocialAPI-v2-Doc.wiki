@@ -158,7 +158,7 @@ Payload:
 
 Retorno:
 
-> Status code: 200
+> Status code: 204
 
 # Vinculando uma imagem a um contrato de uma CTPS
 
@@ -201,7 +201,7 @@ Retorno:
 
 # Removendo a imagem de um contrato de uma CTPS
 
-### Endpoint: /v1/pessoa-fisica/ctps/contratos/{pf_id}/{pf_ctps_contr_file_id}/
+### Endpoint: /v1/pessoa-fisica/ctps/contratos/doc/{pf_id}/{pf_ctps_contr_file_id}/
 
 > DELETE
 
@@ -221,4 +221,4 @@ Payload:
 
 Retorno:
 
-> Status code: 200
+> Status code: 204
