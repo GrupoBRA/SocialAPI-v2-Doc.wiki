@@ -228,7 +228,7 @@ Payload:
 
 Retorno:
 
-> Status code: 200
+> Status code: 204
 
 # Vinculando uma imagem a um endereço
 
@@ -291,4 +291,4 @@ Payload:
 
 Retorno:
 
-> Status code: 200
+> Status code: 204
