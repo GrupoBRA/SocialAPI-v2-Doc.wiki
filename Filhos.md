@@ -14,7 +14,7 @@ Retorno conforme [este endpoint](https://github.com/BRAConsultoria/SocialAPI-v2-
 
 ```Javascript
 {
-  "parent_id":"{pf_id_atual}",
+  "parent_id":"{pf_id}",
   "nome": "João Pedro Pozzebon",
   "sexo": "M",
   "nascimento": "2012-09-10",
