@@ -1,8 +1,8 @@
-# Iniciando 
+### Iniciando 
 
 - [Quick start](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki)
 
-# Cached search
+### Cached search
 
 * [Obtendo o cache global de pesquisas](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Obtendo-o-cache-global-de-pessoa-f%C3%ADsica)
 * [Obtendo os últimos cadastros acessados pelo usuário](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Obtendo-os-%C3%BAltimos-cadastros-acessados-pelo-usu%C3%A1rio)
