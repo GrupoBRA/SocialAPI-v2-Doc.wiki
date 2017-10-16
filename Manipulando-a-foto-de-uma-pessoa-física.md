@@ -50,7 +50,8 @@ Retorno:
 }
 ```
 
-# Inserindo uma foto
+### Inserindo uma foto
+# Vinculando uma foto
 
 ### Endpoint: /v1/pessoa-fisica/foto/
 
@@ -90,7 +91,8 @@ Retorno:
 }
 ```
 
-# Alterando uma foto
+### Alterando uma foto
+# Alterando a privacidade de uma foto
 
 O atributo privacidade da foto do perfil de uma pessoa pode ser alterado através deste endpoint.
 
@@ -115,7 +117,8 @@ Retorno:
 
 > Status code: 200
 
-# Removendo uma foto
+### Removendo uma foto
+# Desvinculando uma foto
 
 ### Endpoint: /v1/pessoa-fisica/foto/doc/{pf_id}/{pf_foto_id}/
 
