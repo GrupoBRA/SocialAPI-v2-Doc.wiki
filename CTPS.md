@@ -1,8 +1,6 @@
 # Obtendo as CTPS's de uma pessoa
-
-### Endpoint: /v1/pessoa-fisica/ctps/{pf_id}/
-
 > GET
+### Endpoint: /v1/pessoa-fisica/ctps/{pf_id}/
 
 Retorno:
 
@@ -108,11 +106,13 @@ Retorno:
 }
 ```
 
+# Forçando o flush do cache
+> GET
+### Endpoint: /v1/pessoa-fisica/ctps/flush/{pf_id}/
+
 # Inserindo uma CTPS
-
-### Endpoint: /v1/pessoa-fisica/ctps/
-
 > POST
+### Endpoint: /v1/pessoa-fisica/ctps/
 
 Payload:
 
@@ -138,10 +138,8 @@ Retorno:
 > Status code: 201
 
 # Alterando uma CTPS
-
-### Endpoint: /v1/pessoa-fisica/ctps/{pf_id}/{pf_ctps_hist_id}/
-
 > PUT
+### Endpoint: /v1/pessoa-fisica/ctps/{pf_id}/{pf_ctps_hist_id}/
 
 Payload:
 
@@ -190,10 +188,8 @@ Retorno:
 > Status code: 204
 
 # Vinculando uma imagem a uma CTPS
-
-### Endpoint: /v1/pessoa-fisica/ctps/doc/
-
 > POST
+### Endpoint: /v1/pessoa-fisica/ctps/doc/
 
 Payload:
 
@@ -229,10 +225,8 @@ Retorno:
 ```
 
 # Removendo a imagem de uma CTPS
-
-### Endpoint: /v1/pessoa-fisica/ctps/doc/{pf_id}/{pf_ctps_file_id}/
-
 > DELETE
+### Endpoint: /v1/pessoa-fisica/ctps/doc/{pf_id}/{pf_ctps_file_id}/
 
 Payload:
 
