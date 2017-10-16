@@ -92,6 +92,7 @@
 * Manipulando a CTPS
 
   * [Obtendo a lista de CTPS's](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/CTPS#obtendo-as-ctpss-de-uma-pessoa)
+    * [Flush](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/CTPS#for%C3%A7ando-o-flush-do-cache)
   * [Inserindo uma CTPS](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/CTPS#inserindo-uma-ctps)
   * [Alterando uma CTPS](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/CTPS#alterando-uma-ctps)
   * [Removendo uma CTPS](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/CTPS#removendo-uma-ctps)
