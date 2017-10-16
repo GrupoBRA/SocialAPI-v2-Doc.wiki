@@ -110,6 +110,8 @@ Retorno:
 > GET
 ### Endpoint: /v1/pessoa-fisica/ctps/flush/{pf_id}/
 
+Retorno conforme [o endpoint](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/CTPS#obtendo-as-ctpss-de-uma-pessoa).
+
 # Inserindo uma CTPS
 > POST
 ### Endpoint: /v1/pessoa-fisica/ctps/
