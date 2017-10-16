@@ -1,8 +1,6 @@
 # Obtendo as CTC's de uma pessoa
-
-### Endpoint: /v1/pessoa-fisica/ctc/{pf_id}/
-
 > GET
+### Endpoint: /v1/pessoa-fisica/ctc/{pf_id}/
 
 Retorno:
 
@@ -82,11 +80,15 @@ Retorno:
 }
 ```
 
+# Forçando o flush do cache
+> GET
+### Endpoint: /v1/pessoa-fisica/ctc/flush/{pf_id}/
+
+Retorno conforme [o endpoint](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/CTC#obtendo-as-ctcs-de-uma-pessoa).
+
 # Inserindo uma CTC
-
-### Endpoint: /v1/pessoa-fisica/ctc/
-
 > POST
+### Endpoint: /v1/pessoa-fisica/ctc/
 
 Payload:
 
@@ -112,10 +114,8 @@ Retorno:
 > Status code: 201
 
 # Alterando uma CTC
-
-### Endpoint: /v1/pessoa-fisica/ctc/{pf_id}/{pf_ctc_hist_id}/
-
 > PUT
+### Endpoint: /v1/pessoa-fisica/ctc/{pf_id}/{pf_ctc_hist_id}/
 
 Payload:
 
@@ -140,10 +140,8 @@ Retorno:
 > Status code: 200
 
 # Removendo uma CTC
-
-### Endpoint: /v1/pessoa-fisica/ctc/{pf_id}/{pf_ctc_id}/
-
 > DELETE
+### Endpoint: /v1/pessoa-fisica/ctc/{pf_id}/{pf_ctc_id}/
 
 Payload:
 
@@ -164,10 +162,8 @@ Retorno:
 > Status code: 204
 
 # Vinculando uma imagem a uma CTC
-
-### Endpoint: /v1/pessoa-fisica/ctc/doc/
-
 > POST
+### Endpoint: /v1/pessoa-fisica/ctc/doc/
 
 Payload:
 
@@ -203,10 +199,8 @@ Retorno:
 ```
 
 # Removendo a imagem de uma CTC
-
-### Endpoint: /v1/pessoa-fisica/ctc/doc/{pf_id}/{pf_ctc_file_id}/
-
 > DELETE
+### Endpoint: /v1/pessoa-fisica/ctc/doc/{pf_id}/{pf_ctc_file_id}/
 
 Payload:
 
