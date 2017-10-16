@@ -124,6 +124,7 @@
 * Contratos de uma CTC
 
   * [Obtendo os contratos](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/CTC-Contratos#obtendo-os-contratos-de-uma-ctc)
+    * [Flush](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/CTC-Contratos#for%C3%A7ando-o-flush-do-cache)
   * [Inserindo um contrato](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/CTC-Contratos#inserindo-um-contrato-para-uma-ctc)
   * [Alterando um contrato](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/CTC-Contratos#alterando-um-contrato-de-uma-ctc)
   * [Removendo um contrato](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/CTC-Contratos#removendo-um-contrato-de-uma-ctc)
