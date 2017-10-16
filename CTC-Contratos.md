@@ -1,8 +1,6 @@
 # Obtendo os contratos de uma CTC
-
-### Endpoint: /v1/pessoa-fisica/ctc/contratos/{pf_id}/{pf_ctc_id}/
-
 > GET
+### Endpoint: /v1/pessoa-fisica/ctc/contratos/{pf_id}/{pf_ctc_id}/
 
 Retorno:
 
@@ -99,18 +97,14 @@ Retorno:
 ```
 
 # Forçando o flush do cache
-
-### Endpoint: /v1/pessoa-fisica/ctc/contratos/flush/{pf_id}/
-
 > GET
+### Endpoint: /v1/pessoa-fisica/ctc/contratos/flush/{pf_id}/
 
 Retorno conforme [este endpoint](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/CTC-Contratos#obtendo-os-contratos-de-uma-ctc).
 
 # Inserindo um contrato para uma CTC
-
-### Endpoint: /v1/pessoa-fisica/ctc/contratos/
-
 > POST
+### Endpoint: /v1/pessoa-fisica/ctc/contratos/
 
 Payload:
 
@@ -142,10 +136,8 @@ Retorno:
 > Status code: 201
 
 # Alterando um contrato de uma CTC
-
-### Endpoint: /v1/pessoa-fisica/ctc/contratos/{pf_id}/{pf_ctc_contr_hist_id}/
-
 > PUT
+### Endpoint: /v1/pessoa-fisica/ctc/contratos/{pf_id}/{pf_ctc_contr_hist_id}/
 
 Payload:
 
@@ -175,10 +167,8 @@ Retorno:
 > Status code: 200
 
 # Removendo um contrato de uma CTC
-
-### Endpoint: /v1/pessoa-fisica/ctc/contratos/{pf_id}/{pf_ctc_contr_id}/
-
 > DELETE
+### Endpoint: /v1/pessoa-fisica/ctc/contratos/{pf_id}/{pf_ctc_contr_id}/
 
 Payload:
 
@@ -199,10 +189,8 @@ Retorno:
 > Status code: 204
 
 # Vinculando uma imagem a um contrato de uma CTC
-
-### Endpoint: /v1/pessoa-fisica/ctc/contratos/doc/
-
 > POST
+### Endpoint: /v1/pessoa-fisica/ctc/contratos/doc/
 
 Payload:
 
@@ -238,10 +226,8 @@ Retorno:
 ```
 
 # Removendo a imagem de um contrato de uma CTC
-
-### Endpoint: /v1/pessoa-fisica/ctc/contratos/doc/{pf_id}/{pf_ctc_contr_file_id}/
-
 > DELETE
+### Endpoint: /v1/pessoa-fisica/ctc/contratos/doc/{pf_id}/{pf_ctc_contr_file_id}/
 
 Payload:
 
