@@ -78,19 +78,6 @@ Retorno:
 
 > Status code: 201
 
-```Javascript
-{
-   "success":true,
-   "data":{
-      "SocialAPI":{
-         "pf_foto_id":"{id}",
-         "pf_id":"{id}",
-         "file_id":"{id}"
-      }
-   }
-}
-```
-
 ### Alterando uma foto
 # Alterando a privacidade de uma foto
 
