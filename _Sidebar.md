@@ -2,7 +2,7 @@
 
 - [Quick start](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki)
 
-### Cached result
+### Cached results
 
 * [Obtendo o cache global de pesquisas](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Obtendo-o-cache-global-de-pessoa-f%C3%ADsica)
 * [Obtendo os últimos cadastros acessados pelo usuário](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Obtendo-os-%C3%BAltimos-cadastros-acessados-pelo-usu%C3%A1rio)
@@ -114,6 +114,7 @@
 * Manipulando a CTC
 
   * [Obtendo a lista de CTC's](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/CTC#obtendo-as-ctcs-de-uma-pessoa)
+    * [Flush](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/CTC#for%C3%A7ando-o-flush-do-cache)
   * [Inserindo uma CTC](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/CTC#inserindo-uma-ctc)
   * [Alterando uma CTC](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/CTC#alterando-uma-ctc)
   * [Removendo uma CTC](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/CTC#removendo-uma-ctc)
