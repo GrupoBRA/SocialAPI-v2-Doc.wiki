@@ -1,8 +1,6 @@
 # Obtendo os contratos de uma CTPS
-
-### Endpoint: /v1/pessoa-fisica/ctps/contratos/{pf_id}/{pf_ctps_id}/
-
 > GET
+### Endpoint: /v1/pessoa-fisica/ctps/contratos/{pf_id}/{pf_ctps_id}/
 
 Retorno:
 
@@ -80,11 +78,15 @@ Retorno:
 }
 ```
 
+# Forçando o flush do cache
+> GET
+### Endpoint: /v1/pessoa-fisica/ctps/contratos/flush/{pf_id}/{pf_ctps_id}/
+
+Retorno conforme [o endpoint](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/CTPS-Contratos#obtendo-os-contratos-de-uma-ctps).
+
 # Inserindo um contrato para uma CTPS
-
-### Endpoint: /v1/pessoa-fisica/ctps/contratos/
-
 > POST
+### Endpoint: /v1/pessoa-fisica/ctps/contratos/
 
 Payload:
 
@@ -110,10 +112,8 @@ Retorno:
 > Status code: 201
 
 # Alterando um contrato de uma CTPS
-
-### Endpoint: /v1/pessoa-fisica/ctps/contratos/{pf_id}/{pf_ctps_contr_hist_id}/
-
 > PUT
+### Endpoint: /v1/pessoa-fisica/ctps/contratos/{pf_id}/{pf_ctps_contr_hist_id}/
 
 Payload:
 
@@ -137,10 +137,8 @@ Retorno:
 > Status code: 200
 
 # Removendo um contrato de uma CTPS
-
-### Endpoint: /v1/pessoa-fisica/ctps/contratos/{pf_id}/{pf_ctps_contr_id}/
-
 > DELETE
+### Endpoint: /v1/pessoa-fisica/ctps/contratos/{pf_id}/{pf_ctps_contr_id}/
 
 Payload:
 
@@ -161,10 +159,8 @@ Retorno:
 > Status code: 204
 
 # Vinculando uma imagem a um contrato de uma CTPS
-
-### Endpoint: /v1/pessoa-fisica/ctps/contratos/doc/
-
 > POST
+### Endpoint: /v1/pessoa-fisica/ctps/contratos/doc/
 
 Payload:
 
@@ -200,10 +196,8 @@ Retorno:
 ```
 
 # Removendo a imagem de um contrato de uma CTPS
-
-### Endpoint: /v1/pessoa-fisica/ctps/contratos/doc/{pf_id}/{pf_ctps_contr_file_id}/
-
 > DELETE
+### Endpoint: /v1/pessoa-fisica/ctps/contratos/doc/{pf_id}/{pf_ctps_contr_file_id}/
 
 Payload:
 
