@@ -102,6 +102,7 @@
 * Contratos de uma CTPS
 
   * [Obtendo os contratos](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/CTPS-Contratos#obtendo-os-contratos-de-uma-ctps)
+    * [Flush](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/CTPS-Contratos#for%C3%A7ando-o-flush-do-cache)
   * [Inserindo um contrato](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/CTPS-Contratos#inserindo-um-contrato-para-uma-ctps)
   * [Alterando um contrato](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/CTPS-Contratos#alterando-um-contrato-de-uma-ctps)
   * [Removendo um contrato](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/CTPS-Contratos#removendo-um-contrato-de-uma-ctps)
