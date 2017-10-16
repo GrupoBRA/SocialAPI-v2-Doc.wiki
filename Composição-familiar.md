@@ -70,6 +70,14 @@ Retorno:
 }
 ```
 
+# Forçando o flush do cache
+
+> GET
+
+### Endpoint: /v1/pessoa-fisica/familia/flush/{pf_id}/
+
+Retorno conforme [o endpoint](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Composi%C3%A7%C3%A3o-familiar#obtendo-os-integrantes).
+
 # Vinculando um integrante
 
 > POST
