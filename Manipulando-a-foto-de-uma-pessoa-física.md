@@ -1,3 +1,5 @@
+Issue: https://github.com/BRAConsultoria/SocialAPI-v2/issues/40
+
 # Obtendo fotos de uma pessoa
 
 ### Endpoint: /v1/pessoa-fisica/foto/{pf_id}/
