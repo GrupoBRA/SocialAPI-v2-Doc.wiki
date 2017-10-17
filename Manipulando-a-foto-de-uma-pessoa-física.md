@@ -107,7 +107,7 @@ Retorno:
 ### Removendo uma foto
 # Desvinculando uma foto
 
-### Endpoint: /v1/pessoa-fisica/foto/doc/{pf_id}/{pf_foto_id}/
+### Endpoint: /v1/pessoa-fisica/foto/{pf_id}/{pf_foto_id}/
 
 > Método: DELETE
 
