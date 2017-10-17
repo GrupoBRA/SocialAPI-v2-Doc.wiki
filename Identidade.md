@@ -13,7 +13,6 @@ Retorno:
    "success":true,
    "data":{
       "SocialAPI":{
-         "data_hora_cache": "2017-10-13 12:00:00",
          "revisions":[
             {
                "pf_rg_id":"{id}",
@@ -59,19 +58,21 @@ Retorno:
                }
             }
          ],
-         "others":{
-            "pf_rg_id":"{id}",
-            "pf_rg":"123123XX",
-            "pf_rg_emissao":"2001-01-01",
-            "pf_rg_uf":"MT",
-            "pf_rg_ent_classe_meta":"{hash}",
-            "author":{
-               "oid":"{oid}",
-               "uupfid":"{uupfid}",
-               "nome":"Nome do autor",
-               "timestamp":123123
+         "others":[
+            {
+               "pf_rg_id":"{id}",
+               "pf_rg":"123123XX",
+               "pf_rg_emissao":"2001-01-01",
+               "pf_rg_uf":"MT",
+               "pf_rg_ent_classe_meta":"{hash}",
+               "author":{
+                  "oid":"{oid}",
+                  "uupfid":"{uupfid}",
+                  "nome":"Nome do autor",
+                  "timestamp":123123
+               }
             }
-         }
+         ]
       }
    }
 }
