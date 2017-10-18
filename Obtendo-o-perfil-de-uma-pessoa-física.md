@@ -117,6 +117,12 @@ Retorno:
 * Analfabeto -> wgp8jw
 * Ensino primário -> kqark5
 
+### Estado civil
+
+* Opções da select -> k10lj5
+* Solteiro -> sy77y6
+* Casado -> t5f9wm
+
 ***
 
 Issue de referência: https://github.com/BRAConsultoria/SocialAPI-v2/issues/3
