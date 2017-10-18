@@ -15,6 +15,7 @@ Retorno:
       "SocialAPI":{
          "cnbbg1":{
             "doc_label":"cnbbg1",
+            "id":"{id}",
             "pf_nome_social_file_id":"{id}",
             "file_url":"url-image.jpg",
             "width":675,
@@ -31,6 +32,7 @@ Retorno:
          },
          "j8rzfu":{
             "doc_label":"j8rzfu",
+            "id":"{id}",
             "pf_nasc_file_id":"{id}",
             "file_url":"url-image.jpg",
             "width":675,
