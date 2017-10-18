@@ -11,7 +11,6 @@ Retorno:
    "success":true,
    "data":{
       "SocialAPI":{
-         "data_hora_cache":"2017-10-13 11:32:43",
          "pf_id":"abcd123",
          "pf_cpf":"00202880184",
          "pf_nome":"Vinícius Alpha Pozzebon Jr",
@@ -23,9 +22,10 @@ Retorno:
          "pf_escol":"hash",
          "timestamp":1504285146,
          "files":{
-            "foto":{
+            "wa9tia":{
                "public":[
                   {
+                     "id":"{pf_foto_id}",
                      "pf_foto_id":"{pf_foto_id}",
                      "foto_url":"url-foto.jpg",
                      "width":675,
@@ -43,6 +43,7 @@ Retorno:
                ],
                "private":[
                   {
+                     "id":"{pf_foto_id}",
                      "pf_foto_id":"{pf_foto_id}",
                      "foto_url":"url-foto.jpg",
                      "width":675,
@@ -59,13 +60,14 @@ Retorno:
                   }
                ]
             },
-            "nome_social":[
+            "cnbbg1":[
                {
 
                }
             ],
-            "nascimento":[
+            "j8rzfu":[
                {
+                  "id":"{id}",
                   "pf_nasc_file_id":"{id}",
                   "file_url":"url-image.jpg",
                   "width":675,
@@ -81,17 +83,17 @@ Retorno:
                   }
                }
             ],
-            "obito":[
+            "b1f25k":[
                {
 
                }
             ],
-            "est_civil":[
+            "kilwf3":[
                {
 
                }
             ],
-            "escol":[
+            "cjiy3i":[
                {
 
                }
