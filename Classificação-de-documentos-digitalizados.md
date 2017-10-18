@@ -13,7 +13,7 @@ Retorno:
    "success":true,
    "data":{
       "SocialAPI":{
-         "nome_social":{
+         "cnbbg1":{
             "doc_label":"cnbbg1",
             "pf_nome_social_file_id":"{id}",
             "file_url":"url-image.jpg",
@@ -29,7 +29,7 @@ Retorno:
                "timestamp":123123
             }
          },
-         "nascimento":{
+         "j8rzfu":{
             "doc_label":"j8rzfu",
             "pf_nasc_file_id":"{id}",
             "file_url":"url-image.jpg",
