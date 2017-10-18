@@ -102,6 +102,15 @@ Retorno:
 }
 ```
 
+# Hashes
+
+### Sexo
+
+* Opções da select -> eynm8d
+* Masculino -> hk855s
+* Feminino -> fk855s
+* Outro -> u7yd58
+
 ***
 
 Issue de referência: https://github.com/BRAConsultoria/SocialAPI-v2/issues/3
