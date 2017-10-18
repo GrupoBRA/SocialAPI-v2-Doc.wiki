@@ -73,6 +73,7 @@
 
 * [Inserindo uma pessoa](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Inserindo-uma-pessoa-f%C3%ADsica)
 * [Obtendo o perfil de uma pessoa](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Obtendo-o-perfil-de-uma-pessoa-f%C3%ADsica)
+  * [Hashes](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Obtendo-o-perfil-de-uma-pessoa-f%C3%ADsica#hashes)
 * [Obter atualizações mais recentes](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Obter-atualiza%C3%A7%C3%B5es-mais-recentes-do-perfil)
 * [Alterando o perfil de uma pessoa](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Alterando-o-perfil-de-uma-pessoa-f%C3%ADsica)
 
