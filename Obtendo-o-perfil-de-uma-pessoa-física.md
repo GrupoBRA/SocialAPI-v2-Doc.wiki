@@ -111,6 +111,12 @@ Retorno:
 * Feminino -> fk855s
 * Outro -> u7yd58
 
+### Escolaridade
+
+* Opções da select -> h8z10p
+* Analfabeto -> wgp8jw
+* Ensino primário -> kqark5
+
 ***
 
 Issue de referência: https://github.com/BRAConsultoria/SocialAPI-v2/issues/3
