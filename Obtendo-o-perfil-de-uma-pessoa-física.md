@@ -1,10 +1,8 @@
-### Endpoint: /v1/pessoa-fisica/perfil/{pf_id}/
-
 > Método: GET
 
-Retorno:
+### Endpoint: /v1/pessoa-fisica/perfil/{pf_id}/
 
-> Status code: 200
+Retorno:
 
 ```Javascript
 {
@@ -103,6 +101,8 @@ Retorno:
    }
 }
 ```
+
+_As hashes da posição "files" estão disponíveis [nesta página](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Classifica%C3%A7%C3%A3o-de-documentos-digitalizados#defini%C3%A7%C3%A3o-das-hashes-via-metaapi)._
 
 # Hashes
 
