@@ -68,3 +68,5 @@ Retorno:
 - uw7l3t -> Contrato de Trabalho -> [pf_ctps_contr_file]
 - rfgp1s -> Comprovante de Residência -> [end_file]
 - eoaedt -> Certidão de Tempo de Contribuição -> [pf_ctc_file]
+- mw7ejh -> Prova de Vida
+- wxgu4d -> Outros
