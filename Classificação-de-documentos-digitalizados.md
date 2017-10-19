@@ -54,6 +54,7 @@ Retorno:
 
 # Definição das hashes via MetaAPI
 
+- doc_class -> [s4ljz9,cnbbg1,me1zbp,kilwf3,cjiy3i,j8rzfu,b1f25k,wa9tia,dhar00,ydog05,uw7l3t,rfgp1s,eoaedt]
 - s4ljz9 -> [pf_nome_file]
 - cnbbg1 -> [pf_nome_social_file]
 - me1zbp -> [pf_cpf_file]
