@@ -77,22 +77,23 @@ Retorno:
                }
             }
          ],
-         "others":{
-            "pf_tel_id":"{id}",
-            "tel_id":"{id}",
-            "tel_tipo":"F|M",
-            "tel_ddi":55,
-            "tel_ddd":81,
-            "tel_prefixo":"99777",
-            "tel_sufixo":"6667",
-            "tel_verif":0,
-            "author":{
-               "oid":"{oid}",
-               "uupfid":"{uupfid}",
-               "nome":"Nome do autor",
-               "timestamp":123123
+         "others":[
+            {
+               "tel_id":"{id}",
+               "tel_tipo":"F|M",
+               "tel_ddi":55,
+               "tel_ddd":81,
+               "tel_prefixo":"99777",
+               "tel_sufixo":"6667",
+               "tel_verif":0,
+               "author":{
+                  "oid":"{oid}",
+                  "uupfid":"{uupfid}",
+                  "nome":"Nome do autor",
+                  "timestamp":123123
+               }
             }
-         }
+         ]
       }
    }
 }
