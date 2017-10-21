@@ -61,6 +61,46 @@ Exemplos:
 }
 ```
 
+# Obtendo tipos de documento vinculados à uma imagem
+
+> GET
+
+### Endpoint: /v1/pessoa-fisica/document/{pf_id}/id/{file_id}/
+
+Retorno:
+
+```Javascript
+{
+   "success":true,
+   "data":{
+      "SocialAPI":{
+         "cnbbg1":[
+            {
+               "file_id":"{id}",
+               "author":{
+                  "oid":"{oid}",
+                  "uupfid":"{uupfid}",
+                  "nome":"Nome do autor",
+                  "timestamp":123123
+               }
+            }
+         ],
+         "j8rzfu":[
+            {
+               "file_id":"{id}",
+               "author":{
+                  "oid":"{oid}",
+                  "uupfid":"{uupfid}",
+                  "nome":"Nome do autor",
+                  "timestamp":123123
+               }
+            }
+         ]
+      }
+   }
+}
+```
+
 # Vinculando ou desvinculando uma imagem a um (ou mais) tipo(s) de documento(s)
 
 > PUT
