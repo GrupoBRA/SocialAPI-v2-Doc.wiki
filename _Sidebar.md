@@ -24,45 +24,33 @@
 
 * [Obtendo o nome](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Nome#obtendo-o-nome-de-uma-pessoa)
 * [Alterando o nome](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Nome#alterando-o-nome-de-uma-pessoa)
-* [Vinculando uma imagem](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Nome#vinculando-uma-imagem-a-um-nome)
-* [Removendo uma imagem](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Nome#removendo-o-v%C3%ADnculo-de-uma-imagem-de-um-nome)
 
 ### Nome social
 
 * [Obtendo o nome social](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Nome-social#obtendo-o-nome-social-de-uma-pessoa)
 * [Alterando o nome social](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Nome-social#alterando-o-nome-social-de-uma-pessoa)
-* [Vinculando uma imagem](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Nome-social#vinculando-uma-imagem-a-um-nome-social)
-* [Removendo uma imagem](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Nome-social#removendo-o-v%C3%ADnculo-de-uma-imagem-de-um-nome)
 
 ### Data de nascimento
 
 * [Obtendo a data de nascimento](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Data-de-nascimento#obtendo-a-data-de-nascimento)
 * [Alterando a data de nascimento](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Data-de-nascimento#alterando-a-data-de-nascimento)
-* [Vinculando uma imagem](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Data-de-nascimento#vinculando-uma-imagem-a-uma-data-de-nascimento)
-* [Removendo uma imagem vinculada](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Data-de-nascimento#removendo-uma-imagem-vinculada)
 
 ### Data de óbito
 
 * [Obtendo a data de óbito](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Data-de-%C3%B3bito#obtendo-a-data-de-%C3%B3bito)
 * [Alterando a data de óbito](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Data-de-%C3%B3bito#alterando-a-data-de-%C3%B3bito)
 * [Removendo uma data de óbito](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Data-de-%C3%B3bito#removendo-uma-data-de-%C3%B3bito)
-* [Vinculando uma imagem](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Data-de-%C3%B3bito#vinculando-uma-imagem-a-uma-data-de-%C3%B3bito)
-* [Removendo uma imagem vinculada](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Data-de-%C3%B3bito#removendo-uma-imagem-vinculada)
 
 
 ### Estado civil
 
 * [Obtendo o estado civil](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Estado-civil#obtendo-o-estado-civil)
 * [Alterando o estado civil](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Estado-civil#alterando-o-estado-civil)
-* [Vinculando uma imagem](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Estado-civil#vinculando-uma-imagem-ao-estado-civil)
-* [Removendo uma imagem vinculada](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Estado-civil#removendo-uma-imagem-vinculada)
 
 ### Escolaridade
 
 * [Obtendo a escolaridade](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Escolaridade#obtendo-a-escolaridade)
 * [Alterando a escolaridade](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Escolaridade#alterando-a-escolaridade)
-* [Vinculando uma imagem](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Escolaridade#vinculando-uma-imagem-a-escolaridade)
-* [Removendo uma imagem vinculada](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Escolaridade#removendo-uma-imagem-vinculada)
 
 ### Foto do perfil
 
@@ -87,8 +75,6 @@
   * [Flush](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Identidade#for%C3%A7ando-flush-do-cache)
 * [Inserindo a identidade](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Identidade#inserindo-uma-identidade)
 * [Alterando a identidade](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Identidade#alterando-uma-identidade)
-* [Vinculando uma imagem a uma identidade](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Identidade#vinculando-uma-imagem-a-uma-identidade)
-* [Desvinculando uma imagem de uma identidade](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Identidade#removendo-a-imagem-de-uma-identidade)
 
 ### CTPS
 
@@ -99,8 +85,6 @@
   * [Inserindo uma CTPS](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/CTPS#inserindo-uma-ctps)
   * [Alterando uma CTPS](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/CTPS#alterando-uma-ctps)
   * [Removendo uma CTPS](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/CTPS#removendo-uma-ctps)
-  * [Vinculando uma imagem](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/CTPS#vinculando-uma-imagem-a-uma-ctps)
-  * [Desvinculando uma imagem](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/CTPS#removendo-a-imagem-de-uma-ctps)
 
 * Contratos de uma CTPS
 
@@ -109,8 +93,6 @@
   * [Inserindo um contrato](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/CTPS-Contratos#inserindo-um-contrato-para-uma-ctps)
   * [Alterando um contrato](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/CTPS-Contratos#alterando-um-contrato-de-uma-ctps)
   * [Removendo um contrato](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/CTPS-Contratos#removendo-um-contrato-de-uma-ctps)
-  * [Vinculando uma imagem](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/CTPS-Contratos#vinculando-uma-imagem-a-um-contrato-de-uma-ctps)
-  * [Desvinculando uma imagem](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/CTPS-Contratos#removendo-a-imagem-de-um-contrato-de-uma-ctps)
 
 ### CTC
 
@@ -121,8 +103,6 @@
   * [Inserindo uma CTC](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/CTC#inserindo-uma-ctc)
   * [Alterando uma CTC](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/CTC#alterando-uma-ctc)
   * [Removendo uma CTC](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/CTC#removendo-uma-ctc)
-  * [Vinculando uma imagem](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/CTC#vinculando-uma-imagem-a-uma-ctc)
-  * [Desvinculando uma imagem](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/CTC#removendo-a-imagem-de-uma-ctc)
 
 * Contratos de uma CTC
 
@@ -131,8 +111,6 @@
   * [Inserindo um contrato](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/CTC-Contratos#inserindo-um-contrato-para-uma-ctc)
   * [Alterando um contrato](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/CTC-Contratos#alterando-um-contrato-de-uma-ctc)
   * [Removendo um contrato](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/CTC-Contratos#removendo-um-contrato-de-uma-ctc)
-  * [Vinculando uma imagem](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/CTC-Contratos#vinculando-uma-imagem-a-um-contrato-de-uma-ctc)
-  * [Desvinculando uma imagem](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/CTC-Contratos#removendo-a-imagem-de-um-contrato-de-uma-ctc)
 
 ## Contatos
 
@@ -163,8 +141,6 @@
 * [Inserindo um endereço](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Endere%C3%A7os-da-pessoa-f%C3%ADsica#inserindo-um-endere%C3%A7o)
 * [Alterando um endereço](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Endere%C3%A7os-da-pessoa-f%C3%ADsica#alterando-um-endere%C3%A7o)
 * [Removendo um endereço](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Endere%C3%A7os-da-pessoa-f%C3%ADsica#removendo-um-endere%C3%A7o)
-* [Vinculando uma imagem](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Endere%C3%A7os-da-pessoa-f%C3%ADsica#vinculando-uma-imagem-a-um-endere%C3%A7o)
-* [Desvinculando uma imagem](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Endere%C3%A7os-da-pessoa-f%C3%ADsica#removendo-a-imagem-de-um-endere%C3%A7o)
 
 ## Família
 
