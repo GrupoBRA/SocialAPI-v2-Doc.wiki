@@ -9,6 +9,8 @@
 
 ### Miscelânea
 
+* [Obtendo imagens por tipo de documento](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Arquivos-e-documentos#obtendo-as-imagens-pelo-tipo-de-documento)
+* [Vinculando e desvinculando imagem a tipos de documentos](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Arquivos-e-documentos#vinculando-ou-desvinculando-uma-imagem-a-um-ou-mais-tipos-de-documentos)
 * [Obtendo a classificação de um documento](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Classifica%C3%A7%C3%A3o-de-documentos-digitalizados#obtendo-a-classifica%C3%A7%C3%A3o-de-um-documento)
 
 # Pessoa física
