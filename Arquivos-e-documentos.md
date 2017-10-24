@@ -6,7 +6,7 @@
 
 # Obtendo as imagens pelo tipo de documento
 
-### Endpoint: /v1/pessoa-fisica/document/{pf_id}/type/{param}/
+### Endpoint: /v1/pessoa-fisica/document/{pf_id}/{param}/
 
 A variável {param} aceita as possibilidades abaixo, além de aceitar receber mais de um tipo, sendo separados os valores por vírgula:
 
@@ -21,13 +21,13 @@ A variável {param} aceita as possibilidades abaixo, além de aceitar receber ma
 Exemplos:
 
 - **Retornando todas as imagens vinculadas à pessoa:**
-  - /v1/pessoa-fisica/document/{pf_id}/type/all/
+  - /v1/pessoa-fisica/document/{pf_id}/all/
 
 - **Retornando imagens do tipo CPF:**
-  - /v1/pessoa-fisica/document/{pf_id}/type/me1zbp/
+  - /v1/pessoa-fisica/document/{pf_id}/me1zbp/
 
 - **Retornando imagens do tipo Comprovante de Estado Civil e Comprovante de Escolaridade:**
-  - /v1/pessoa-fisica/document/{pf_id}/type/kilwf3,cjiy3i/
+  - /v1/pessoa-fisica/document/{pf_id}/kilwf3,cjiy3i/
 
 ```Javascript
 {
@@ -65,7 +65,7 @@ Exemplos:
 
 > GET
 
-### Endpoint: /v1/pessoa-fisica/document/{pf_id}/id/{file_id}/
+### Endpoint: /v1/pessoa-fisica/document/{pf_id}/{file_id}/
 
 Retorno:
 
