@@ -120,7 +120,6 @@
 * [Obtendo os telefones](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Telefones-da-pessoa-f%C3%ADsica#obtendo-os-telefones-de-uma-pessoa-f%C3%ADsica)
   * [Flush](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Telefones-da-pessoa-f%C3%ADsica#for%C3%A7ando-flush-do-cache)
 * [Inserindo um telefone](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Telefones-da-pessoa-f%C3%ADsica#inserindo-um-telefone)
-* [Alterando um telefone](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Telefones-da-pessoa-f%C3%ADsica#alterando-um-telefone)
 * [Removendo um telefone](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Telefones-da-pessoa-f%C3%ADsica#removendo-um-telefone)
 * [Requisitando código de validação via SMS](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Telefones-da-pessoa-f%C3%ADsica#requisitando-disparo-de-c%C3%B3digo-via-sms)
 * [Confirmando o código recebido via SMS](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Telefones-da-pessoa-f%C3%ADsica#confirmando-o-c%C3%B3digo-recebido-via-sms)
@@ -130,7 +129,6 @@
 * [Obtendo os emails](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Emails-da-pessoa-f%C3%ADsica#obtendo-os-emails-de-uma-pessoa-f%C3%ADsica)
   * [Flush](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Emails-da-pessoa-f%C3%ADsica#for%C3%A7ando-flush-do-cache)
 * [Inserindo um email](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Emails-da-pessoa-f%C3%ADsica#inserindo-um-email)
-* [Alterando um email](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Emails-da-pessoa-f%C3%ADsica#alterando-um-email)
 * [Removendo um email](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Emails-da-pessoa-f%C3%ADsica#removendo-um-email)
 * [Requisitando código de validação por email](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Emails-da-pessoa-f%C3%ADsica#requisitando-disparo-de-c%C3%B3digo-via-email)
 * [Confirmando o código recebido via email](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Emails-da-pessoa-f%C3%ADsica#confirmando-o-c%C3%B3digo-recebido-via-email)
@@ -140,7 +138,6 @@
 * [Obtendo os endereços](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Endere%C3%A7os-da-pessoa-f%C3%ADsica#obtendo-os-endere%C3%A7os-de-uma-pessoa-f%C3%ADsica)
   * [Flush](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Endere%C3%A7os-da-pessoa-f%C3%ADsica#for%C3%A7ando-flush-do-cache)
 * [Inserindo um endereço](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Endere%C3%A7os-da-pessoa-f%C3%ADsica#inserindo-um-endere%C3%A7o)
-* [Alterando um endereço](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Endere%C3%A7os-da-pessoa-f%C3%ADsica#alterando-um-endere%C3%A7o)
 * [Removendo um endereço](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Endere%C3%A7os-da-pessoa-f%C3%ADsica#removendo-um-endere%C3%A7o)
 
 ## Família
