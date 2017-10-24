@@ -13,9 +13,8 @@ Retorno:
    "success":true,
    "data":{
       "SocialAPI":{
-         "revisions":[
+         "current":[
             {
-               "pf_email_id":"{id}",
                "email_id":"{id}",
                "email":"a@b.com",
                "email_verif":1,
@@ -24,61 +23,57 @@ Retorno:
                   "uupfid":"{uupfid}",
                   "nome":"Nome do autor",
                   "timestamp":123123
-               },
-               "revisions":[
-                  {
-                     "pf_email_id":"{id}",
-                     "email_id":"{id}",
-                     "email":"a@b.com",
-                     "email_verif":0,
-                     "author":{
-                        "oid":"{oid}",
-                        "uupfid":"{uupfid}",
-                        "nome":"Nome do autor",
-                        "timestamp":123123
-                     }
-                  }
-               ]
+               }
             },
             {
-               "pf_email_id":"{id}",
                "email_id":"{id}",
-               "email":"b@ccc.net",
+               "email":"a@b.com",
                "email_verif":1,
                "author":{
                   "oid":"{oid}",
                   "uupfid":"{uupfid}",
                   "nome":"Nome do autor",
                   "timestamp":123123
-               },
-               "revisions":[
-                  {
-                     "pf_email_id":"{id}",
-                     "email_id":"{id}",
-                     "email":"a@terra.com",
-                     "email_verif":1,
-                     "author":{
-                        "oid":"{oid}",
-                        "uupfid":"{uupfid}",
-                        "nome":"Nome do autor",
-                        "timestamp":123123
-                     }
-                  }
-               ]
+               }
             }
          ],
-         "others":{
-            "pf_email_id":"{id}",
-            "email_id":"{id}",
-            "email":"a@b.com",
-            "email_verif":1,
-            "author":{
-               "oid":"{oid}",
-               "uupfid":"{uupfid}",
-               "nome":"Nome do autor",
-               "timestamp":123123
+         "revisions":[
+            {
+               "email_id":"{id}",
+               "email":"a@b.com",
+               "email_verif":1,
+               "author":{
+                  "oid":"{oid}",
+                  "uupfid":"{uupfid}",
+                  "nome":"Nome do autor",
+                  "timestamp":123123
+               }
+            },
+            {
+               "email_id":"{id}",
+               "email":"a@b.com",
+               "email_verif":1,
+               "author":{
+                  "oid":"{oid}",
+                  "uupfid":"{uupfid}",
+                  "nome":"Nome do autor",
+                  "timestamp":123123
+               }
             }
-         }
+         ],
+         "others":[
+            {
+               "email_id":"{id}",
+               "email":"a@b.com",
+               "email_verif":1,
+               "author":{
+                  "oid":"{oid}",
+                  "uupfid":"{uupfid}",
+                  "nome":"Nome do autor",
+                  "timestamp":123123
+               }
+            }
+         ]
       }
    }
 }
@@ -118,45 +113,9 @@ Retorno:
 
 > Status code: 201
 
-```Javascript
-{
-   "success":true,
-   "data":{
-      "SocialAPI":{
-         "pf_email_id":"{id}"
-      }
-   }
-}
-```
-
-# Alterando um email
-
-### Endpoint: /v1/pessoa-fisica/email/{pf_id}/{pf_email_id}/
-
-> PUT
-
-Payload:
-
-```Javascript
-{
-   "email":"aaa@b.com",
-   "device":{
-      "id":"7df0723b4c86ab59711ea26c66642c47",
-      "log":{
-         "lat":"-7.9839111",
-         "lon":"-34.8387671"
-      }
-   }
-}
-```
-
-Retorno:
-
-> Status code: 200
-
 # Removendo um email
 
-### Endpoint: /v1/pessoa-fisica/emails/{pf_id}/{pf_email_id}/
+### Endpoint: /v1/pessoa-fisica/emails/{pf_id}/{email_id}/
 
 > DELETE
 
@@ -184,7 +143,7 @@ Retorno:
 
 # Requisitando disparo de código via email
 
-### Endpoint: /v1/pessoa-fisica/emails/validate/{pf_id}/{pf_email_id}/
+### Endpoint: /v1/pessoa-fisica/emails/validate/{pf_id}/{email_id}/
 
 > GET
 
@@ -203,7 +162,7 @@ Payload:
 ```Javascript
 {
    "pf_id": "{pf_id}",
-   "pf_email_id": "{pf_email_id}",
+   "email_id": "{email_id}",
    "validate-code": "abcd123"
 }
 ```
