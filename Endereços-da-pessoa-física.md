@@ -11,9 +11,8 @@ Retorno:
    "success":true,
    "data":{
       "SocialAPI":{
-         "revisions":[
+         "current":[
             {
-               "pf_end_id":"{id}",
                "end_id":"{id}",
                "cidade_cod":999,
                "bairro_cod":99,
@@ -22,78 +21,6 @@ Retorno:
                "end_lograd":"Sobe e Desce",
                "end_num":"379S",
                "end_compl":"Onde ninguém me conhece",
-               "author":{
-                  "oid":"{oid}",
-                  "uupfid":"{uupfid}",
-                  "nome":"Nome do autor",
-                  "timestamp":123123
-               },
-               "revisions":[
-                  {
-                     "pf_end_id":"{id}",
-                     "end_id":"{id}",
-                     "cidade_cod":999,
-                     "bairro_cod":99,
-                     "end_cep":"78455000",
-                     "end_tipo_lograd":"AVENIDA",
-                     "end_lograd":"Sobe e Desce",
-                     "end_num":"379S",
-                     "end_compl":"Onde ninguém me conhece",
-                     "author":{
-                        "oid":"{oid}",
-                        "uupfid":"{uupfid}",
-                        "nome":"Nome do autor",
-                        "timestamp":123123
-                     }
-                  }
-               ]
-            },
-            {
-               "pf_end_id":"{id}",
-               "end_id":"{id}",
-               "cidade_cod":999,
-               "bairro_cod":99,
-               "end_cep":"78455000",
-               "end_tipo_lograd":"AVENIDA",
-               "end_lograd":"Sobe e Desce",
-               "end_num":"379S",
-               "end_compl":"Onde ninguém me conhece",
-               "author":{
-                  "oid":"{oid}",
-                  "uupfid":"{uupfid}",
-                  "nome":"Nome do autor",
-                  "timestamp":123123
-               },
-               "revisions":[
-                  {
-                     "pf_end_id":"{id}",
-                     "end_id":"{id}",
-                     "cidade_cod":999,
-                     "bairro_cod":99,
-                     "end_cep":"78455000",
-                     "end_tipo_lograd":"AVENIDA",
-                     "end_lograd":"Sobe e Desce",
-                     "end_num":"379S",
-                     "end_compl":"Onde ninguém me conhece",
-                     "author":{
-                        "oid":"{oid}",
-                        "uupfid":"{uupfid}",
-                        "nome":"Nome do autor",
-                        "timestamp":123123
-                     }
-                  }
-               ]
-            }
-         ],
-         "files":[
-            {
-               "end_file_id":"{id}",
-               "file_url":"url-image.jpg",
-               "width":675,
-               "height":325,
-               "coordinate_x":90,
-               "coordinate_y":120,
-               "rotate":90.00,
                "author":{
                   "oid":"{oid}",
                   "uupfid":"{uupfid}",
@@ -102,23 +29,12 @@ Retorno:
                }
             }
          ],
-         "others":{
-            "pf_end_id":"{id}",
-            "end_id":"{id}",
-            "cidade_cod":999,
-            "bairro_cod":99,
-            "end_cep":"78455000",
-            "end_tipo_lograd":"AVENIDA",
-            "end_lograd":"Sobe e Desce",
-            "end_num":"379S",
-            "end_compl":"Onde ninguém me conhece",
-            "author":{
-               "oid":"{oid}",
-               "uupfid":"{uupfid}",
-               "nome":"Nome do autor",
-               "timestamp":123123
-            }
-         }
+         "revisions":[
+
+         ],
+         "others":[
+
+         ]
       }
    }
 }
@@ -164,114 +80,9 @@ Retorno:
 
 > Status code: 201
 
-```Javascript
-{
-   "success":true,
-   "data":{
-      "SocialAPI":{
-         "pf_end_id":"{id}"
-      }
-   }
-}
-```
-
-# Alterando um endereço
-
-### Endpoint: /v1/pessoa-fisica/enderecos/{pf_id}/{pf_end_id}/
-
-> PUT
-
-Payload:
-
-```Javascript
-{
-   "cidade_cod":999,
-   "bairro_cod":99,
-   "end_cep":"78455000",
-   "end_tipo_lograd":"AVENIDA",
-   "end_lograd":"Sobe e Desce",
-   "end_num":"379S",
-   "end_compl":"Onde ninguém me conhece",
-   "device":{
-      "id":"7df0723b4c86ab59711ea26c66642c47",
-      "log":{
-         "lat":"-7.9839111",
-         "lon":"-34.8387671"
-      }
-   }
-}
-```
-
-Retorno:
-
-> Status code: 200
-
 # Removendo um endereço
 
-### Endpoint: /v1/pessoa-fisica/enderecos/{pf_id}/{pf_end_id}/
-
-> DELETE
-
-Payload:
-
-```Javascript
-{
-   "device":{
-      "id":"7df0723b4c86ab59711ea26c66642c47",
-      "log":{
-         "lat":"-7.9839111",
-         "lon":"-34.8387671"
-      }
-   }
-}
-```
-
-Retorno:
-
-> Status code: 204
-
-# Vinculando uma imagem a um endereço
-
-### Endpoint: /v1/pessoa-fisica/enderecos/doc/
-
-> POST
-
-Payload:
-
-```Javascript
-{
-   "end_id":"{end_id}",
-   "file_id":"{file_id}",
-   "device":{
-      "id":"7df0723b4c86ab59711ea26c66642c47",
-      "log":{
-         "lat":"-7.9839111",
-         "lon":"-34.8387671"
-      }
-   }
-}
-```
-
-Retorno:
-
-> Status code: 201
-
-```Javascript
-{
-   "success":true,
-   "data":{
-      "SocialAPI":{
-         "end_file_id":"{id}",
-         "pf_id":"{id}",
-         "file_id":"{id}"
-      }
-   }
-}
-```
-
-# Removendo a imagem de um endereço
-
-### Endpoint: /v1/pessoa-fisica/enderecos/doc/{pf_id}/{end_file_id}/
+### Endpoint: /v1/pessoa-fisica/enderecos/{pf_id}/{end_id}/
 
 > DELETE
 
