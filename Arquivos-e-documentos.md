@@ -65,7 +65,7 @@ Exemplos:
 
 > GET
 
-### Endpoint: /v1/pessoa-fisica/document/{pf_id}/{file_id}/
+### Endpoint: /v1/pessoa-fisica/document/{pf_id}/id/{file_id}/
 
 Retorno:
 
