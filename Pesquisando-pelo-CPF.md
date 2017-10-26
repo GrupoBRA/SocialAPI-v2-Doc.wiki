@@ -1,4 +1,4 @@
-### Endpoint: /v1/pessoa-fisica/search/{cpf}/
+### Endpoint: /v1/pessoa-fisica/search/cpf/{cpf}/
 
 > Método: GET
 
