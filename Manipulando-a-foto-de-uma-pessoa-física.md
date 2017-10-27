@@ -15,13 +15,14 @@ Retorno:
       "SocialAPI":{
          "public":[
             {
-               "pf_foto_id":"{pf_foto_id}",
+               "file_id":"{file_id}",
                "foto_url":"url-foto.jpg",
                "width":675,
                "height":325,
                "coordinate_x":90,
                "coordinate_y":120,
                "rotate":90.00,
+               "meta_view":"text",
                "author":{
                   "oid":"{oid}",
                   "uupfid":"{uupfid}",
@@ -31,21 +32,7 @@ Retorno:
             }
          ],
          "private":[
-            {
-               "pf_foto_id":"{pf_foto_id}",
-               "foto_url":"url-foto.jpg",
-               "width":675,
-               "height":325,
-               "coordinate_x":90,
-               "coordinate_y":120,
-               "rotate":90.00,
-               "author":{
-                  "oid":"{oid}",
-                  "uupfid":"{uupfid}",
-                  "nome":"Vinicius Pozzebon",
-                  "timestamp":123123123
-               }
-            }
+
          ]
       }
    }
@@ -85,7 +72,7 @@ Retorno:
 
 O atributo privacidade da foto do perfil de uma pessoa pode ser alterado através deste endpoint.
 
-### Endpoint: /v1/pessoa-fisica/foto/{pf_id}/{pf_foto_id}/
+### Endpoint: /v1/pessoa-fisica/foto/{pf_id}/{file_id}/
 
 > Método: PATCH
 
@@ -109,7 +96,7 @@ Retorno:
 ### Removendo uma foto
 # Desvinculando uma foto
 
-### Endpoint: /v1/pessoa-fisica/foto/{pf_id}/{pf_foto_id}/
+### Endpoint: /v1/pessoa-fisica/foto/{pf_id}/{file_id}/
 
 > Método: DELETE
 
