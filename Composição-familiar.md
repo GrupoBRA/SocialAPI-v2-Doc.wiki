@@ -82,7 +82,7 @@ Retorno conforme [o endpoint](https://github.com/BRAConsultoria/SocialAPI-v2-Doc
 
 > POST
 
-### Endpoint: /v1/pessoa-fisica/familia/inserir/
+### Endpoint: /v1/pessoa-fisica/familia/
 
 Payload:
 
@@ -127,7 +127,7 @@ Payload:
 
 Retorno:
 
-> Status code: 200
+> Status code: 204
 
 
 ***
