@@ -80,7 +80,7 @@ Retorno:
 
 # Alterando uma CTPS
 > PUT
-### Endpoint: /v1/pessoa-fisica/ctps/{pf_id}/{pf_ctps_hist_id}/
+### Endpoint: /v1/pessoa-fisica/ctps/{pf_id}/{pf_ctps_id}/
 
 Payload:
 
