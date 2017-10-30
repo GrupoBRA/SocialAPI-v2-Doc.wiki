@@ -86,6 +86,8 @@
   * [Inserindo uma CTPS](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/CTPS#inserindo-uma-ctps)
   * [Alterando uma CTPS](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/CTPS#alterando-uma-ctps)
   * [Removendo uma CTPS](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/CTPS#removendo-uma-ctps)
+  * [Vinculando uma imagem a uma CTPS](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/CTPS#vinculando-uma-imagem-a-uma-ctps)
+  * [Desvinculando uma imagem de uma CTPS](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/CTPS#removendo-a-imagem-de-uma-ctps)
 
 * Contratos de uma CTPS
 
@@ -94,7 +96,7 @@
   * [Inserindo um contrato](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/CTPS-Contratos#inserindo-um-contrato-para-uma-ctps)
   * [Alterando um contrato](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/CTPS-Contratos#alterando-um-contrato-de-uma-ctps)
   * [Removendo um contrato](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/CTPS-Contratos#removendo-um-contrato-de-uma-ctps)
-  * [Vinculando uma imagem a uma CTPS](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/CTPS#vinculando-uma-imagem-a-uma-ctps)
+
 ### CTC
 
 * Manipulando a CTC
