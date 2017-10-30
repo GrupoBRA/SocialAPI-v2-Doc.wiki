@@ -9,9 +9,8 @@ Retorno:
    "success":true,
    "data":{
       "SocialAPI":{
-         "revisions":[
+         "current":[
             {
-               "pf_ctps_contr_hist_id":"{id}",
                "pf_ctps_contr_id":"{id}",
                "pf_ctps_contr_inicio":"2001-01-01",
                "pf_ctps_contr_term":"2001-12-31",
@@ -21,37 +20,13 @@ Retorno:
                   "uupfid":"{uupfid}",
                   "nome":"Nome do autor",
                   "timestamp":123123
-               },
-               "revisions":[
-
-               ]
+               }
             },
             {
-               "pf_ctps_contr_hist_id":"{id}",
                "pf_ctps_contr_id":"{id}",
                "pf_ctps_contr_inicio":"2001-01-01",
                "pf_ctps_contr_term":"2001-12-31",
                "pf_ctps_contr_cnpj":"12658085000189",
-               "author":{
-                  "oid":"{oid}",
-                  "uupfid":"{uupfid}",
-                  "nome":"Nome do autor",
-                  "timestamp":123123
-               },
-               "revisions":[
-
-               ]
-            }
-         ],
-         "files":[
-            {
-               "pf_ctps_contr_file_id":"{id}",
-               "file_url":"url-image.jpg",
-               "width":675,
-               "height":325,
-               "coordinate_x":90,
-               "coordinate_y":120,
-               "rotate":90.00,
                "author":{
                   "oid":"{oid}",
                   "uupfid":"{uupfid}",
@@ -60,19 +35,9 @@ Retorno:
                }
             }
          ],
-         "others":{
-            "pf_ctps_contr_hist_id":"{id}",
-            "pf_ctps_contr_id":"{id}",
-            "pf_ctps_contr_inicio":"2001-01-01",
-            "pf_ctps_contr_term":"2001-12-31",
-            "pf_ctps_contr_cnpj":"12658085000189",
-            "author":{
-               "oid":"{oid}",
-               "uupfid":"{uupfid}",
-               "nome":"Nome do autor",
-               "timestamp":123123
-            }
-         }
+         "revisions":[
+
+         ]
       }
    }
 }
@@ -113,7 +78,7 @@ Retorno:
 
 # Alterando um contrato de uma CTPS
 > PUT
-### Endpoint: /v1/pessoa-fisica/ctps/contratos/{pf_id}/{pf_ctps_contr_hist_id}/
+### Endpoint: /v1/pessoa-fisica/ctps/contratos/{pf_id}/{pf_ctps_contr_id}/
 
 Payload:
 
@@ -166,6 +131,8 @@ Payload:
 
 ```Javascript
 {
+   "pf_id":"{pf_id}",
+   "pf_ctps_id":"{pf_ctps_id}",
    "pf_ctps_contr_id":"{pf_ctps_contr_id}",
    "file_id":"{file_id}",
    "device":{
@@ -182,27 +149,18 @@ Retorno:
 
 > Status code: 201
 
-```Javascript
-{
-   "success":true,
-   "data":{
-      "SocialAPI":{
-         "pf_ctps_contr_file_id":"{id}",
-         "pf_id":"{id}",
-         "file_id":"{id}"
-      }
-   }
-}
-```
-
 # Removendo a imagem de um contrato de uma CTPS
 > DELETE
-### Endpoint: /v1/pessoa-fisica/ctps/contratos/doc/{pf_id}/{pf_ctps_contr_file_id}/
+### Endpoint: /v1/pessoa-fisica/ctps/contratos/doc/
 
 Payload:
 
 ```Javascript
 {
+   "pf_id":"{pf_id}",
+   "pf_ctps_id":"{pf_ctps_id}",
+   "pf_ctps_contr_id":"{pf_ctps_contr_id}",
+   "file_id":"{file_id}",
    "device":{
       "id":"7df0723b4c86ab59711ea26c66642c47",
       "log":{
