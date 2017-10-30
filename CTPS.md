@@ -136,6 +136,7 @@ Payload:
 
 ```Javascript
 {
+   "pf_id":"{pf_id}",
    "pf_ctps_id":"{pf_ctps_id}",
    "file_id":"{file_id}",
    "device":{
@@ -152,27 +153,17 @@ Retorno:
 
 > Status code: 201
 
-```Javascript
-{
-   "success":true,
-   "data":{
-      "SocialAPI":{
-         "pf_ctps_file_id":"{id}",
-         "pf_id":"{id}",
-         "file_id":"{id}"
-      }
-   }
-}
-```
-
 # Removendo a imagem de uma CTPS
 > DELETE
-### Endpoint: /v1/pessoa-fisica/ctps/doc/{pf_id}/{pf_ctps_file_id}/
+### Endpoint: /v1/pessoa-fisica/ctps/doc/
 
 Payload:
 
 ```Javascript
 {
+   "pf_id":"{pf_id}",
+   "pf_ctps_id":"{pf_ctps_id}",
+   "file_id":"{file_id}",
    "device":{
       "id":"7df0723b4c86ab59711ea26c66642c47",
       "log":{
