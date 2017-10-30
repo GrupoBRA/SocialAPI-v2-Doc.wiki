@@ -9,9 +9,8 @@ Retorno:
    "success":true,
    "data":{
       "SocialAPI":{
-         "revisions":[
+         "current":[
             {
-               "pf_ctps_hist_id":"{id}",
                "pf_ctps_id":"{id}",
                "pf_ctps":"123123XX",
                "pf_ctps_serie":"AB1",
@@ -22,26 +21,9 @@ Retorno:
                   "uupfid":"{uupfid}",
                   "nome":"Nome do autor",
                   "timestamp":123123
-               },
-               "revisions":[
-                  {
-                     "pf_ctps_hist_id":"{id}",
-                     "pf_ctps_id":"{id}",
-                     "pf_ctps":"123123XX",
-                     "pf_ctps_serie":"AB1",
-                     "pf_ctps_emissao":"2001-01-01",
-                     "pf_ctps_uf":"MT",
-                     "author":{
-                        "oid":"{oid}",
-                        "uupfid":"{uupfid}",
-                        "nome":"Nome do autor",
-                        "timestamp":123123
-                     }
-                  }
-               ]
+               }
             },
             {
-               "pf_ctps_hist_id":"{id}",
                "pf_ctps_id":"{id}",
                "pf_ctps":"44444X",
                "pf_ctps_serie":"AB2",
@@ -52,55 +34,12 @@ Retorno:
                   "uupfid":"{uupfid}",
                   "nome":"Nome do autor",
                   "timestamp":123123
-               },
-               "revisions":[
-                  {
-                     "pf_ctps_hist_id":"{id}",
-                     "pf_ctps_id":"{id}",
-                     "pf_ctps":"123123XX",
-                     "pf_ctps_serie":"AB1",
-                     "pf_ctps_emissao":"2001-01-01",
-                     "pf_ctps_uf":"MT",
-                     "author":{
-                        "oid":"{oid}",
-                        "uupfid":"{uupfid}",
-                        "nome":"Nome do autor",
-                        "timestamp":123123
-                     }
-                  }
-               ]
-            }
-         ],
-         "files":[
-            {
-               "pf_ctps_file_id":"{id}",
-               "file_url":"url-image.jpg",
-               "width":675,
-               "height":325,
-               "coordinate_x":90,
-               "coordinate_y":120,
-               "rotate":90.00,
-               "author":{
-                  "oid":"{oid}",
-                  "uupfid":"{uupfid}",
-                  "nome":"Nome do autor",
-                  "timestamp":123123
                }
             }
          ],
-         "others":{
-            "pf_ctps_id":"{id}",
-            "pf_ctps":"44444X",
-            "pf_ctps_serie":"AB2",
-            "pf_ctps_emissao":"2001-01-01",
-            "pf_ctps_uf":"MT",
-            "author":{
-               "oid":"{oid}",
-               "uupfid":"{uupfid}",
-               "nome":"Nome do autor",
-               "timestamp":123123
-            }
-         }
+         "revisions":[
+
+         ]
       }
    }
 }
