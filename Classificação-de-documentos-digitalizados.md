@@ -69,4 +69,15 @@ Retorno:
 - rfgp1s -> Comprovante de Residência -> [end_file]
 - eoaedt -> Certidão de Tempo de Contribuição -> [pf_ctc_file]
 - mw7ejh -> Prova de Vida
+- hg7h0v -> PIS/PASEP/NIT
+- yfq7bg -> Declaração de União Estável
+- b2j5qi -> Título de Eleitor
+- eiq3g9 -> Registro Nacional de Estrangeiro
+- zmspog -> Carteira Nacional de Habilitação
+- sdh4ld -> Registro em Conselho de Classe
+- tdlt8z -> Certificado de Reservista
+- kneeio -> Termo de Guarda
+- d1pnsj -> Termo de Curatela
+- btvl1j -> Laudo Médico
+- un8jiv -> Comprovante de Dependência Econômica
 - wxgu4d -> Outros
