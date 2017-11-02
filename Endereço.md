@@ -71,6 +71,17 @@ Retorno:
 
 > Status code: 201
 
+```Javascript
+{
+   "success":true,
+   "data":{
+      "SocialAPI":{
+         "end_id": "{end_id}"
+      }
+   }
+}
+```
+
 # Removendo um endereço
 
 ### Endpoint: /v1/endereco/{end_id}/
