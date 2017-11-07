@@ -61,8 +61,8 @@
 
 ### PNE
 
-* [Obtendo PNE]()
-* [Alterando PNE]()
+* [Obtendo PNE](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/PNE#obtendo-pne)
+* [Alterando PNE](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/PNE#alterando-pne)
 
 ### Nacionalidade
 
