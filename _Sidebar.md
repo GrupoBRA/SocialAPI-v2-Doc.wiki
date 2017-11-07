@@ -66,8 +66,8 @@
 
 ### Nacionalidade
 
-* [Obtendo a nacionalidade]()
-* [Alterando a nacionalidade]()
+* [Obtendo a nacionalidade](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Nacionalidade#obtendo-a-nacionalidade)
+* [Alterando a nacionalidade](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Nacionalidade#alterando-a-nacionalidade)
 
 ### Naturalidade
 
