@@ -56,8 +56,8 @@
 
 ### Raça/cor
 
-* [Obtendo a raça/cor]()
-* [Alterando a raça/cor]()
+* [Obtendo a raça/cor](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Ra%C3%A7a-Cor#obtendo-a-ra%C3%A7acor)
+* [Alterando a raça/cor](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Ra%C3%A7a-Cor#alterando-a-ra%C3%A7acor)
 
 ### PNE
 
