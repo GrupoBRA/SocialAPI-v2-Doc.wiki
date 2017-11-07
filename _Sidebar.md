@@ -54,6 +54,26 @@
 * [Obtendo a escolaridade](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Escolaridade#obtendo-a-escolaridade)
 * [Alterando a escolaridade](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Escolaridade#alterando-a-escolaridade)
 
+### Raça/cor
+
+* [Obtendo a raça/cor]()
+* [Alterando a raça/cor]()
+
+### PNE
+
+* [Obtendo PNE]()
+* [Alterando PNE]()
+
+### Nacionalidade
+
+* [Obtendo a nacionalidade]()
+* [Alterando a nacionalidade]()
+
+### Naturalidade
+
+* [Obtendo a naturalidade]()
+* [Alterando a naturalidade]()
+
 ### Foto do perfil
 
 * [Obtendo fotos do perfil](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Manipulando-a-foto-de-uma-pessoa-f%C3%ADsica#obtendo-fotos-de-uma-pessoa)
