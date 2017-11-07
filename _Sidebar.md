@@ -71,8 +71,8 @@
 
 ### Naturalidade
 
-* [Obtendo a naturalidade]()
-* [Alterando a naturalidade]()
+* [Obtendo a naturalidade](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Naturalidade#obtendo-a-naturalidade)
+* [Alterando a naturalidade](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Naturalidade#alterando-a-naturalidade)
 
 ### Foto do perfil
 
