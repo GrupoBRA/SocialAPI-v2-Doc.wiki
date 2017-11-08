@@ -72,6 +72,7 @@ Retorno:
 
 # Hashes
 
+* Hash principal -> atgzyu
 * Física -> j3viga
 * Auditiva -> kyzcq0
 * Visual -> cziqcb
