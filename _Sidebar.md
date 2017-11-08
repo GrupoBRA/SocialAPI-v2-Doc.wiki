@@ -98,6 +98,19 @@
 * [Inserindo a identidade](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Identidade#inserindo-uma-identidade)
 * [Alterando a identidade](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Identidade#alterando-uma-identidade)
 
+### Título de eleitor
+
+* [Obtendo o título de eleitor]()
+* [Inserindo o título de eleitor]()
+* [Alterando o título de eieltor]()
+
+### CNH
+
+* [Obtendo a CNH]()
+* [Inserindo a CNH]()
+* [Alterando a CNH]()
+* [Removendo a CNH]()
+
 ### CTPS
 
 * Manipulando a CTPS
