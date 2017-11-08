@@ -100,9 +100,9 @@
 
 ### Título de eleitor
 
-* [Obtendo o título de eleitor]()
-* [Inserindo o título de eleitor]()
-* [Alterando o título de eieltor]()
+* [Obtendo o título de eleitor](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Titulo-de-eleitor#obtendo-o-t%C3%ADtulo-de-eleitor-de-uma-pessoa)
+* [Inserindo o título de eleitor](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Titulo-de-eleitor#inserindo-um-t%C3%ADtulo-de-eleitor)
+* [Alterando o título de eieltor](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Titulo-de-eleitor#alterando-um-t%C3%ADtulo-de-eleitor)
 
 ### CNH
 
