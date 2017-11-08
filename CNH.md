@@ -98,7 +98,7 @@ Retorno:
 
 ### Categorias de CNH
 
-* Hash principal -> 
+* Hash principal -> op0s2a
 * A -> cnh_a
 * B -> cnh_b
 * AB -> cnh_ab
