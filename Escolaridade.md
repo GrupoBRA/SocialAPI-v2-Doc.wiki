@@ -89,6 +89,7 @@ Retorno:
 
 # Hashes
 
+* Hash principal -> h8z10p
 * Analfabeto -> wgp8jw
 * Alfabetizado sem cursos regulares -> kqark5 
 * Fundamental incompleto -> n2nskn
