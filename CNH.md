@@ -94,3 +94,14 @@ Retorno:
 
 > Status code: 200
 
+# Hashes
+
+### Categorias de CNH
+
+* Hash principal -> 
+* A -> cnh_a
+* B -> cnh_b
+* AB -> cnh_ab
+* C -> cnh_c
+* D -> cnh_d
+* E -> cnh_e
