@@ -106,10 +106,9 @@
 
 ### CNH
 
-* [Obtendo a CNH]()
-* [Inserindo a CNH]()
-* [Alterando a CNH]()
-* [Removendo a CNH]()
+* [Obtendo a CNH](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/CNH#obtendo-a-cnh-de-uma-pessoa)
+* [Inserindo a CNH](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/CNH#inserindo-uma-cnh)
+* [Alterando a CNH](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/CNH#alterando-uma-cnh)
 
 ### CTPS
 
