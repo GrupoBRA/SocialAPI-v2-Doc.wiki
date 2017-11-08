@@ -41,23 +41,6 @@ Retorno:
                }
             }
          ],
-         "files":[
-            {
-               "pf_rg_file_id":"{id}",
-               "file_url":"url-image.jpg",
-               "width":675,
-               "height":325,
-               "coordinate_x":90,
-               "coordinate_y":120,
-               "rotate":90.00,
-               "author":{
-                  "oid":"{oid}",
-                  "uupfid":"{uupfid}",
-                  "nome":"Nome do autor",
-                  "timestamp":123123
-               }
-            }
-         ],
          "others":[
             {
                "pf_rg_id":"{id}",
