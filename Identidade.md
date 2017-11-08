@@ -142,3 +142,45 @@ Payload:
 Retorno:
 
 > Status code: 200
+
+# Hashes
+
+### Órgãos emissores de identidade
+
+* Hash principal -> 
+* Secretaria de Segurança Pública -> SSP
+* Secretaria de Desenvolvimento Social -> SDS
+* Conselho Regional de Administração -> CRA
+* Conselho Regional de Assistência Social -> CRAS
+* Conselho Regional de Biblioteconomia -> CRB
+* Conselho Regional de Contabilidade -> CRC
+* Conselho Regional de Corretores de Imóveis -> CRECI
+* Conselho Regional de Economia -> CORECON
+* Conselho Regional de Enfermagem -> COREN
+* Conselho Regional de Engenharia, Arquitetura e Agronomia - CREA
+* Conselho Regional de Estatística -> CONRE
+* Conselho Regional de Farmácia -> CRF
+* Conselho Regional de Fisioterapia e Terapia Ocupacional -> CREFITO
+* Conselho Regional de Medicina -> CRM
+* Conselho Regional de Medicina Veterinária -> CRMV
+* Conselho Regional de Nutrição -> CRN
+* Conselho Regional de Odontologia -> CRO
+* Conselho Regional de Profissionais de Relações Públicas -> CONRERP
+* Conselho Regional de Psicologia -> CRP
+* Conselho Regional de Química -> CRQ
+* Conselho Regional de Representantes Comerciais -> CORE
+* Conselho Regional de Biologia -> CRBIO
+* Conselho Regional de Fonoaudiologia -> CRFA
+* Conselho Regional de Serviço Social -> CORESS
+* Conselho Regional de Técnicos em Radiologia -> CRTR
+* Instituto Brasileiro de Atuários -> IBA
+* Ordem dos Advogados do Brasil -> OAB
+* Ordem dos Músicos do Brasil -> OMBCRE
+* Ministério da Aeronáutica -> MINAERO
+* Ministério do Exército -> MINEXE
+* Ministério da Marinha -> MINMAR
+* Polícia Militar -> POLMIL
+* Polícia Federal -> POLFED
+* Delegacia de Polícia Marítima, Aérea e de Fronteira -> DPMAF
+* Departamento de Transito -> DETRAN
+* Corpo de Bombeiros -> CBM
