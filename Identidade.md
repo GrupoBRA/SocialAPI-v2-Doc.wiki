@@ -147,7 +147,7 @@ Retorno:
 
 ### Órgãos emissores de identidade
 
-* Hash principal -> 
+* Hash principal -> gcinau
 * Secretaria de Segurança Pública -> SSP
 * Secretaria de Desenvolvimento Social -> SDS
 * Conselho Regional de Administração -> CRA
@@ -179,8 +179,8 @@ Retorno:
 * Ministério da Aeronáutica -> MINAERO
 * Ministério do Exército -> MINEXE
 * Ministério da Marinha -> MINMAR
-* Polícia Militar -> POLMIL
 * Polícia Federal -> POLFED
+* Polícia Militar -> POLMIL
 * Delegacia de Polícia Marítima, Aérea e de Fronteira -> DPMAF
 * Departamento de Transito -> DETRAN
 * Corpo de Bombeiros -> CBM
