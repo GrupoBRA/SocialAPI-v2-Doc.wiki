@@ -69,3 +69,13 @@ Payload:
 Retorno:
 
 > Status code: 200
+
+# Hashes
+
+* Física -> j3viga
+* Auditiva -> kyzcq0
+* Visual -> cziqcb
+* Intelectual -> oyultc
+* Múltipla -> k48ibz
+* Reabilitado -> i9s723
+* Não informado -> zjlz1t
