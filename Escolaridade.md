@@ -87,63 +87,18 @@ Retorno:
 
 > Status code: 200
 
-# Vinculando uma imagem a escolaridade
+# Hashes
 
-### Endpoint: /v1/pessoa-fisica/escolaridade/doc/
-
-> POST
-
-Payload:
-
-```Javascript
-{
-   "pf_id":"{pf_id}",
-   "file_id":"{file_id}",
-   "device":{
-      "id":"7df0723b4c86ab59711ea26c66642c47",
-      "log":{
-         "lat":"-7.9839111",
-         "lon":"-34.8387671"
-      }
-   }
-}
-```
-
-Retorno:
-
-> Status code: 201
-
-```Javascript
-{
-   "success":true,
-   "data":{
-      "SocialAPI":{
-         "pf_escol_file_id":"{id}",
-         "pf_id":"{id}",
-         "file_id":"{id}"
-      }
-   }
-}
-```
-
-# Removendo uma imagem vinculada
-
-### Endpoint: /v1/pessoa-fisica/escolaridade/doc/{pf_id}/{pf_escol_file_id}/
-
-> DELETE
-
-```Javascript
-{
-   "device":{
-      "id":"7df0723b4c86ab59711ea26c66642c47",
-      "log":{
-         "lat":"-7.9839111",
-         "lon":"-34.8387671"
-      }
-   }
-}
-```
-
-Retorno: 
-
-> Status code: 204
+* Analfabeto -> wgp8jw
+* Alfabetizado sem cursos regulares -> kqark5 
+* Fundamental incompleto -> n2nskn
+* Fundamental completo -> rigpry
+* Médio incompleto -> sv5r91
+* Médio completo -> 1ewexp
+* Superior incompleto -> nmslv6
+* Superior completo -> c8mosq
+* Pós-graduação -> mecjri
+* Especialização -> nhgm9q
+* Mestrado -> qaiha8
+* Doutorado -> t0bnoy
+* Não informado -> nlari2
