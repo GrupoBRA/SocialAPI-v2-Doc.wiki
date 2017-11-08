@@ -72,6 +72,7 @@ Retorno:
 
 # Hashes
 
+* Hash principal -> j8h75t
 * Branca -> pomf97
 * Preta -> hjgun2
 * Parda -> wfp3ug
