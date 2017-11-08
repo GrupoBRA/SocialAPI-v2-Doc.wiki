@@ -87,63 +87,13 @@ Retorno:
 
 > Status code: 200
 
-# Vinculando uma imagem ao estado civil
+# Hashes
 
-### Endpoint: /v1/pessoa-fisica/estado_civil/doc/
-
-> POST
-
-Payload:
-
-```Javascript
-{
-   "pf_id":"{pf_id}",
-   "file_id":"{file_id}",
-   "device":{
-      "id":"7df0723b4c86ab59711ea26c66642c47",
-      "log":{
-         "lat":"-7.9839111",
-         "lon":"-34.8387671"
-      }
-   }
-}
-```
-
-Retorno:
-
-> Status code: 201
-
-```Javascript
-{
-   "success":true,
-   "data":{
-      "SocialAPI":{
-         "pf_est_civil_file_id":"{id}",
-         "pf_id":"{id}",
-         "file_id":"{id}"
-      }
-   }
-}
-```
-
-# Removendo uma imagem vinculada
-
-### Endpoint: /v1/pessoa-fisica/estado_civil/doc/{pf_id}/{pf_est_civil_file_id}/
-
-> DELETE
-
-```Javascript
-{
-   "device":{
-      "id":"7df0723b4c86ab59711ea26c66642c47",
-      "log":{
-         "lat":"-7.9839111",
-         "lon":"-34.8387671"
-      }
-   }
-}
-```
-
-Retorno: 
-
-> Status code: 204
+* Hash principal -> k10lj5
+* Solteiro -> sy77y6
+* Casado -> t5f9wm
+* Separado -> o0mmah
+* Divorciado -> z46swh
+* União estável -> krcd3f
+* Viúvo -> apxjjr
+* Não informado -> jc7cpy
