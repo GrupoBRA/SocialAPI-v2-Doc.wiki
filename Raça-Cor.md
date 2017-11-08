@@ -69,3 +69,12 @@ Payload:
 Retorno:
 
 > Status code: 200
+
+# Hashes
+
+* Branca -> pomf97
+* Preta -> hjgun2
+* Parda -> wfp3ug
+* Amarela -> qvo1qv
+* Indígena -> uzviwp
+* Não informado -> zhpq9e
