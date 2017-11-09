@@ -1,6 +1,6 @@
 # Obtendo as CTPS's de uma pessoa
-> GET
-### Endpoint: /v1/pessoa-fisica/ctps/{pf_id}/
+
+### GET: /v1/pessoa-fisica/ctps/{pf_id}/
 
 Retorno:
 
@@ -46,14 +46,14 @@ Retorno:
 ```
 
 # Forçando o flush do cache
-> GET
-### Endpoint: /v1/pessoa-fisica/ctps/flush/{pf_id}/
+
+### GET: /v1/pessoa-fisica/ctps/flush/{pf_id}/
 
 Retorno conforme [o endpoint](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/CTPS#obtendo-as-ctpss-de-uma-pessoa).
 
 # Inserindo uma CTPS
-> POST
-### Endpoint: /v1/pessoa-fisica/ctps/
+
+### POST: /v1/pessoa-fisica/ctps/
 
 Payload:
 
@@ -79,8 +79,8 @@ Retorno:
 > Status code: 201
 
 # Alterando uma CTPS
-> PUT
-### Endpoint: /v1/pessoa-fisica/ctps/{pf_id}/{pf_ctps_id}/
+
+### PUT: /v1/pessoa-fisica/ctps/{pf_id}/{pf_ctps_id}/
 
 Payload:
 
@@ -106,9 +106,7 @@ Retorno:
 
 # Removendo uma CTPS
 
-### Endpoint: /v1/pessoa-fisica/ctps/{pf_id}/{pf_ctps_id}/
-
-> DELETE
+### DELETE: /v1/pessoa-fisica/ctps/{pf_id}/{pf_ctps_id}/
 
 Payload:
 
@@ -128,9 +126,36 @@ Retorno:
 
 > Status code: 204
 
+# Obtendo as imagens de uma CTPS
+
+### GET: /v1/pessoa-fisica/ctps/doc/{pf_id}/{pf_ctps_id}/
+
+Retorno:
+
+```Javascript
+{
+   "success":true,
+   "data":{
+      "SocialAPI":{
+         "files":[
+            {
+               "file_id":"{id}",
+               "author":{
+                  "oid":"{oid}",
+                  "uupfid":"{uupfid}",
+                  "nome":"Nome do autor",
+                  "timestamp":123123
+               }
+            }
+         ]
+      }
+   }
+}
+```
+
 # Vinculando uma imagem a uma CTPS
-> POST
-### Endpoint: /v1/pessoa-fisica/ctps/doc/
+
+### POST: /v1/pessoa-fisica/ctps/doc/
 
 Payload:
 
@@ -154,8 +179,8 @@ Retorno:
 > Status code: 201
 
 # Removendo a imagem de uma CTPS
-> DELETE
-### Endpoint: /v1/pessoa-fisica/ctps/doc/
+
+### DELETE: /v1/pessoa-fisica/ctps/doc/
 
 Payload:
 
