@@ -143,6 +143,7 @@
   * [Inserindo uma CTC](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/CTC#inserindo-uma-ctc)
   * [Alterando uma CTC](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/CTC#alterando-uma-ctc)
   * [Removendo uma CTC](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/CTC#removendo-uma-ctc)
+  * [Obtendo imagens de uma CTC](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/CTC#obtendo-as-imagens-de-uma-ctc)
   * [Vinculando uma imagem](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/CTC#vinculando-uma-imagem-a-uma-ctc)
   * [Desvinculando uma imagem](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/CTC#removendo-a-imagem-de-uma-ctc)
 
