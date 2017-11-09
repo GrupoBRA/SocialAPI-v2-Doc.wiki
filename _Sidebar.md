@@ -119,6 +119,7 @@
   * [Inserindo uma CTPS](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/CTPS#inserindo-uma-ctps)
   * [Alterando uma CTPS](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/CTPS#alterando-uma-ctps)
   * [Removendo uma CTPS](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/CTPS#removendo-uma-ctps)
+  * [Obtendo imagens de uma CTPS](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/CTPS#obtendo-as-imagens-de-uma-ctps)
   * [Vinculando uma imagem a uma CTPS](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/CTPS#vinculando-uma-imagem-a-uma-ctps)
   * [Desvinculando uma imagem de uma CTPS](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/CTPS#removendo-a-imagem-de-uma-ctps)
 
