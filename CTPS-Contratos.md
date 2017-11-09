@@ -123,7 +123,7 @@ Retorno:
 
 > Status code: 204
 
-# Obtendo as imagens de um contrato específico
+# Obtendo as imagens individuais de cada contrato
 
 ### GET: /v1/pessoa-fisica/ctps/contratos/doc/{pf_id}/{pf_ctps_id}/
 
