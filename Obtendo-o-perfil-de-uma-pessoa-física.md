@@ -24,6 +24,12 @@ Retorno:
 }
 ```
 
+# Obtendo o perfil sem registrar no "my-cache-results"
+
+### GET: /v1/pessoa-fisica/profile-user/{pf_id}/
+
+Retorno conforme [este endpoint](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Obtendo-o-perfil-de-uma-pessoa-f%C3%ADsica#endpoint-v1pessoa-fisicaperfilpf_id).
+
 _As hashes da posição "files" estão disponíveis [nesta página](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Classifica%C3%A7%C3%A3o-de-documentos-digitalizados#defini%C3%A7%C3%A3o-das-hashes-via-metaapi)._
 
 # Hashes
