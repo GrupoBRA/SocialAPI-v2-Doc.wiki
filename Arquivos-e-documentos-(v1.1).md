@@ -16,7 +16,6 @@ Retorno:
                "author":{
                   "oid":"{oid}",
                   "uupfid":"{uupfid}",
-                  "nome":"Nome do autor",
                   "timestamp":123123
                }
             }
@@ -28,7 +27,6 @@ Retorno:
                "author":{
                   "oid":"{oid}",
                   "uupfid":"{uupfid}",
-                  "nome":"Nome do autor",
                   "timestamp":123123
                }
             }
