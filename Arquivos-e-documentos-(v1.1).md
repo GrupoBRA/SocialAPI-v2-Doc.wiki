@@ -35,3 +35,26 @@ Retorno:
    }
 }
 ```
+
+# Alterando a privacidade de uma imagem
+
+### PATCH: /v1.1/pessoa-fisica/document/privacy/{pf_id}//{file_id}/
+
+Payload:
+
+```Javascript
+{
+   "privacy":"[public|private]",
+   "device":{
+      "id":"7df0723b4c86ab59711ea26c66642c47",
+      "log":{
+         "lat":"-7.9839111",
+         "lon":"-34.8387671"
+      }
+   }
+}
+```
+
+Retorno:
+
+> 200
