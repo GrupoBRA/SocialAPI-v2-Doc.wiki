@@ -13,7 +13,6 @@ Retorno:
             {
                "file_id":"{id}",
                "file_url":"",    
-               "public": true,           
                "author":{
                   "oid":"{oid}",
                   "uupfid":"{uupfid}",
@@ -26,7 +25,6 @@ Retorno:
             {
                "file_id":"{id}",
                "file_url":"",    
-               "public": true,               
                "author":{
                   "oid":"{oid}",
                   "uupfid":"{uupfid}",
