@@ -38,7 +38,7 @@ Retorno:
 
 # Alterando a privacidade de uma imagem
 
-### PATCH: /v1.1/pessoa-fisica/document/privacy/{pf_id}//{file_id}/
+### PATCH: /v1.1/pessoa-fisica/document/privacy/{pf_id}/{file_id}/
 
 Payload:
 
