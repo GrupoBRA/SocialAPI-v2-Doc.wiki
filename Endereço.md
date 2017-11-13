@@ -11,21 +11,19 @@ Retorno:
    "success":true,
    "data":{
       "SocialAPI":{
-         "current":{
-            "end_id":"{id}",
-            "cidade_cod":999,
-            "bairro_cod":99,
-            "end_cep":"78455000",
-            "end_tipo_lograd":"AVENIDA",
-            "end_lograd":"Sobe e Desce",
-            "end_num":"379S",
-            "end_compl":"Onde ninguém me conhece",
-            "author":{
-               "oid":"{oid}",
-               "uupfid":"{uupfid}",
-               "nome":"Nome do autor",
-               "timestamp":123123
-            }
+         "end_id":"{id}",
+         "cidade_cod":999,
+         "bairro_cod":99,
+         "end_cep":"78455000",
+         "end_tipo_lograd":"AVENIDA",
+         "end_lograd":"Sobe e Desce",
+         "end_num":"379S",
+         "end_compl":"Onde ninguém me conhece",
+         "author":{
+            "oid":"{oid}",
+            "uupfid":"{uupfid}",
+            "nome":"Nome do autor",
+            "timestamp":123123
          }
       }
    }
