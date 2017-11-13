@@ -12,7 +12,8 @@ Retorno:
          "cnbbg1":[
             {
                "file_id":"{id}",
-               "file_url":"",    
+               "file_url":"",
+               "public":true,
                "author":{
                   "oid":"{oid}",
                   "uupfid":"{uupfid}",
@@ -23,7 +24,8 @@ Retorno:
          "j8rzfu":[
             {
                "file_id":"{id}",
-               "file_url":"",    
+               "file_url":"",
+               "public":false,
                "author":{
                   "oid":"{oid}",
                   "uupfid":"{uupfid}",
