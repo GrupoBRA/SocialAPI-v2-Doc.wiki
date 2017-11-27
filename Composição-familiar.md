@@ -136,6 +136,7 @@ Retorno:
 
 # Hashes de meta dados
 
+- Todas as hashes -> g6vcxo
 - ytdld6 -> Filhos
 - f4p7xc -> Enteados
 - w8tnca -> Cônjuge
