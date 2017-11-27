@@ -136,6 +136,9 @@ Retorno:
 
 # Hashes de meta dados
 
+- qwm73b -> Deseja desvincular este dependente definitivamente?
+- u48w9u -> Deseja alterar o tipo de vínculo deste dependente em relação ao titular?
+
 - Todas as hashes -> g6vcxo
 - ytdld6 -> Filhos
 - f4p7xc -> Enteados
