@@ -89,6 +89,13 @@
 * [Obter atualizações mais recentes](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Obter-atualiza%C3%A7%C3%B5es-mais-recentes-do-perfil)
 * [Alterando o perfil de uma pessoa](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Alterando-o-perfil-de-uma-pessoa-f%C3%ADsica)
 
+### Bio
+
+* [Nacionalidade](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Nacionalidade#obtendo-a-nacionalidade)
+* [Naturalidade](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Naturalidade#obtendo-a-naturalidade)
+* [Etnia](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Ra%C3%A7a-Cor#obtendo-a-ra%C3%A7acor)
+* [PNE](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/PNE#obtendo-pne)
+
 ## Documentos
 
 ### Identidade
