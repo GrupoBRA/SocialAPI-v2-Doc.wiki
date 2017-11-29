@@ -87,6 +87,7 @@
 * [Obtendo o perfil de uma pessoa](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Obtendo-o-perfil-de-uma-pessoa-f%C3%ADsica)
   * [Hashes](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Obtendo-o-perfil-de-uma-pessoa-f%C3%ADsica#hashes)
 * [Obter atualizações mais recentes](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Obter-atualiza%C3%A7%C3%B5es-mais-recentes-do-perfil)
+* [Obter consulta na RFB](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Receita-Federal#obtendo-o-registro-da-consulta-na-rfb)
 * [Alterando o perfil de uma pessoa](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Alterando-o-perfil-de-uma-pessoa-f%C3%ADsica)
 
 ### Bio
