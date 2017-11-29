@@ -35,4 +35,4 @@ Retorno:
 * de -> Data da consulta na RFB
 * he -> Hora da consulta na RFB
 * dv -> Dígito verificador
-* em -> 01
+* em -> 01 (Padrão)
