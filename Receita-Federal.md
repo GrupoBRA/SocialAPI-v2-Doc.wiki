@@ -25,3 +25,14 @@ Retorno:
    }
 }
 ```
+
+# Montagem da URL de validação na RFB
+
+```https://receita.fazenda.gov.br/Aplicacoes/SSL/ATCTA/CPF/ca/ResultadoAut.asp?cp=00202880184&cc=5BD9B041558E7718&de=20112017&he=104515&dv=00&em=01```
+
+* cp -> CPF
+* cc -> Protocolo
+* de -> Data da consulta na RFB
+* he -> Hora da consulta na RFB
+* dv -> Dígito verificador
+* em -> 01
