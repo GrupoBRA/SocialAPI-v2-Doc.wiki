@@ -22,6 +22,7 @@ Retorno:
                "tel_prefixo":"99777",
                "tel_sufixo":"6667",
                "tel_verif":1,
+               "tel_manual_verif":0,
                "author":{
                   "oid":"{oid}",
                   "uupfid":"{uupfid}",
@@ -37,6 +38,7 @@ Retorno:
                "tel_prefixo":"3011",
                "tel_sufixo":"0702",
                "tel_verif":0,
+               "tel_manual_verif":0,
                "author":{
                   "oid":"{oid}",
                   "uupfid":"{uupfid}",
@@ -46,53 +48,8 @@ Retorno:
             }
          ],
          "revisions":[
-            {
-               "tel_id":"{id}",
-               "tel_tipo":"F|M",
-               "tel_ddi":55,
-               "tel_ddd":81,
-               "tel_prefixo":"99777",
-               "tel_sufixo":"6667",
-               "tel_verif":1,
-               "author":{
-                  "oid":"{oid}",
-                  "uupfid":"{uupfid}",
-                  "nome":"Nome do autor",
-                  "timestamp":123123
-               }
-            },
-            {
-               "tel_id":"{id}",
-               "tel_tipo":"F|M",
-               "tel_ddi":55,
-               "tel_ddd":81,
-               "tel_prefixo":"3011",
-               "tel_sufixo":"0702",
-               "tel_verif":0,
-               "author":{
-                  "oid":"{oid}",
-                  "uupfid":"{uupfid}",
-                  "nome":"Nome do autor",
-                  "timestamp":123123
-               }
-            }
          ],
          "others":[
-            {
-               "tel_id":"{id}",
-               "tel_tipo":"F|M",
-               "tel_ddi":55,
-               "tel_ddd":81,
-               "tel_prefixo":"99777",
-               "tel_sufixo":"6667",
-               "tel_verif":0,
-               "author":{
-                  "oid":"{oid}",
-                  "uupfid":"{uupfid}",
-                  "nome":"Nome do autor",
-                  "timestamp":123123
-               }
-            }
          ]
       }
    }
@@ -194,3 +151,23 @@ Payload:
 Retorno:
 
 > Status code: 202 (Aceito)
+
+# Validando manualmente um telefone, fixo ou celular
+
+### POST: /v1/pessoa-fisica/telefones/manual-validade/
+
+```Javascript
+{
+   "pf_id": "{pf_id}",
+   "tel_id": "{tel_id}",
+   "device":{
+      "id":"7df0723b4c86ab59711ea26c66642c47",
+      "log":{
+         "lat":"-7.9839111",
+         "lon":"-34.8387671"
+      }
+   }
+}
+```
+
+> Status code: 202
