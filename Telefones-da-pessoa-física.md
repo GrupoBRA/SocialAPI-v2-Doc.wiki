@@ -154,7 +154,7 @@ Retorno:
 
 # Validando manualmente um telefone, fixo ou celular
 
-### POST: /v1/pessoa-fisica/telefones/manual-validade/
+### POST: /v1/pessoa-fisica/telefones/manual-validate/
 
 ```Javascript
 {
