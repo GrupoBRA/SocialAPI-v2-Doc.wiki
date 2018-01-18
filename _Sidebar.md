@@ -19,6 +19,7 @@
 
 * [Pesquisando pelo CPF](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Pesquisando-pelo-CPF)
 * [Pesquisando pelo nome](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Pesquisando-pelo-Nome)
+* [Pesquisando pelo login](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Pesquisando-cadastro-vinculado-ao-login)
 
 # Pessoa física
 
