@@ -53,7 +53,7 @@ Retorno conforme [o endpoint](https://github.com/BRAConsultoria/SocialAPI-v2-Doc
 
 # Inserindo uma CTC
 
-### GET: /v1/pessoa-fisica/ctc/
+### POST: /v1/pessoa-fisica/ctc/
 
 Payload:
 
