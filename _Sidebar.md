@@ -107,6 +107,12 @@
 * [Inserindo a identidade](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Identidade#inserindo-uma-identidade)
 * [Alterando a identidade](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Identidade#alterando-uma-identidade)
 
+### PIS/PASEP/NIT
+
+* [Obtendo o PIS/PASEP/NIT](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/PIS-PASEP-NIT#obtendo-o-pispasepnit)
+* [Inserindo o PIS/PASEP/NIT](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/PIS-PASEP-NIT#inserindo-o-pispasepnit)
+* [Alterando o PIS/PASEP/NIT](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/PIS-PASEP-NIT#alterando-o-pispasepnit)
+
 ### Título de eleitor
 
 * [Obtendo o título de eleitor](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Titulo-de-eleitor#obtendo-o-t%C3%ADtulo-de-eleitor-de-uma-pessoa)
