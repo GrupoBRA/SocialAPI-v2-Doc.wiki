@@ -12,7 +12,7 @@ Payload:
 
 Retorno:
 
-> Status code: 201
+> Status code: 201|404
 
 ***
 
