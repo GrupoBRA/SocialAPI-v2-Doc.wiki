@@ -1,3 +1,21 @@
+# Submetendo uma consulta à RFB
+
+### POST: /v1/pessoa-fisica/rfb/
+
+Payload:
+
+```Javascript
+{
+   "pf_id":""
+}
+```
+
+Retorno:
+
+> Status code: 201
+
+***
+
 # Obtendo o registro da consulta na RFB
 
 ### GET: /v1/pessoa-fisica/rfb/{pf_id}/
