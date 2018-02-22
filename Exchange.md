@@ -2,13 +2,18 @@
 
 > POST
 
-### Endpoint: /v1/pessoa-fisica/relatorio/
+### Endpoint: /v1/pessoa-fisica/exchange/
 Input: 
 ```Javascript
 {
   "pfids": [
     "id1",
     "id2"
+  ],
+  "options": [
+    "nome",
+    "cpf",
+    "foto_url"
   ]
 }
 ```
