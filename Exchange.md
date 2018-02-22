@@ -6,7 +6,7 @@
 Input: 
 ```Javascript
 {
-  "pfids": [
+  "pf_ids": [
     "id1",
     "id2"
   ],
