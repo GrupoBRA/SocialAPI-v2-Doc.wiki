@@ -1,4 +1,4 @@
-# Obtendo nome e cpf de uma massa de pessoas
+# Obtendo dados sociais de uma massa de pessoas
 
 > POST
 
