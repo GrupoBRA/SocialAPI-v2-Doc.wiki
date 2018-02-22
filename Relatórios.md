@@ -1,0 +1,34 @@
+# Obtendo nome e cpf de uma massa de pessoas
+
+> POST
+
+### Endpoint: /v1/pessoa-fisica/relatorio/
+Input: 
+```Javascript
+{
+  "pfids": [
+    "id1",
+    "id2"
+  ]
+}
+```
+
+Retorno: 
+
+```Javascript
+{
+  "success": true,
+  "data": {
+    "SocialAPI": [
+        {
+          "pf_nome": "Nome da pessoa",
+          "pf_cpf": "01234567890"
+        },
+        {
+          "pf_nome": "Nome da pessoa 2",
+          "pf_cpf": "01234567892"
+        }
+      ]
+  }
+}
+```
