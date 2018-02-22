@@ -26,12 +26,14 @@ Retorno:
   "data": {
     "SocialAPI": [
         {
-          "pf_nome": "Nome da pessoa",
-          "pf_cpf": "01234567890"
+          "nome": "Nome da pessoa",
+          "cpf": "01234567890",
+          "foto_url": "(url da foto)"
         },
         {
-          "pf_nome": "Nome da pessoa 2",
-          "pf_cpf": "01234567892"
+          "nome": "Nome da pessoa 2",
+          "cpf": "01234567892",
+          "foto_url": "(url da foto)"
         }
       ]
   }
