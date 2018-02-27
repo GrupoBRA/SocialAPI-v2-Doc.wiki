@@ -205,3 +205,6 @@
 * [Vinculando um integrante](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Composi%C3%A7%C3%A3o-familiar#vinculando-um-integrante)
 * [Desvinculando um integrante](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Composi%C3%A7%C3%A3o-familiar#desvinculando-um-integrante)
 
+## Data exchange
+
+[Pessoa física](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Exchange)
