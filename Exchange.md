@@ -13,7 +13,33 @@ Input:
   "options": [
     "nome",
     "cpf",
-    "foto_url"
+    "nome_social",
+    "sexo",
+    "nascimento",
+    "obito",
+    "estado_civil",
+    "escolaridade",
+    "bio",
+    "telefones",
+    "emails",
+    "enderecos",
+    "foto_url",
+    "familia",
+    "document_count",
+    "document_data",
+    {
+      "document_info": [
+        "all"
+      ]
+    },
+    {
+      "documentos": [
+        "cpf",
+        "rg",
+        "cnh",
+        "titulo_eleitor"
+      ]
+    }
   ]
 }
 ```
