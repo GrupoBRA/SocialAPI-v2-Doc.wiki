@@ -37,7 +37,8 @@ Input:
         "cpf",
         "rg",
         "cnh",
-        "titulo_eleitor"
+        "titulo_eleitor",
+        "ppn"
       ]
     }
   ]
@@ -80,6 +81,12 @@ Retorno:
                             "sexo": "m6rj36",
                             "est_civil": null,
                             "escol": "kqark5",
+                            "bio": {
+                                "pne": "i9s723",
+                                "raca_cor": "uzviwp",
+                                "nat": 4349,
+                                "nac": 35
+                            },
                             "files": {
                                 "wa9tia": {
                                     "public": [],
@@ -728,7 +735,17 @@ Retorno:
                         "emissao": "1112-11-11",
                         "cidade_id": 5406
                     },
-                    "tit_ele": {}
+                    "tit_ele": {
+                        "titulo_eleitor": "2412342123",
+                        "secao": "057",
+                        "zona": "21",
+                        "emissao": "2008-05-02",
+                        "localidade": 4347,
+                    },
+                    "ppn": {
+                        "ppn": "090231232"
+                         "emissao": "2005-03-05"
+                    }
                 }
             }
         ]
