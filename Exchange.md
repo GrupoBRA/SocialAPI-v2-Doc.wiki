@@ -747,7 +747,68 @@ Retorno:
                     "ppn": {
                         "ppn": "090231232"
                          "emissao": "2005-03-05"
-                    }
+                    },
+                    "ctc": [
+                        {
+                            "ctc_num": "3434",
+                            "ctc_emissor": "INSS",
+                            "ctc_cnpj_emissor": "20615612000104",
+                            "ctc_emissao": "2001-01-01",
+                            "periodos": [
+                                {
+                                    "ctc_contr_inicio": "2000-01-01",
+                                    "ctc_contr_term": "2000-12-31",
+                                    "ctc_contr_dias_desc": 0,
+                                    "ctc_contr_dias_liq": 300,
+                                    "ctc_contr_iniciativa": "V",
+                                    "ctc_contr_cargo_esp": 0,
+                                    "ctc_contr_cargo": "ASPIRA",
+                                    "ctc_contr_regime": "RPPS",
+                                    "ctc_contr_cnpj": "20615612000104"
+                                }
+                            ]
+                        }
+                    ],
+                    "ctps": [
+                        {
+                            "ctps": "8391",
+                            "ctps_serie": "362",
+                            "ctps_emissao": "1973-06-14",
+                            "ctps_uf": "PE",
+                            "contratos": [
+                                {
+                                    "ctps_contr_inicio": "1980-01-14",
+                                    "ctps_contr_term": "1980-06-04",
+                                    "ctps_contr_cnpj": ""
+                                },
+                                {
+                                    "ctps_contr_inicio": "1980-11-25",
+                                    "ctps_contr_term": "1981-02-27",
+                                    "ctps_contr_cnpj": ""
+                                },
+                                {
+                                    "ctps_contr_inicio": "1981-06-08",
+                                    "ctps_contr_term": "1981-06-23",
+                                    "ctps_contr_cnpj": ""
+                                },
+                                {
+                                    "ctps_contr_inicio": "1981-12-16",
+                                    "ctps_contr_term": "1982-01-14",
+                                    "ctps_contr_cnpj": ""
+                                },
+                                {
+                                    "ctps_contr_inicio": "1983-05-02",
+                                    "ctps_contr_term": "1983-11-18",
+                                    "ctps_contr_cnpj": ""
+                                },
+                                {
+                                    "ctps_contr_inicio": "1985-04-01",
+                                    "ctps_contr_term": null,
+                                    "ctps_contr_cnpj": "10408839000117"
+                                }
+                            ]
+                        }
+                    ]
                 }
             }
         ]
