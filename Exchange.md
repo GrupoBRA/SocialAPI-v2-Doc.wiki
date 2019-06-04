@@ -38,7 +38,9 @@ Input:
         "rg",
         "cnh",
         "titulo_eleitor",
-        "ppn"
+        "ppn",
+        "ctc",
+        "ctps"
       ]
     }
   ]
