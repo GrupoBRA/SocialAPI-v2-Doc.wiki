@@ -723,7 +723,7 @@ Retorno:
                         "data_consulta": "2018-03-02 15:14:45"
                     },
                     "rg": {
-                        "rg": "11111e",
+                        "identidade": "11111e",
                         "emissao": "1999-11-11 00:00:00",
                         "emissor": "SSP",
                         "uf": "AC"
