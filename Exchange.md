@@ -732,10 +732,10 @@ Retorno:
                         "cnh": "11111e",
                         "validade": "1111-11-11",
                         "primeira_habilitacao": "1333-11-11",
-                        "cat": "cnh_b",
-                        "obs": "",
+                        "categoria": "cnh_b",
+                        "observacao": "",
                         "emissao": "1112-11-11",
-                        "cidade_id": 5406
+                        "localidade": 5406
                     },
                     "tit_ele": {
                         "titulo_eleitor": "2412342123",
