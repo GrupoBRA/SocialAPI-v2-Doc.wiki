@@ -731,7 +731,7 @@ Retorno:
                     "cnh": {
                         "cnh": "11111e",
                         "validade": "1111-11-11",
-                        "prim_hab": "1333-11-11",
+                        "primeira_habilitacao": "1333-11-11",
                         "cat": "cnh_b",
                         "obs": "",
                         "emissao": "1112-11-11",
