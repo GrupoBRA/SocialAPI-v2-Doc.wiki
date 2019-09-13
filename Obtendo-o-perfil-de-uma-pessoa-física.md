@@ -6,21 +6,52 @@ Retorno:
 
 ```Javascript
 {
-   "success":true,
-   "data":{
-      "SocialAPI":{
-         "pf_id":"abcd123",
-         "pf_cpf":"00202880184",
-         "pf_nome":"Vinícius Alpha Pozzebon Jr",
-         "pf_nome_social":"Vinícius Alpha Pozzebon Jr",
-         "pf_nascimento":"1983-05-18",
-         "pf_obito":null,
-         "pf_sexo":"hash",
-         "pf_est_civil":"hash",
-         "pf_escol":"hash",
-         "timestamp":1504285146
+  "success": true,
+  "data": {
+    "SocialAPI": {
+      "pf_id": "abcd123",
+      "pf_cpf": "00202880184",
+      "pf_nome": "Vinícius Alpha Pozzebon Jr",
+      "pf_nome_social": "Vinícius Alpha Pozzebon Jr",
+      "pf_nascimento": "1983-05-18",
+      "pf_obito": null,
+      "pf_sexo": "hash",
+      "pf_est_civil": "hash",
+      "pf_escol": "hash",
+      "timestamp": 1504285146,
+      "files": {
+        "wa9tia": {
+          "public": [],
+          "private": [
+            {
+              "id": "4778185000669674218",
+              "file_id": "30d550c359d79cb971e3b89ab522eb.png",
+              "pf_foto_id": "4778185000669674218",
+              "foto_url": "https://storage-alpha2.onyxerp.com.br/30d550c359d79cb971e3b89ab522eb.png",
+              "width": null,
+              "height": null,
+              "coordinate_x": null,
+              "coordinate_y": null,
+              "rotate": null,
+              "bounding_box": {
+                "width": 0.308857798576355,
+                "left": 0.41083917021751404,
+                "height": 0.4076923131942749,
+                "top": 0.2884615361690521
+              },
+              "author": {
+                "oid": "3a95c3e244e390e7ca8ced6d3abc0b",
+                "uupfid": "e95b6c032f7af21dc24d3e1f60a810",
+                "nome": "FELIPHE AUGUSTO BUENO",
+                "foto_url": null,
+                "timestamp": 1516306838
+              }
+            }
+          ]
+        }
       }
-   }
+    }
+  }
 }
 ```
 
