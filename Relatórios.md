@@ -112,7 +112,7 @@ Retorno:
 }
 ```
 
-# Layout do relatório de servidores por entidade
+# Layout do relatório de servidores e servidores-inativos
 
 Título: Relatório de Servidores {se algum filtro for informado, concatenar o nome aqui, ex: "por Categoria"/"por Lotação"}
 
