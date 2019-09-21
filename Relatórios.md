@@ -8,41 +8,39 @@ Retorno:
 {
   "status": true,
   "data": {
-    "SocialAPI": {
-      "itens": [
-        {
-          "id": "5218650135974101770",
-          "uupfid": "4799192428953130775",
-          "type": "servidores",
-          "promise": [
-            {
-              "status": "_done",
-              "datetime": "2019-09-18 14:01:36",
-              "file": {
-                "file_url_pdf": "http://bit.ly/32Qff3i",
-                "file_url_original": "https://s3-sa-east-1.amazonaws.com..."
-              }
-            },
-            {
-              "status": "_progress",
-              "datetime": "2019-09-18 13:50:03"
-            },
-            {
-              "status": "_created",
-              "datetime": "2019-09-18 13:46:15"
+    "SocialAPI": [
+      {
+        "id": "5218650135974101770",
+        "uupfid": "4799192428953130775",
+        "type": "servidores",
+        "promise": [
+          {
+            "status": "_done",
+            "datetime": "2019-09-18 14:01:36",
+            "file": {
+              "file_url_pdf": "http://bit.ly/32Qff3i",
+              "file_url_original": "https://s3-sa-east-1.amazonaws.com..."
             }
-          ],
-          "params": {
-            "oeid": "10a847803d538b92eab94d19766737",
-            "date_start": null,
-            "date_end": null,
-            "categoria": null,
-            "lotacao": null,
-            "fields": []
+          },
+          {
+            "status": "_progress",
+            "datetime": "2019-09-18 13:50:03"
+          },
+          {
+            "status": "_created",
+            "datetime": "2019-09-18 13:46:15"
           }
+        ],
+        "params": {
+          "oeid": "10a847803d538b92eab94d19766737",
+          "date_start": null,
+          "date_end": null,
+          "categoria": null,
+          "lotacao": null,
+          "fields": []
         }
-      ]
-    }
+      }
+    ]
   }
 }
 ```
