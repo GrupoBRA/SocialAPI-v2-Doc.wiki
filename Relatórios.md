@@ -61,7 +61,7 @@ Payload:
    "date_start":"aaaa-mm-dd",
    "date_end":"aaaa-mm-dd",
    "lotacao": "SECRETARIA DE SAUDE",
-   "categoria": "EFETIVO",
+   "categoria": [1, 2],
    "cargo": "PROFESSOR",
    "type":"servidores",
    "fields": []
