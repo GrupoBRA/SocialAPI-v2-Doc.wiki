@@ -18,6 +18,7 @@ Retorno:
       "pf_sexo": "hash",
       "pf_est_civil": "hash",
       "pf_escol": "hash",
+      "pf_obs": "Observações pertinentes",
       "timestamp": 1504285146,
       "files": {
         "wa9tia": {
