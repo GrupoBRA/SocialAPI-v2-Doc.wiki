@@ -13,6 +13,7 @@ Payload:
    "sexo":"M",
    "escol":"hash",
    "est_civil":"hash",
+   "pf_obs": "Observações pertinentes",
    "device":{
       "id":"7df0723b4c86ab59711ea26c66642c47",
       "log":{
