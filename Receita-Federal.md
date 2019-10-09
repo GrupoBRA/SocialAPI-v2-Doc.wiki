@@ -54,3 +54,22 @@ Retorno:
 * he -> Hora da consulta na RFB
 * dv -> Dígito verificador
 * em -> 01 (Padrão)
+
+# Removendo o bloqueio de uma consulta à RFB
+
+### DELETE: /v1/pessoa-fisica/rfb/{pf_id}/
+1. Apenas para usuários que possuem valor *true* para a flag ***super_usuario*** no token.
+2. Remover o cache da validação inicial deste pf_id
+3. Remover o registro deste pf_id da tabela "pf_cpf_rf".
+
+Payload:
+
+```Javascript
+{
+   "pf_id":""
+}
+```
+
+Retorno:
+
+> Status code: 204|401|404
