@@ -63,12 +63,7 @@ Retorno:
 3. Remover o registro deste pf_id da tabela "pf_cpf_rf".
 
 Payload:
-
-```Javascript
-{
-   "pf_id":""
-}
-```
+(empty)
 
 Retorno:
 
