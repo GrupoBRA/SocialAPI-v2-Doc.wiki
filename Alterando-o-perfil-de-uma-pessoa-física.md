@@ -9,6 +9,8 @@ Payload:
    "nome":"Novo nome da pessoa",
    "nome_social":"Novo nome social",
    "nascimento":"2001-01-01",
+   "nome_pai": "Nome do pai da pessoa",
+   "nome_mae": "Nome da mãe da pessoa",
    "obito":"2100-01-01",
    "sexo":"M",
    "escol":"hash",
