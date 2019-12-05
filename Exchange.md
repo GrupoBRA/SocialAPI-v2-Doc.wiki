@@ -65,6 +65,16 @@ Retorno:
                 "sexo": "m6rj36",
                 "estado_civil": "krcd3f",
                 "escolaridade": "t0bnoy",
+                "filiacao": [
+                  {
+                    "pf_filiacao_tipo": "M",
+                    "pf_filiacao_nome": "Nome da mãe da pessoa"
+                  },
+                  {
+                    "pf_filiacao_tipo": "P",
+                    "pf_filiacao_nome": "Nome do pai da pessoa"
+                  }
+                ],
                 "bio": {
                     "pne": "i9s723",
                     "raca_cor": "uzviwp",
