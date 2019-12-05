@@ -9,8 +9,16 @@ Payload:
    "nome":"Novo nome da pessoa",
    "nome_social":"Novo nome social",
    "nascimento":"2001-01-01",
-   "nome_pai": "Nome do pai da pessoa",
-   "nome_mae": "Nome da mãe da pessoa",
+   "filiacao": [
+       {
+         "pf_filiacao_tipo": "M",
+         "pf_filiacao_nome": "Nome da mãe da pessoa"
+       },
+       {
+         "pf_filiacao_tipo": "P",
+         "pf_filiacao_nome": "Nome do pai da pessoa"
+       }
+   ]
    "obito":"2100-01-01",
    "sexo":"M",
    "escol":"hash",
