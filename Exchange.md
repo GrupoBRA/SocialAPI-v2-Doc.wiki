@@ -16,6 +16,7 @@ Input:
     "nome_social",
     "sexo",
     "nascimento",
+    "filiacao",
     "obito",
     "estado_civil",
     "escolaridade",
