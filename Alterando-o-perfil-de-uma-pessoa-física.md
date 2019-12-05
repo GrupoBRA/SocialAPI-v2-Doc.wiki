@@ -18,7 +18,7 @@ Payload:
          "pf_filiacao_tipo": "P",
          "pf_filiacao_nome": "Nome do pai da pessoa"
        }
-   ]
+   ],
    "obito":"2100-01-01",
    "sexo":"M",
    "escol":"hash",
