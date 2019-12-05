@@ -14,7 +14,7 @@ Retorno:
       "pf_nome": "Vinícius Alpha Pozzebon Jr",
       "pf_nome_social": "Vinícius Alpha Pozzebon Jr",
       "pf_nascimento": "1983-05-18",
-      "filiacao": [
+      "pf_filiacao": [
         {
           "pf_filiacao_tipo": "M",
           "pf_filiacao_nome": "Nome da mãe da pessoa"
