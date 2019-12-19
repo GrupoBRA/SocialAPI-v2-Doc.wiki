@@ -184,8 +184,8 @@ Retorno:
    "success":true,
    "data":{
       "SocialAPI":{
-	     "pf_id": "{pf_id}",
-		 "email_id":"{id}",
+	 "pf_id": "{pf_id}",
+	 "email_id":"{id}",
          "email":"a@b.com",
          "email_verif":1
       }
