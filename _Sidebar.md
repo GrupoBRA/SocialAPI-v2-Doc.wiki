@@ -190,7 +190,7 @@
 * [Removendo um email](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Emails-da-pessoa-f%C3%ADsica#removendo-um-email)
 * [Requisitando código de validação por email](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Emails-da-pessoa-f%C3%ADsica#requisitando-disparo-de-c%C3%B3digo-via-email)
 * [Confirmando o código recebido via email](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Emails-da-pessoa-f%C3%ADsica#confirmando-o-c%C3%B3digo-recebido-via-email)
-* [Pesquisando pf_ids por email] (https://github.com/GrupoBRA/SocialAPI-v2-Doc/wiki/Emails-da-pessoa-f%C3%ADsica#pesquisando-pf_ids-por-email)
+* [Pesquisando pf_ids por email](https://github.com/GrupoBRA/SocialAPI-v2-Doc/wiki/Emails-da-pessoa-f%C3%ADsica#pesquisando-pf_ids-por-email)
 
 ### Endereços
 
