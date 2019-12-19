@@ -170,3 +170,26 @@ Payload:
 Retorno:
 
 > Status code: 202 (Aceito)
+
+# Pesquisando pf_ids por email
+
+### Endpoint: /v1/pessoa-fisica/emails/{email}/search/
+
+> GET
+
+Retorno:
+
+```Javascript
+{
+   "success":true,
+   "data":{
+      "SocialAPI":{
+	     "pf_id": "{pf_id}",
+		 "email_id":"{id}",
+         "email":"a@b.com",
+         "email_verif":1
+      }
+   }
+}
+```
+> 200 | 404
