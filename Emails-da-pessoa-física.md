@@ -182,13 +182,15 @@ Retorno:
 ```Javascript
 {
    "success":true,
-   "data":{
-      "SocialAPI":{
-	 "pf_id": "{pf_id}",
-	 "email_id":"{id}",
-         "email":"a@b.com",
-         "email_verif":1
-      }
+   "data": {
+      "SocialAPI": [
+        {
+	  "pf_id": "{pf_id}",
+	  "email_id":"{id}",
+          "email":"a@b.com",
+          "email_verif":1
+        }
+      ]
    }
 }
 ```
