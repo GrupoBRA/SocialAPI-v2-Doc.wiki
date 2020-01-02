@@ -171,6 +171,26 @@ Retorno:
 
 > Status code: 202 (Aceito)
 
+# Validando manualmente um email
+
+### POST: /v1/pessoa-fisica/emails/manual-validate/
+
+```Javascript
+{
+   "pf_id": "{pf_id}",
+   "email_id": "{email_id}",
+   "device":{
+      "id":"7df0723b4c86ab59711ea26c66642c47",
+      "log":{
+         "lat":"-7.9839111",
+         "lon":"-34.8387671"
+      }
+   }
+}
+```
+
+> Status code: 202
+
 # Pesquisando pf_ids por email
 
 ### Endpoint: /v1/pessoa-fisica/emails/{email}/search/
