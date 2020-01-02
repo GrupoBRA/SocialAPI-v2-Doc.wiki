@@ -149,7 +149,7 @@ Retorno:
 
 Retorno:
 
-> Status code: 204
+> Status code: 200
 
 # Confirmando o código recebido via email
 
