@@ -1,6 +1,6 @@
 # Inserindo um endereço
 
-### Endpoint: /v1/endereco/
+### Endpoint: /v2/pessoa-fisica/enderecos/
 
 > POST
 
@@ -8,6 +8,7 @@ Payload:
 
 ```Javascript
 {
+   "pf_id": "{pf_id}",
    "end_cidade": "Olinda",
    "end_uf": "PE",
    "end_bairro": "JARDIM ATLÂNTICO",
@@ -36,7 +37,7 @@ Retorno:
 
 # Obtendo os endereços de uma pessoa física
 
-### Endpoint: /v1/pessoa-fisica/enderecos/{pf_id}/
+### Endpoint: /v2/pessoa-fisica/enderecos/{pf_id}/
 
 > GET
 
@@ -71,7 +72,7 @@ Retorno:
 
 # Removendo um endereço
 
-### Endpoint: /v1/pessoa-fisica/enderecos/{pf_id}/{end_id}/
+### Endpoint: /v2/pessoa-fisica/enderecos/{pf_id}/{end_id}/
 
 > DELETE
 
