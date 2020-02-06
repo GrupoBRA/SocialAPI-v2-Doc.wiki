@@ -14,6 +14,7 @@ Retorno:
          "revisions":[
             {
                "pf_pne":"hash",
+               "pf_pne_data":"2020-01-01",
                "author":{
                   "oid":"{oid}",
                   "uupfid":"{uupfid}",
@@ -34,6 +35,7 @@ Retorno:
       },
       "others":{
          "pf_pne":"hash",
+         "pf_pne_data":"2020-01-01",
          "author":{
             "oid":"{oid}",
             "uupfid":"{uupfid}",
@@ -56,6 +58,7 @@ Payload:
 ```Javascript
 {
    "pf_pne":"hash",
+   "pf_pne_data":"2020-01-01",
    "device":{
       "id":"7df0723b4c86ab59711ea26c66642c47",
       "log":{
@@ -73,6 +76,7 @@ Retorno:
 # Hashes
 
 * Hash principal -> atgzyu
+* Nenhuma -> Nenhuma
 * Física -> j3viga
 * Auditiva -> kyzcq0
 * Visual -> cziqcb
@@ -80,3 +84,6 @@ Retorno:
 * Múltipla -> k48ibz
 * Reabilitado -> i9s723
 * Não informado -> zjlz1t
+* LEVE -> PCD_LEVE
+* MODERADA -> PCD_MODERADA
+* GRAVE -> PCD_GRAVE
