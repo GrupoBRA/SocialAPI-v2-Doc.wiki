@@ -15,6 +15,7 @@ Retorno:
             {
                "pf_pne":"hash",
                "pf_pne_data":"2020-01-01",
+               "pf_pne_grau":"PCD_*",
                "author":{
                   "oid":"{oid}",
                   "uupfid":"{uupfid}",
@@ -24,6 +25,8 @@ Retorno:
             },
             {
                "pf_pne":"hash",
+               "pf_pne_data":"2020-01-01",
+               "pf_pne_grau":"PCD_*",
                "author":{
                   "oid":"{oid}",
                   "uupfid":"{uupfid}",
@@ -36,6 +39,7 @@ Retorno:
       "others":{
          "pf_pne":"hash",
          "pf_pne_data":"2020-01-01",
+         "pf_pne_grau":"PCD_*",
          "author":{
             "oid":"{oid}",
             "uupfid":"{uupfid}",
