@@ -63,6 +63,7 @@ Payload:
 {
    "pf_pne":"hash",
    "pf_pne_data":"2020-01-01",
+   "pf_pne_grau":"PCD_*",
    "device":{
       "id":"7df0723b4c86ab59711ea26c66642c47",
       "log":{
