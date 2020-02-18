@@ -78,6 +78,8 @@ Retorno:
                 ],
                 "bio": {
                     "pne": "i9s723",
+                    "pne_data":"2020-01-01",
+                    "pne_grau":"PCD_*",
                     "raca_cor": "uzviwp",
                     "nat": 4349,
                     "nac": 35
