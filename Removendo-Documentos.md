@@ -9,3 +9,8 @@ Retorno:
 
 > Status code: 204
 
+Opções para {documento_nome} são:
+ - identidade
+ - ppn
+ - cnh
+ - titulo-eleitor
