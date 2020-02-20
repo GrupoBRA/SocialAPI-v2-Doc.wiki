@@ -171,6 +171,10 @@
   * [Alterando um contrato](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/CTC-Contratos#alterando-um-contrato-de-uma-ctc)
   * [Removendo um contrato](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/CTC-Contratos#removendo-um-contrato-de-uma-ctc)
 
+### Remoção de Documentos
+
+* [Remoção de Documentos](https://github.com/GrupoBRA/SocialAPI-v2-Doc/wiki/Removendo-Documentos)
+
 ## Contatos
 
 ### Telefones
