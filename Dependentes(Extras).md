@@ -13,6 +13,7 @@ Payload:
     "rel": "ytdld6",
     "data_inicio_dep": "2014-04-16",
     "data_fim_dep": null,
+    "data_casamento_uniao": "2014-04-16",
     "dep_irrf": "S",
     "dep_previdenciario": "S",
     "observacao": "PA1349/03 INSCRIÇÃO DEPENDENTE"
@@ -22,7 +23,7 @@ Payload:
 Retorno:
 > Status code: 201 | 400 | 403 | 404 | 406 | 409
 
-# Obtendo as informações extas de um dependente
+# Obtendo as informações extras de um dependente
 ### GET: /v1/pessoa-fisica/dep-extras/{parent_id}/{rel}/{pf_id}/
 
 ```Javascript
@@ -35,6 +36,7 @@ Retorno:
         "rel": "ytdld6",
         "data_inicio_dep": "2014-04-16",
         "data_fim_dep": null,
+        "data_casamento_uniao": "2014-04-16",
         "dep_irrf": "S",
         "dep_previdenciario": "S",
         "observacao": "PA1349/03 INSCRIÇÃO DEPENDENTE"
@@ -44,7 +46,7 @@ Retorno:
 ```
 > Status code: 200 | 404
 
-# Alterando as informações extas de um dependente
+# Alterando as informações extras de um dependente
 
 ### PUT: /v1/pessoa-fisica/dep-extras/{parent_id}/{rel}/{pf_id}/
 
@@ -54,6 +56,7 @@ Payload:
 {
     "data_inicio_dep": "2014-04-16",
     "data_fim_dep": null,
+    "data_casamento_uniao": "2014-04-16",
     "dep_irrf": "S",
     "dep_previdenciario": "S",
     "observacao": "PA1349/03 INSCRIÇÃO DEPENDENTE"
