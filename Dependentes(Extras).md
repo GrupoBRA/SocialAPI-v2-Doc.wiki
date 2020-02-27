@@ -1,6 +1,6 @@
 End-points para manuseio das informações extras dos dependentes de uso exclusivo do IPREF.
 
-# Inserindo as informações extas de um dependente
+# Inserindo as informações extras de um dependente
 
 ### POST: /v1/pessoa-fisica/dep-extras/
 
