@@ -72,6 +72,19 @@ Retorno:
 
 > Status code: 201
 
+
+# Removendo um relatório
+
+**DELETE: /v1/relatorios/{report_id}/**
+
+Payload:
+{empty}
+
+Retorno:
+
+> Status code: 204, 404
+
+
 # Collection
 
 ```Javascript
@@ -106,7 +119,14 @@ Retorno:
       "oeid":"",
       "date_start":"",
       "date_end":""
-   }
+   },
+   "status":[
+       {
+           "active": true,
+           "uupfid": "{uupfid}"
+           "data_hora": "2019-09-18 13:46:15"
+       }
+   ]
 }
 ```
 
