@@ -2,7 +2,6 @@ Para o próprio usuário efetuar sua coleta de dados
 
 ### POST: /v1/pessoa-fisica/login/
 
-### Login
 Retorna o token do usuário, com o campo superUsuario="U", indicando login de usuário que fará sua própria coleta de documentos, este token tem acesso a apenas alguns módulos da aplicação
 
 1. Verificar se existe na tabela "pf_cpf" um documento com a chave "pf_cpf" equivalente ao "cpf" presente no payload desta requisição.
