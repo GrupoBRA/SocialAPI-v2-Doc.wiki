@@ -1,5 +1,7 @@
 Para o próprio usuário efetuar sua coleta de dados
 
+### POST: /v1/pessoa-fisica/login/
+
 ### Login
 Retorna o token do usuário, com o campo superUsuario="U", indicando login de usuário que fará sua própria coleta de documentos, este token tem acesso a apenas alguns módulos da aplicação
 
