@@ -71,3 +71,13 @@ Payload:
 Retorno:
 
 > Status code: 200
+
+# Removendo a Reservista
+
+### DEL: /v1/pessoa-fisica/res/{pf_id}/
+
+Payload:
+(empty)
+
+Retorno:
+> Status code: 200
