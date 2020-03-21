@@ -23,6 +23,8 @@ Retorno:
                "tel_sufixo":"6667",
                "tel_verif":1,
                "tel_manual_verif":0,
+               "tel_class": "C",
+               "tel_obs": "(long text)",
                "author":{
                   "oid":"{oid}",
                   "uupfid":"{uupfid}",
@@ -39,6 +41,8 @@ Retorno:
                "tel_sufixo":"0702",
                "tel_verif":0,
                "tel_manual_verif":0,
+               "tel_class": "C",
+               "tel_obs": "(long text)",
                "author":{
                   "oid":"{oid}",
                   "uupfid":"{uupfid}",
@@ -80,6 +84,8 @@ Payload:
    "tel_ddd":81,
    "tel_prefixo":"99777",
    "tel_sufixo":"6667",
+   "tel_class": "C",
+   "tel_obs": "(long text)",
    "device":{
       "id":"7df0723b4c86ab59711ea26c66642c47",
       "log":{
