@@ -17,7 +17,8 @@ Payload:
    "end_lograd": "JORNALISTA EDSON REGIS",
    "end_num": "1344",
    "end_compl": "PERTO DO MAR",
-   "pf_end_obs": "(long text)"
+   "end_class": "C",
+   "end_obs": "(long text)"
 }
 ```
 
@@ -59,7 +60,8 @@ Retorno:
         "end_lograd": "JORNALISTA EDSON REGIS",
         "end_num": "1344",
         "end_compl": "PERTO DO MAR",
-        "pf_end_obs": "(long text)",
+        "end_class": "C",
+        "end_obs": "(long text)",
         "author": {
           "oid": "{oid}",
           "uupfid": "{uupfid}",
