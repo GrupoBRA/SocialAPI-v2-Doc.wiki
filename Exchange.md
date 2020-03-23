@@ -303,7 +303,9 @@ Retorno:
                         "prefixo": "2222",
                         "sufixo": "2222",
                         "verif_sms": 0,
-                        "verif_manual": 0
+                        "verif_manual": 0,
+                        "tel_class": "C",
+                        "tel_obs": "ligar pela manhã"
                     },
                     {
                         "tipo": "M",
@@ -346,7 +348,8 @@ Retorno:
                         "numero": "199",
                         "complemento": "CASA",
                         "bairro_cod": 6505,
-                        "cidade_cod": 4347
+                        "cidade_cod": 4347,
+                        "end_obs": "A casa de mãe"
                     },
                     {
                         "cep": "53040125",
