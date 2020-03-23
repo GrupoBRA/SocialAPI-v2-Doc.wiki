@@ -32,7 +32,6 @@ Payload:
 ```Javascript
 {
    "pf_id": "{pf_id}",
-   "pf_res_id": "{id}",
    "pf_res": "123123XX",
    "pf_res_emissao":"2001-01-01",
    "device":{
