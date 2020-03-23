@@ -21,6 +21,7 @@ Retorno:
                "end_lograd":"Sobe e Desce",
                "end_num":"379S",
                "end_compl":"Onde ninguém me conhece",
+               "end_class": "C",
                "end_obs": "A casa de mãe",
                "author":{
                   "oid":"{oid}",
@@ -67,6 +68,7 @@ Payload:
    "end_lograd":"Sobe e Desce",
    "end_num":"379S",
    "end_compl":"Onde ninguém me conhece",
+   "end_class": "C",
    "end_obs": "A casa de mãe",
    "device":{
       "id":"7df0723b4c86ab59711ea26c66642c47",
