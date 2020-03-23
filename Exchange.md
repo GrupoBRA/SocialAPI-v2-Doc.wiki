@@ -349,6 +349,7 @@ Retorno:
                         "complemento": "CASA",
                         "bairro_cod": 6505,
                         "cidade_cod": 4347,
+                        "end_class": "C",
                         "end_obs": "A casa de mãe"
                     },
                     {
