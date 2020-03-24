@@ -16,7 +16,7 @@ Retorno:
 	         "pf_cruso_grau": "G",
 	         "pf_curso_situacao": "C",
 	         "pf_curso": "Contabilidade Duvidosa",
-	         "pf_curso_ano_conclusao": "2020",
+	         "pf_curso_ano_conclusao": 2020,
 	         "author":{
 	            "oid":"{oid}",
 	            "uupfid":"{uupfid}",
@@ -43,7 +43,7 @@ Payload:
    "pf_cruso_grau": "G", // G = Graduação, PG = Pós-Graduação/Especialização, M = Mestrado, D = Doutorado, PD = Pós-Doutorado
    "pf_curso_situacao": "C", // C = Concluído, CS = Cursando, A = Abandonado
    "pf_curso": "Medicina Alternativa",
-   "pf_curso_ano_conclusao": "2020",
+   "pf_curso_ano_conclusao": 2020,
    "device":{
       "id":"7df0723b4c86ab59711ea26c66642c47",
       "log":{
