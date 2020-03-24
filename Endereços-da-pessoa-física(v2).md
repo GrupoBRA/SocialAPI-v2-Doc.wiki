@@ -17,7 +17,7 @@ Payload:
    "end_lograd": "JORNALISTA EDSON REGIS",
    "end_num": "1344",
    "end_compl": "PERTO DO MAR",
-   "end_class": "C", // R = Residencial, C = Comercial, CR = Correspondência, R = Recado, T = Temporário
+   "end_class": "C", // R = Residencial, C = Comercial, CR = Correspondência, RC = Recado, T = Temporário
    "end_obs": "(long text)"
 }
 ```
