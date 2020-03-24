@@ -40,7 +40,6 @@ Payload:
 ```Javascript
 {
    "pf_id":"{id}",
-   "curso_id":"{id}",
    "pf_cruso_grau": "G",
    "pf_curso_situacao": "C",
    "pf_curso": "Medicina Alternativa",
