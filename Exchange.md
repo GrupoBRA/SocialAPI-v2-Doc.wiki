@@ -329,15 +329,18 @@ Retorno:
                 "emails": [
                     {
                         "email": "erwerwe@SDFSD.SDF",
-                        "verif": 0
+                        "verif": 0,
+                        "email_class": "P"
                     },
                     {
                         "email": "fdfgdfgdf@sdsdf.ds",
-                        "verif": 0
+                        "verif": 0,
+                        "email_class": "P"
                     },
                     {
                         "email": "asdsa@asdsa.sad",
-                        "verif": 0
+                        "verif": 0,
+                        "email_class": "P"
                     }
                 ],
                 "enderecos": [
