@@ -200,14 +200,14 @@
 
 * [Obtendo os endereços](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Endere%C3%A7os-da-pessoa-f%C3%ADsica#obtendo-os-endere%C3%A7os-de-uma-pessoa-f%C3%ADsica)
   * [Flush](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Endere%C3%A7os-da-pessoa-f%C3%ADsica#for%C3%A7ando-flush-do-cache)
-* [Inserindo um endereço](https://github.com/GrupoBRA/SocialAPI-v2-Doc/wiki/Endere%C3%A7os-da-pessoa-f%C3%ADsica(v2)#inserindo-um-endere%C3%A7o)
-* [Removendo um endereço](https://github.com/GrupoBRA/SocialAPI-v2-Doc/wiki/Endere%C3%A7os-da-pessoa-f%C3%ADsica(v2)#endpoint-v2pessoa-fisicaenderecospf_idend_id)
+* [Inserindo um endereço](https://github.com/GrupoBRA/SocialAPI-v2-Doc/wiki/Endere%C3%A7os-da-pessoa-f%C3%ADsica#inserindo-um-endere%C3%A7o)
+* [Removendo um endereço](https://github.com/GrupoBRA/SocialAPI-v2-Doc/wiki/Endere%C3%A7os-da-pessoa-f%C3%ADsica#endpoint-v2pessoa-fisicaenderecospf_idend_id)
 
 ### Endereços(v2)
 
 * [Obtendo os endereços](https://github.com/GrupoBRA/SocialAPI-v2-Doc/wiki/Endere%C3%A7os-da-pessoa-f%C3%ADsica(v2)#obtendo-os-endere%C3%A7os-de-uma-pessoa-f%C3%ADsica)
-* [Inserindo um endereço](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Endere%C3%A7os-da-pessoa-f%C3%ADsica#inserindo-um-endere%C3%A7o)
-* [Removendo um endereço](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/Endere%C3%A7os-da-pessoa-f%C3%ADsica#removendo-um-endere%C3%A7o)
+* [Inserindo um endereço](https://github.com/GrupoBRA/SocialAPI-v2-Doc/wiki/Endere%C3%A7os-da-pessoa-f%C3%ADsica(v2)#inserindo-um-endere%C3%A7o)
+* [Removendo um endereço](https://github.com/GrupoBRA/SocialAPI-v2-Doc/wiki/Endere%C3%A7os-da-pessoa-f%C3%ADsica(v2)#removendo-um-endere%C3%A7o)
 
 ## Família
 
