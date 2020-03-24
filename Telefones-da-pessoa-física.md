@@ -84,7 +84,7 @@ Payload:
    "tel_ddd":81,
    "tel_prefixo":"99777",
    "tel_sufixo":"6667",
-   "tel_class": "C",
+   "tel_class": "C", //R = Residencial, C = Celular, CO = Comercial, RC = Recado, RA = Ramal
    "tel_obs": "(long text)",
    "device":{
       "id":"7df0723b4c86ab59711ea26c66642c47",
