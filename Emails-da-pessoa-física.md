@@ -18,6 +18,7 @@ Retorno:
                "email_id":"{id}",
                "email":"a@b.com",
                "email_verif":1,
+               "email_class": "P",
                "author":{
                   "oid":"{oid}",
                   "uupfid":"{uupfid}",
@@ -29,6 +30,7 @@ Retorno:
                "email_id":"{id}",
                "email":"a@b.com",
                "email_verif":1,
+               "email_class": "P",
                "author":{
                   "oid":"{oid}",
                   "uupfid":"{uupfid}",
@@ -42,6 +44,7 @@ Retorno:
                "email_id":"{id}",
                "email":"a@b.com",
                "email_verif":1,
+               "email_class": "P",
                "author":{
                   "oid":"{oid}",
                   "uupfid":"{uupfid}",
@@ -53,6 +56,7 @@ Retorno:
                "email_id":"{id}",
                "email":"a@b.com",
                "email_verif":1,
+               "email_class": "P",
                "author":{
                   "oid":"{oid}",
                   "uupfid":"{uupfid}",
@@ -66,6 +70,7 @@ Retorno:
                "email_id":"{id}",
                "email":"a@b.com",
                "email_verif":1,
+               "email_class": "P",
                "author":{
                   "oid":"{oid}",
                   "uupfid":"{uupfid}",
@@ -99,6 +104,7 @@ Payload:
 {
    "pf_id":"{id}",
    "email":"a@b.com",
+   "email_class": "P",
    "device":{
       "id":"7df0723b4c86ab59711ea26c66642c47",
       "log":{
@@ -209,6 +215,7 @@ Retorno:
 	  "email_id":"{id}",
           "email":"a@b.com",
           "email_verif":1
+          "email_class": "P"
         }
       ]
    }
