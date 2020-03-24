@@ -21,7 +21,7 @@ Retorno:
                "end_lograd":"Sobe e Desce",
                "end_num":"379S",
                "end_compl":"Onde ninguém me conhece",
-               "end_class": "R", // 	R = Residencial, C = Comercial, CR = Correspondência, R = Recado, T = Temporário
+               "end_class": "R",
                "end_obs": "A casa de mãe",
                "author":{
                   "oid":"{oid}",
