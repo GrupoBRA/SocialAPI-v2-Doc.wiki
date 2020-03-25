@@ -33,7 +33,6 @@ Payload:
 ```Javascript
 {
    "pf_id": "",
-   "pf_cert_id": "{id}",
    "pf_cert": "123123XX",
    "pf_cert_livro": "",
    "pf_cert_pagina": "",
