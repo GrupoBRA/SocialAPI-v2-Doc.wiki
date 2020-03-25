@@ -171,6 +171,19 @@
   * [Alterando um contrato](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/CTC-Contratos#alterando-um-contrato-de-uma-ctc)
   * [Removendo um contrato](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/CTC-Contratos#removendo-um-contrato-de-uma-ctc)
 
+* Reservista
+   
+  * [Obtendo a reservista](https://github.com/GrupoBRA/SocialAPI-v2-Doc/wiki/Certificado-de-Reservista#obtendo-a-reservista)
+  * [Inserindo uma reservista](https://github.com/GrupoBRA/SocialAPI-v2-Doc/wiki/Certificado-de-Reservista#inserindo-a-reservista)
+  * [Alterando uma reservista](https://github.com/GrupoBRA/SocialAPI-v2-Doc/wiki/Certificado-de-Reservista#alterando-a-reservista)
+  * [Removendo a reservista](https://github.com/GrupoBRA/SocialAPI-v2-Doc/wiki/Certificado-de-Reservista#removendo-a-reservista)
+
+* Cursos
+
+  * [Obtendo os cursos](https://github.com/GrupoBRA/SocialAPI-v2-Doc/wiki/Gradua%C3%A7%C3%B5es-da-pessoa-f%C3%ADsica#obtendo-os-cursos-de-uma-pessoa-f%C3%ADsica)
+  * [Inserindo um curso](https://github.com/GrupoBRA/SocialAPI-v2-Doc/wiki/Gradua%C3%A7%C3%B5es-da-pessoa-f%C3%ADsica#inserindo-um-curso)
+  * [Removendo um curso](https://github.com/GrupoBRA/SocialAPI-v2-Doc/wiki/Gradua%C3%A7%C3%B5es-da-pessoa-f%C3%ADsica#removendo-um-curso) 
+
 ### Remoção de Documentos
 
 * [Remoção de Documentos](https://github.com/GrupoBRA/SocialAPI-v2-Doc/wiki/Removendo-Documentos)
