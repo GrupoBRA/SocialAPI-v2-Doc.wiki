@@ -759,30 +759,30 @@ Retorno:
             "uf": "AC"
           },
           "cert": {
-            "pf_cert_id": "{id}",
-            "pf_cert": "123123XX",
-            "pf_cert_livro": "",
-            "pf_cert_pagina": "",
-            "pf_cert_tipo": ""
+            "cert_id": "{id}",
+            "cert": "123123XX",
+            "cert_livro": "",
+            "cert_pagina": "",
+            "cert_tipo": ""
           },
           "cart-class": {
-            "pf_cart_class_id": "{id}",
-            "pf_cart_class_tipo": "CRM",
-            "pf_cart_class": "",
-            "pf_cart_class_emissao": "2020-01-01",
-            "pf_cart_class_validade": "2025-01-01"
+            "cart_class_id": "{id}",
+            "cart_class_tipo": "CRM",
+            "cart_class": "",
+            "cart_class_emissao": "2020-01-01",
+            "cart_class_validade": "2025-01-01"
           },
           "reservista": {
-            "pf_res": "123123XX",
-            "pf_res_emissao": "2001-01-01"
+            "res": "123123XX",
+            "res_emissao": "2001-01-01"
           },
           "cursos": [
             {
               "curso_id": "{id}",
-              "pf_cruso_grau": "G",
-              "pf_curso_situacao": "C",
-              "pf_curso": "Contabilidade Duvidosa",
-              "pf_curso_ano_conclusao": 2020
+              "cruso_grau": "G",
+              "curso_situacao": "C",
+              "curso": "Contabilidade Duvidosa",
+              "curso_ano_conclusao": 2020
             }
           ],
           "cnh": {
