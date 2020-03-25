@@ -759,14 +759,12 @@ Retorno:
             "uf": "AC"
           },
           "cert": {
-            "cert_id": "{id}",
             "cert": "123123XX",
             "cert_livro": "",
             "cert_pagina": "",
             "cert_tipo": ""
           },
           "cart-class": {
-            "cart_class_id": "{id}",
             "cart_class_tipo": "CRM",
             "cart_class": "",
             "cart_class_emissao": "2020-01-01",
