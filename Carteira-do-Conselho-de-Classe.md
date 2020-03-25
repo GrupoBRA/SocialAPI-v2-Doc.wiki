@@ -35,7 +35,7 @@ Payload:
 {
    "pf_id": "",
    "pf_cart_class_tipo": "CRM",
-   "pf_cert": "123123XX",
+   "pf_cart": "123123XX",
    "pf_cart_class": "",
    "pf_cart_class_emissao": "",
    "pf_cart_class_validade": "",
