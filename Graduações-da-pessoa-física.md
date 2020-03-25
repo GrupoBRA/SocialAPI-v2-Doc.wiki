@@ -21,7 +21,7 @@ Retorno:
 	       "oid":"{oid}",
 	       "uupfid":"{uupfid}",
 	       "nome":"Nome do autor",
-	       "timestamp":123123
+	       "data_hora": "%Y-%m-%d %H:%M:%S"
 	    }
 	 }
       ]
