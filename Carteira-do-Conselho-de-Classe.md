@@ -34,7 +34,6 @@ Payload:
 ```Javascript
 {
    "pf_id": "",
-   "pf_cart_class_id": "{id}",
    "pf_cart_class_tipo": "CRM",
    "pf_cert": "123123XX",
    "pf_cart_class": "",
