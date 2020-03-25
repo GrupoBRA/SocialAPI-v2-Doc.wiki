@@ -11,19 +11,19 @@ Retorno:
    "success":true,
    "data":{
       "SocialAPI": [
-	      {
-	         "curso_id":"{id}",
-	         "pf_cruso_grau": "G",
-	         "pf_curso_situacao": "C",
-	         "pf_curso": "Contabilidade Duvidosa",
-	         "pf_curso_ano_conclusao": 2020,
-	         "author":{
-	            "oid":"{oid}",
-	            "uupfid":"{uupfid}",
-	            "nome":"Nome do autor",
-	            "timestamp":123123
-	         }
-	      }
+         {
+	    "curso_id":"{id}",
+	    "pf_cruso_grau": "G",
+	    "pf_curso_situacao": "C",
+	    "pf_curso": "Contabilidade Duvidosa",
+	    "pf_curso_ano_conclusao": 2020,
+	    "author":{
+	       "oid":"{oid}",
+	       "uupfid":"{uupfid}",
+	       "nome":"Nome do autor",
+	       "timestamp":123123
+	    }
+	 }
       ]
    }
 }
