@@ -12,8 +12,8 @@
       "pf_cart_class_tipo": "CRM",
       "pf_cert": "123123XX",
       "pf_cart_class": "",
-      "pf_cart_class_emissao": "",
-      "pf_cart_class_validade": "",
+      "pf_cart_class_emissao": "2020-01-01",
+      "pf_cart_class_validade": "2025-01-01",
       "author": {
         "oid": "{oid}",
         "uupfid": "{uupfid}",
@@ -37,8 +37,8 @@ Payload:
    "pf_cart_class_tipo": "CRM",
    "pf_cart": "123123XX",
    "pf_cart_class": "",
-   "pf_cart_class_emissao": "",
-   "pf_cart_class_validade": "",
+   "pf_cart_class_emissao": "2020-01-01",
+   "pf_cart_class_validade": "2025-01-01",
    "device":{
       "id":"7df0723b4c86ab59711ea26c66642c47",
       "log":{
@@ -65,8 +65,8 @@ Payload:
    "pf_cart_class_tipo": "CRM",
    "pf_cert": "123123XX",
    "pf_cart_class": "",
-   "pf_cart_class_emissao": "",
-   "pf_cart_class_validade": "",
+   "pf_cart_class_emissao": "2020-01-01",
+   "pf_cart_class_validade": "2025-01-01",
    "device": {
       "id":"7df0723b4c86ab59711ea26c66642c47",
       "log": {
