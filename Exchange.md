@@ -38,7 +38,7 @@ Input:
         "cpf",
         "rg",
         "cert",
-        "cart-class",
+        "cart_class",
         "reservista",
         "cursos",
         "cnh",
@@ -764,7 +764,7 @@ Retorno:
             "cert_pagina": "",
             "cert_tipo": ""
           },
-          "cart-class": {
+          "cart_class": {
             "cart_class_tipo": "CRM",
             "cart_class": "",
             "cart_class_emissao": "2020-01-01",
