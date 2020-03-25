@@ -10,7 +10,6 @@
     "SocialAPI": {
       "pf_cart_class_id": "{id}",
       "pf_cart_class_tipo": "CRM",
-      "pf_cert": "123123XX",
       "pf_cart_class": "",
       "pf_cart_class_emissao": "2020-01-01",
       "pf_cart_class_validade": "2025-01-01",
@@ -63,7 +62,6 @@ Payload:
 {
    "pf_cart_class_id": "{id}",
    "pf_cart_class_tipo": "CRM",
-   "pf_cert": "123123XX",
    "pf_cart_class": "",
    "pf_cart_class_emissao": "2020-01-01",
    "pf_cart_class_validade": "2025-01-01",
