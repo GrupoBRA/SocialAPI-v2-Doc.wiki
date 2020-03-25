@@ -26,7 +26,7 @@
 
 # Inserindo uma Certidão de Casamento/Nascimento
 
-### POST: /v1/pessoa-fisica/res/
+### POST: /v1/pessoa-fisica/cert/
 
 Payload:
 
