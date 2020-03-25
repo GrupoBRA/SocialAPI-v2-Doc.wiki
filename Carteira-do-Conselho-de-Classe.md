@@ -1,7 +1,7 @@
 
 # Obtendo a Carteira do Conselho de Classe
 
-### GET: /v1/pessoa-fisica/cart_class/{pf_id}/
+### GET: /v1/pessoa-fisica/cart-class/{pf_id}/
 
 ```Javascript
 {
@@ -27,7 +27,7 @@
 
 # Inserindo a carteira do conselho de classe
 
-### POST: /v1/pessoa-fisica/cart_class/
+### POST: /v1/pessoa-fisica/cart-class/
 
 Payload:
 
@@ -56,7 +56,7 @@ Retorno:
 
 # Alterando a Carteira do Conselho de Classe
 
-### PUT: /v1/pessoa-fisica/cart_class/{pf_id}/
+### PUT: /v1/pessoa-fisica/cart-class/{pf_id}/
 
 Payload:
 
@@ -84,7 +84,7 @@ Retorno:
 
 # Removendo a carteira do Conselho de Classe
 
-### DEL: /v1/pessoa-fisica/cart_class/{pf_id}/
+### DEL: /v1/pessoa-fisica/cart-class/{pf_id}/
 
 Payload:
 (empty)
