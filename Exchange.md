@@ -361,7 +361,9 @@ Retorno:
             "bairro_cod": 6505,
             "cidade_cod": 4347,
             "end_class": "C",
-            "end_obs": "A casa de mãe"
+            "end_obs": "A casa da Vó",
+            "end_cidade": "Cuiabá",
+            "end_bairro": "BOSQUE DA SAÚDE"
           },
           {
             "cep": "53040125",
@@ -372,7 +374,9 @@ Retorno:
             "bairro_cod": 7239,
             "cidade_cod": 5362,
             "end_class": "C",
-            "end_obs": "A casa de mãe"
+            "end_obs": "A casa de mãe",
+            "end_cidade": "Olinda",
+            "end_bairro": "Casa Caiada"
           }
         ],
         "document_data": [
