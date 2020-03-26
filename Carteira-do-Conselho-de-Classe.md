@@ -34,7 +34,6 @@ Payload:
 {
    "pf_id": "",
    "pf_cart_class_tipo": "CRM",
-   "pf_cart": "123123XX",
    "pf_cart_class": "",
    "pf_cart_class_emissao": "2020-01-01",
    "pf_cart_class_validade": "2025-01-01",
