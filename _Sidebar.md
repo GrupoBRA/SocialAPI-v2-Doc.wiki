@@ -171,27 +171,27 @@
   * [Alterando um contrato](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/CTC-Contratos#alterando-um-contrato-de-uma-ctc)
   * [Removendo um contrato](https://github.com/BRAConsultoria/SocialAPI-v2-Doc/wiki/CTC-Contratos#removendo-um-contrato-de-uma-ctc)
 
-* Reservista
+### Reservista
    
   * [Obtendo a reservista](https://github.com/GrupoBRA/SocialAPI-v2-Doc/wiki/Certificado-de-Reservista#obtendo-a-reservista)
   * [Inserindo uma reservista](https://github.com/GrupoBRA/SocialAPI-v2-Doc/wiki/Certificado-de-Reservista#inserindo-a-reservista)
   * [Alterando uma reservista](https://github.com/GrupoBRA/SocialAPI-v2-Doc/wiki/Certificado-de-Reservista#alterando-a-reservista)
   * [Removendo a reservista](https://github.com/GrupoBRA/SocialAPI-v2-Doc/wiki/Certificado-de-Reservista#removendo-a-reservista)
 
-* Cursos
+### Cursos
 
   * [Obtendo os cursos](https://github.com/GrupoBRA/SocialAPI-v2-Doc/wiki/Gradua%C3%A7%C3%B5es-da-pessoa-f%C3%ADsica#obtendo-os-cursos-de-uma-pessoa-f%C3%ADsica)
   * [Inserindo um curso](https://github.com/GrupoBRA/SocialAPI-v2-Doc/wiki/Gradua%C3%A7%C3%B5es-da-pessoa-f%C3%ADsica#inserindo-um-curso)
   * [Removendo um curso](https://github.com/GrupoBRA/SocialAPI-v2-Doc/wiki/Gradua%C3%A7%C3%B5es-da-pessoa-f%C3%ADsica#removendo-um-curso) 
 
-* Certidão de Nascimento Casamento
+### Certidão de Nascimento Casamento
 
   * [Obtendo certidão](https://github.com/GrupoBRA/SocialAPI-v2-Doc/wiki/Certid%C3%A3o-de-Nascimento-Casamento#obtendo-uma-certid%C3%A3o-de-casamentonascimento)
   * [Inserindo certidão](https://github.com/GrupoBRA/SocialAPI-v2-Doc/wiki/Certid%C3%A3o-de-Nascimento-Casamento#inserindo-uma-certid%C3%A3o-de-casamentonascimento)
   * [Alterando certidão](https://github.com/GrupoBRA/SocialAPI-v2-Doc/wiki/Certid%C3%A3o-de-Nascimento-Casamento#put-v1pessoa-fisicacertpf_id)
   * [Removendo certidão](https://github.com/GrupoBRA/SocialAPI-v2-Doc/wiki/Certid%C3%A3o-de-Nascimento-Casamento#removendo-uma-certid%C3%A3o-de-casamentonascimento)
 
-* Carteira do Conselho de Classe
+### Carteira do Conselho de Classe
 
   * [Obtendo carteira de classe](https://github.com/GrupoBRA/SocialAPI-v2-Doc/wiki/Carteira-do-Conselho-de-Classe#obtendo-a-carteira-do-conselho-de-classe)
   * [Inserindo carteira de classe](https://github.com/GrupoBRA/SocialAPI-v2-Doc/wiki/Carteira-do-Conselho-de-Classe#inserindo-a-carteira-do-conselho-de-classe)
