@@ -301,6 +301,7 @@ Retorno:
         "document_count": 25,
         "telefones": [
           {
+            "tel_id": "{id}",
             "tipo": "F",
             "dddi": 55,
             "ddd": 32,
@@ -312,6 +313,7 @@ Retorno:
             "tel_obs": "ligar pela manhã"
           },
           {
+            "tel_id": "{id}",
             "tipo": "M",
             "dddi": 55,
             "ddd": 32,
@@ -323,6 +325,7 @@ Retorno:
             "tel_obs": "ligar pela manhã"
           },
           {
+            "tel_id": "{id}",
             "tipo": "M",
             "dddi": 55,
             "ddd": 14,
@@ -336,16 +339,19 @@ Retorno:
         ],
         "emails": [
           {
+            "email_id": "{id}",
             "email": "erwerwe@SDFSD.SDF",
             "verif": 0,
             "email_class": "P"
           },
           {
+            "email_id": "{id}",
             "email": "fdfgdfgdf@sdsdf.ds",
             "verif": 0,
             "email_class": "P"
           },
           {
+            "email_id": "{id}",
             "email": "asdsa@asdsa.sad",
             "verif": 0,
             "email_class": "P"
@@ -353,6 +359,7 @@ Retorno:
         ],
         "enderecos": [
           {
+            "end_id": "{id}",
             "cep": "78050198",
             "tipo_logradouro": "RUA",
             "logradouro": "1º de Maio",
@@ -366,6 +373,7 @@ Retorno:
             "end_bairro": "BOSQUE DA SAÚDE"
           },
           {
+            "end_id": "{id}",
             "cep": "53040125",
             "tipo_logradouro": "RUA",
             "logradouro": "Governador Carlos de Lima Cavalcante",
