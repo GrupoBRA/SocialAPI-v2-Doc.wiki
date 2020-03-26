@@ -369,6 +369,7 @@ Retorno:
             "cidade_cod": 4347,
             "end_class": "C",
             "end_obs": "A casa da Vó",
+            "end_uf": "MT",
             "end_cidade": "Cuiabá",
             "end_bairro": "BOSQUE DA SAÚDE"
           },
@@ -383,6 +384,7 @@ Retorno:
             "cidade_cod": 5362,
             "end_class": "C",
             "end_obs": "A casa de mãe",
+            "end_uf": "PE",
             "end_cidade": "Olinda",
             "end_bairro": "Casa Caiada"
           }
