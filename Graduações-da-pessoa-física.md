@@ -13,7 +13,7 @@ Retorno:
       "SocialAPI": [
          {
 	    "curso_id":"{id}",
-	    "pf_cruso_grau": "G",
+	    "pf_curso_grau": "G",
 	    "pf_curso_situacao": "C",
 	    "pf_curso": "Contabilidade Duvidosa",
 	    "pf_curso_ano_conclusao": 2020,
@@ -40,7 +40,7 @@ Payload:
 ```Javascript
 {
    "pf_id":"{id}",
-   "pf_cruso_grau": "G", // G = Graduação, PG = Pós-Graduação/Especialização, M = Mestrado, D = Doutorado, PD = Pós-Doutorado
+   "pf_curso_grau": "G", // G = Graduação, PG = Pós-Graduação/Especialização, M = Mestrado, D = Doutorado, PD = Pós-Doutorado
    "pf_curso_situacao": "C", // C = Concluído, CS = Cursando, A = Abandonado
    "pf_curso": "Medicina Alternativa",
    "pf_curso_ano_conclusao": 2020,
