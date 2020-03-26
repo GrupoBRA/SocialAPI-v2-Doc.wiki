@@ -184,6 +184,20 @@
   * [Inserindo um curso](https://github.com/GrupoBRA/SocialAPI-v2-Doc/wiki/Gradua%C3%A7%C3%B5es-da-pessoa-f%C3%ADsica#inserindo-um-curso)
   * [Removendo um curso](https://github.com/GrupoBRA/SocialAPI-v2-Doc/wiki/Gradua%C3%A7%C3%B5es-da-pessoa-f%C3%ADsica#removendo-um-curso) 
 
+* Certidão de Nascimento Casamento
+
+  * [Obtendo certidão](https://github.com/GrupoBRA/SocialAPI-v2-Doc/wiki/Certid%C3%A3o-de-Nascimento-Casamento#obtendo-uma-certid%C3%A3o-de-casamentonascimento)
+  * [Inserindo certidão](https://github.com/GrupoBRA/SocialAPI-v2-Doc/wiki/Certid%C3%A3o-de-Nascimento-Casamento#inserindo-uma-certid%C3%A3o-de-casamentonascimento)
+  * [Alterando certidão](https://github.com/GrupoBRA/SocialAPI-v2-Doc/wiki/Certid%C3%A3o-de-Nascimento-Casamento#put-v1pessoa-fisicacertpf_id)
+  * [Removendo certidão](https://github.com/GrupoBRA/SocialAPI-v2-Doc/wiki/Certid%C3%A3o-de-Nascimento-Casamento#removendo-uma-certid%C3%A3o-de-casamentonascimento)
+
+* Carteira do Conselho de Classe
+
+  * [Obtendo carteira de classe](https://github.com/GrupoBRA/SocialAPI-v2-Doc/wiki/Carteira-do-Conselho-de-Classe#obtendo-a-carteira-do-conselho-de-classe)
+  * [Inserindo carteira de classe](https://github.com/GrupoBRA/SocialAPI-v2-Doc/wiki/Carteira-do-Conselho-de-Classe#inserindo-a-carteira-do-conselho-de-classe)
+  * [Alterando carteira de classe](https://github.com/GrupoBRA/SocialAPI-v2-Doc/wiki/Carteira-do-Conselho-de-Classe#alterando-a-carteira-do-conselho-de-classe)
+  * [Removendo carteira de classe](https://github.com/GrupoBRA/SocialAPI-v2-Doc/wiki/Carteira-do-Conselho-de-Classe#removendo-a-carteira-do-conselho-de-classe)
+
 ### Remoção de Documentos
 
 * [Remoção de Documentos](https://github.com/GrupoBRA/SocialAPI-v2-Doc/wiki/Removendo-Documentos)
