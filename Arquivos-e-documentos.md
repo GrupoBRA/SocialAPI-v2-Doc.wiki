@@ -162,4 +162,6 @@ Retorno:
 - d1pnsj -> Termo de Curatela
 - btvl1j -> Laudo Médico
 - un8jiv -> Comprovante de Dependência Econômica
+- ebdf70 -> Portaria de posse
+- d06f17 -> Portaria de concessão de beneficio
 - wxgu4d -> Outros
