@@ -69,7 +69,6 @@ Payload:
 
 ```Javascript
 {
-   "pf_ctc_id":"{pf_ctc_id}",
    "pf_id":"{pf_id}",
    "pf_ctc_contr_inicio":"2001-01-01",
    "pf_ctc_contr_term":"2001-12-31",
