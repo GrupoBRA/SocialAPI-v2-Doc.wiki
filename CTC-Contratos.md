@@ -12,6 +12,7 @@ Retorno:
          "current":[
             {
                "pf_ctc_contr_id":"{id}",
+               "pf_ctc_contr_nulo": false,
                "pf_ctc_contr_inicio":"2001-01-01",
                "pf_ctc_contr_term":"2001-12-31",
                "pf_ctc_contr_dias_desc":19,
@@ -30,6 +31,7 @@ Retorno:
             },
             {
                "pf_ctc_contr_id":"{id}",
+               "pf_ctc_contr_nulo": false,
                "pf_ctc_contr_inicio":"2001-01-01",
                "pf_ctc_contr_term":"2001-12-31",
                "pf_ctc_contr_dias_desc":19,
@@ -70,6 +72,7 @@ Payload:
 ```Javascript
 {
    "pf_id":"{pf_id}",
+   "pf_ctc_contr_nulo": false,
    "pf_ctc_contr_inicio":"2001-01-01",
    "pf_ctc_contr_term":"2001-12-31",
    "pf_ctc_contr_dias_desc":19,
@@ -101,6 +104,7 @@ Payload:
 
 ```Javascript
 {
+   "pf_ctc_contr_nulo": false,
    "pf_ctc_contr_inicio":"2001-01-01",
    "pf_ctc_contr_term":"2001-12-31",
    "pf_ctc_contr_dias_desc":19,
