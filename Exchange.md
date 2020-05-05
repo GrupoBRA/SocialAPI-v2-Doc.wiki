@@ -825,6 +825,7 @@ Retorno:
               "ctc_emissao": "2001-01-01",
               "periodos": [
                 {
+                  "ctc_contr_nulo": "N",
                   "ctc_contr_inicio": "2000-01-01",
                   "ctc_contr_term": "2000-12-31",
                   "ctc_contr_dias_desc": 0,
