@@ -13,6 +13,7 @@ Retorno:
             {
                "pf_ctc_contr_id":"{id}",
                "pf_ctc_contr_nulo": "S",
+               "pf_ctc_contr_nulo_motivo": "S",
                "pf_ctc_contr_inicio":"2001-01-01",
                "pf_ctc_contr_term":"2001-12-31",
                "pf_ctc_contr_dias_desc":19,
@@ -32,6 +33,7 @@ Retorno:
             {
                "pf_ctc_contr_id":"{id}",
                "pf_ctc_contr_nulo": "S",
+               "pf_ctc_contr_nulo_motivo": "LS",
                "pf_ctc_contr_inicio":"2001-01-01",
                "pf_ctc_contr_term":"2001-12-31",
                "pf_ctc_contr_dias_desc":19,
@@ -72,7 +74,8 @@ Payload:
 ```Javascript
 {
    "pf_id":"{pf_id}",
-   "pf_ctc_contr_nulo": "S",
+   "pf_ctc_contr_nulo": "S", // F = Faltas, L = Licenças, LS = Licença sem vencimentos, S = Suspensões, D = Disponibilidade, O = Outros
+   "pf_ctc_contr_nulo_motivo": "S",
    "pf_ctc_contr_inicio":"2001-01-01",
    "pf_ctc_contr_term":"2001-12-31",
    "pf_ctc_contr_dias_desc":19,
