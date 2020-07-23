@@ -66,7 +66,7 @@ Retorna o token do usuário, com o campo superUsuario="U", indicando login de us
 
     * _Caso contrário, retornar status code 403;_
 
-3. Verificar se o cadastro retornado no item anterior está no dominio do orgão/entidade informado no paylaod;
+3. Enviar uma requisição para [este-endpoint](https://github.com/GrupoBRA/playbook/blob/master/re-captch-verify-token.md#post-httpswwwgooglecomrecaptchaapisiteverify) utilizando o valor do campo "response-token" do payload para verificar se este é válido;
 
     * _Caso contrário, retornar status code 401;_
 
@@ -94,7 +94,7 @@ Body:
     "nascimento": "2000-12-31"
     "oid": "{oid}"
     "oeid": "{oeid}",
-    "response": "{re-captch-response-token}"
+    "response-token": "{re-captch-response-token}"
 }
 ```
 
