@@ -24,7 +24,7 @@ Retorna as informações de contato de uma pessoa, os emails e telefones, censur
 
 5. Retornar todos os emails e telefones cadastrados para o usuário, sem filtrar por oid:
 
-    * _Caso o usuário não possua emails e telefones, retornar 405;_
+    * _Caso o usuário não possua emails e telefones, retornar 417;_
 
 Header:
 > Authorization: Bearer {JWT}  //token de aplicação
