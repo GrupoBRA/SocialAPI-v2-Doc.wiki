@@ -19,7 +19,8 @@ Retorna as informações de contato de uma pessoa, os emails e telefones, censur
 
 4. Consultar neste [endpoint](https://github.com/GrupoBRA/RecadAPI-v2-Doc/wiki/Higienize-Segurado#obtendo-o-status-de-auto-recadastramento-de-um-segurado) as matrículas do usuário no órgão informado no payload.
     * _Caso tenha matrícula de ativo ou pensionista, seguir para o próximo passo._
-    * _Caso tenha informado um pensionario ou não exista matrícula para o usuário, retornar status code 412._
+    * _Caso tenha informado um instituidor, retornar status code 405._
+    * _Caso tenha informado um usuário sem matriculas, retornar status code 412._
 
 5. Retornar todos os emails e telefones cadastrados para o usuário, sem filtrar por oid:
 
