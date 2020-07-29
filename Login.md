@@ -1,7 +1,7 @@
 
 Endpoints usados na aplicação de votação
 
-### POST: /v1/poll/person/contact/
+### POST: /v1/person/login/contact/
 
 Retorna as informações de contato de uma pessoa, os emails e telefones, censurados
 
@@ -13,13 +13,17 @@ Retorna as informações de contato de uma pessoa, os emails e telefones, censur
 
     * _Caso contrário, retornar status code 403;_
 
-3. Enviar uma requisição para [este-endpoint](https://github.com/GrupoBRA/playbook/blob/master/re-captch-verify-token.md#post-httpswwwgooglecomrecaptchaapisiteverify) utilizando o valor do campo "response-token" do payload para verificar se o captcha é válido;
+3. Enviar uma requisição para [este-endpoint](https://github.com/GrupoBRA/Rh-Doc/wiki/Servidor#post-v1servidorexchange) utilizando o valor do campo "response-token" do payload para verificar se o captcha é válido;
 
     * _Caso contrário, retornar status code 401;_
 
-4. Retornar todos os emails e telefones cadastrados para o usuário, sem filtrar por oid:
+4. Consultar neste [endpoint](https://github.com/GrupoBRA/RecadAPI-v2-Doc/wiki/Higienize-Segurado#obtendo-o-status-de-auto-recadastramento-de-um-segurado) as matrículas do usuário no órgão informado no payload.
+    * _Caso tenha matrícula de ativo ou pensionista, seguir para o próximo passo._
+    * _Caso tenha informado um pensionario ou não exista matrícula para o usuário, retornar status code 412._
 
-    * _Caso o usuário não possua emails e telefones, retornar lista vazia;_
+5. Retornar todos os emails e telefones cadastrados para o usuário, sem filtrar por oid:
+
+    * _Caso o usuário não possua emails e telefones, retornar 405;_
 
 Header:
 > Authorization: Bearer {JWT}  //token de aplicação
@@ -29,6 +33,8 @@ Body:
 {
     "cpf": "123.456.789.10",
     "nascimento": "2000-12-31",
+    "oid": "{oid}",
+    "oeid": "{oeid}"
     "response-token": "{re-captch-response-token}"
 }
 ```
@@ -40,15 +46,25 @@ Resposta:
     "data": {
         "SocialAPI": {
             "pf_id": "{snow_flake}",
-            "phones": ["081*****7151"],
-            "emails": ["***dre@bracon***"]
+            "phones": [
+              {
+                "phone": "081*****7151",
+                "phone_id": "{snow_flake}"
+              }
+            ],
+            "emails": [
+              {
+                "email": "***dre@bracon***",
+                "email_id": "{snow_flake}" 
+              }
+            ]
         }
     }
 }
 ```
-> 200 | 400 | 401 | 403 | 404
+> 200 | 400 | 401 | 403 | 404 | 405 | 412
 
-### POST /v1/poll/email/send-code/
+### POST /v1/person/login/email/send-code/
 
 Envia para o email o código para acessar a aplicação
 
@@ -60,7 +76,7 @@ Envia para o email o código para acessar a aplicação
 
     * _Caso contrário, retornar status code 405;_
 
-3. Adicionar na collection [Recovery Code](https://github.com/GrupoBRA/AccountAPI-v2-Doc/wiki/Email-Recovery-Code) um novo documento com as informações do email e código gerado;
+3. Adicionar na collection [Recovery Code](https://github.com/GrupoBRA/SocialAPI-v2-Doc/wiki/Collection#recoverycode) um novo documento com as informações do email e código gerado;
 
 4. Enviar para o email o código de acesso a aplicação;
 
@@ -78,7 +94,7 @@ Body:
 Resposta:
 > 200 | 404 | 405 
 
-### POST /v1/poll/phone/send-code/
+### POST /v1/person/login/phone/send-code/
 
 Envia para o celular o código para acessar a aplicação
 
@@ -90,7 +106,7 @@ Envia para o celular o código para acessar a aplicação
 
     * _Caso contrário, retornar status code 405;_
 
-3. Adicionar na collection [Recovery Code](https://github.com/GrupoBRA/AccountAPI-v2-Doc/wiki/Email-Recovery-Code) um novo documento com as informações do celular e código gerado;
+3. Adicionar na collection [Recovery Code](https://github.com/GrupoBRA/SocialAPI-v2-Doc/wiki/Collection#recoverycode) um novo documento com as informações do celular e código gerado;
 
 4. Enviar para o celular o código de acesso a aplicação;
 
@@ -108,11 +124,11 @@ Body:
 Resposta:
 > 200 | 404 | 405 
 
-### POST: /v1/poll/person/login/
+### POST: /v1/person/login/
 
 Retorna o token do usuário, com o campo superUsuario="U", indicando login de usuário segurado e status="limited", token limitado
 
-1.  Verificar se existe na collection  [Recovery Code](https://github.com/GrupoBRA/AccountAPI-v2-Doc/wiki/Email-Recovery-Code)  um documento com o pf_id referente ao informado no payload, retornar o ultimo código ativo referente ao pf_id.
+1.  Verificar se existe na collection  [Recovery Code](https://github.com/GrupoBRA/SocialAPI-v2-Doc/wiki/Collection#recoverycode)  um documento com o pf_id referente ao informado no payload, retornar o ultimo código ativo referente ao pf_id.
     
     *_Caso não encontrado, retornar status code 404;_
     
@@ -128,13 +144,13 @@ Retorna o token do usuário, com o campo superUsuario="U", indicando login de us
 
     * _Caso contrário, retornar status code 406;_
 
-5. Adicionar na collection [Recovery Code](https://github.com/GrupoBRA/AccountAPI-v2-Doc/wiki/Email-Recovery-Code) o atributo "used" com a hora de acesso deste endpoint;
+5. Adicionar na collection [Recovery Code](https://github.com/GrupoBRA/SocialAPI-v2-Doc/wiki/Collection#recoverycode) o atributo "used" com a hora de acesso deste endpoint;
 
-6. Consultar neste [endpoint](https://github.com/GrupoBRA/RecadAPI-v2-Doc/wiki/Higienize-Segurado#obtendo-o-status-de-auto-recadastramento-de-um-segurado) as matrículas do usuário no órgão informado no payload.
+6. Consultar neste [endpoint](https://github.com/GrupoBRA/Rh-Doc/wiki/Servidor#post-v1servidorexchange) as matrículas do usuário no órgão informado no payload.
     * _Caso tenha matrícula de ativo ou pensionista, seguir para o próximo passo._
     * _Caso tenha informado um pensionario ou não exista matrícula para o usuário, retornar status code 417._
 
-7. Retornar token de usuário com validade de 1 hora
+7. Retornar token de usuário com validade de 15 minutos e status="limited"
     
 Header:
 > Authorization: Bearer {JWT}  //token de aplicação
