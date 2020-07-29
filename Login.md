@@ -34,7 +34,7 @@ Body:
     "cpf": "123.456.789.10",
     "nascimento": "2000-12-31",
     "oid": "{oid}",
-    "oeid": "{oeid}"
+    "oeid": "{oeid}",
     "response-token": "{re-captch-response-token}"
 }
 ```
@@ -159,8 +159,8 @@ Body:
 ```Javascript
 {
     "pf_id": "{snow_flake}",
-    "code": "123456"
-    "oid": "{oid}"
+    "code": "123456",
+    "oid": "{oid}",
     "oeid": "{oeid}"
 }
 ```
