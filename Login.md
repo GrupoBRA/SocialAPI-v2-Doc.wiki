@@ -77,7 +77,7 @@ Envia para o email o código para acessar a aplicação
 
     * _Caso contrário, retornar status code 405;_
 
-3. Adicionar na collection [Recovery Code](https://github.com/GrupoBRA/SocialAPI-v2-Doc/wiki/Collection#recoverycode) um novo documento com as informações do email e código gerado;
+3. Adicionar na collection [Verification Code](https://github.com/GrupoBRA/SocialAPI-v2-Doc/wiki/Collection#verificationcode) um novo documento com as informações do email e código gerado;
 
 4. Enviar para o email o código de acesso a aplicação;
 
@@ -107,7 +107,7 @@ Envia para o celular o código para acessar a aplicação
 
     * _Caso contrário, retornar status code 405;_
 
-3. Adicionar na collection [Recovery Code](https://github.com/GrupoBRA/SocialAPI-v2-Doc/wiki/Collection#recoverycode) um novo documento com as informações do celular e código gerado;
+3. Adicionar na collection [Verification Code](https://github.com/GrupoBRA/SocialAPI-v2-Doc/wiki/Collection#verificationcode) um novo documento com as informações do celular e código gerado;
 
 4. Enviar para o celular o código de acesso a aplicação;
 
@@ -129,7 +129,7 @@ Resposta:
 
 Retorna o token do usuário, com o campo superUsuario="U", indicando login de usuário segurado e status="limited", token limitado
 
-1.  Verificar se existe na collection  [Recovery Code](https://github.com/GrupoBRA/SocialAPI-v2-Doc/wiki/Collection#recoverycode)  um documento com o pf_id referente ao informado no payload, retornar o ultimo código ativo referente ao pf_id.
+1.  Verificar se existe na collection  [Verification Code](https://github.com/GrupoBRA/SocialAPI-v2-Doc/wiki/Collection#verificationcode)  um documento com o pf_id referente ao informado no payload, retornar o ultimo código ativo referente ao pf_id.
     
     *_Caso não encontrado, retornar status code 404;_
     
@@ -145,7 +145,7 @@ Retorna o token do usuário, com o campo superUsuario="U", indicando login de us
 
     * _Caso contrário, retornar status code 406;_
 
-5. Adicionar na collection [Recovery Code](https://github.com/GrupoBRA/SocialAPI-v2-Doc/wiki/Collection#recoverycode) o atributo "used" com a hora de acesso deste endpoint;
+5. Adicionar na collection [Verification Code](https://github.com/GrupoBRA/SocialAPI-v2-Doc/wiki/Collection#verificationcode) o atributo "used" com a hora de acesso deste endpoint;
 
 6. Consultar neste [endpoint](https://github.com/GrupoBRA/Rh-Doc/wiki/Servidor#post-v1servidorexchange) as matrículas do usuário no órgão informado no payload.
     * _Caso tenha matrícula de ativo ou pensionista, seguir para o próximo passo._
