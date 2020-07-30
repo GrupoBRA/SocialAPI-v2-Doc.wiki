@@ -140,18 +140,22 @@ Retorna o token do usuário, com o campo superUsuario="U", indicando login de us
 3. Verificar se o código informado no payload não foi expirado;
 
    *_Caso contrário, retornar status code 412;_
+
+4. Verificar se o código informado no payload já foi validado anteriormente;
+
+   *_Caso verdade, retornar status code 409;_
    
-4. Verificar se na RH existe ao menos um registro de matrícula(servidor_id) vinculado ao pf_id retornado no item anterior;
+5. Verificar se na RH existe ao menos um registro de matrícula(servidor_id) vinculado ao pf_id retornado no item anterior;
 
     * _Caso contrário, retornar status code 406;_
 
-5. Adicionar na collection [Verification Code](https://github.com/GrupoBRA/SocialAPI-v2-Doc/wiki/Collection#verificationcode) o atributo "used" com a hora de acesso deste endpoint;
+6. Adicionar na collection [Verification Code](https://github.com/GrupoBRA/SocialAPI-v2-Doc/wiki/Collection#verificationcode) o atributo "used" com a hora de acesso deste endpoint;
 
-6. Consultar neste [endpoint](https://github.com/GrupoBRA/Rh-Doc/wiki/Servidor#post-v1servidorexchange) as matrículas do usuário no órgão informado no payload.
+7. Consultar neste [endpoint](https://github.com/GrupoBRA/Rh-Doc/wiki/Servidor#post-v1servidorexchange) as matrículas do usuário no órgão informado no payload.
     * _Caso tenha matrícula de ativo ou pensionista, seguir para o próximo passo._
     * _Caso tenha informado um pensionario ou não exista matrícula para o usuário, retornar status code 417._
 
-7. Retornar token de usuário com validade de 15 minutos e status="limited"
+8. Retornar token de usuário com validade de 15 minutos e status="limited"
     
 Header:
 > Authorization: Bearer {JWT}  //token de aplicação
@@ -178,4 +182,4 @@ Resposta:
     }
 }
 ```
-> 200 | 400 | 401 | 403 | 404 | 405| 412 | 417
+> 200 | 400 | 401 | 403 | 404 | 405 | 409 | 412 | 417
