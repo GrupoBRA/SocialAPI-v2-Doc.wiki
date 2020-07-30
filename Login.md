@@ -161,6 +161,7 @@ Body:
 {
     "pf_id": "{snow_flake}",
     "code": "123456",
+    "resource_id": "{snow_flake}"  // email_id ou cellphone_id
     "oid": "{oid}",
     "oeid": "{oeid}"
 }
