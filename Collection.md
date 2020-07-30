@@ -1,4 +1,4 @@
-## RecoveryCode
+## VerificationCode
 Conterá dados usados para gerar e validar códigos por email ou celular
 
 ```Javascript
