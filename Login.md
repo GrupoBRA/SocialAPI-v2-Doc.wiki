@@ -95,7 +95,7 @@ Body:
 Resposta:
 > 200 | 404 | 405 
 
-### POST /v1/person/login/phone/send-code/
+### POST /v1/person/login/cellphone/send-code/
 
 Envia para o celular o código para acessar a aplicação
 
@@ -118,7 +118,7 @@ Body:
 ```Javascript
 {
     "pf_id": "{snow_flake}",
-    "phone_id": "{snow_flake}"
+    "cellphone_id": "{snow_flake}"
 }
 ```
 
