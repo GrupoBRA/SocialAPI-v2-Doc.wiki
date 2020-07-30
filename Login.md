@@ -5,17 +5,17 @@ Endpoints usados na aplicação de votação
 
 Retorna as informações de contato de uma pessoa, os emails e telefones, censurados
 
-1. Verificar se existe na tabela "pf_cpf" um documento com a chave "pf_cpf" equivalente ao "cpf" presente no payload desta requisição.
+1. Enviar uma requisição para [este-endpoint](https://github.com/GrupoBRA/Rh-Doc/wiki/Servidor#post-v1servidorexchange) utilizando o valor do campo "response-token" do payload para verificar se o captcha é válido;
+
+    * _Caso contrário, retornar status code 401;_
+
+2. Verificar se existe na tabela "pf_cpf" um documento com a chave "pf_cpf" equivalente ao "cpf" presente no payload desta requisição.
 
     * _Caso não exista, retornar status code 404;_
 
-2. Consultar se a data de nascimento do cadastro retornado no item anterior é equivalente a informada no payload;
+3. Consultar se a data de nascimento do cadastro retornado no item anterior é equivalente a informada no payload;
 
     * _Caso contrário, retornar status code 403;_
-
-3. Enviar uma requisição para [este-endpoint](https://github.com/GrupoBRA/Rh-Doc/wiki/Servidor#post-v1servidorexchange) utilizando o valor do campo "response-token" do payload para verificar se o captcha é válido;
-
-    * _Caso contrário, retornar status code 401;_
 
 4. Consultar neste [endpoint](https://github.com/GrupoBRA/RecadAPI-v2-Doc/wiki/Higienize-Segurado#obtendo-o-status-de-auto-recadastramento-de-um-segurado) as matrículas do usuário no órgão informado no payload.
     * _Caso tenha matrícula de ativo ou pensionista, seguir para o próximo passo._
