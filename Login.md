@@ -47,16 +47,16 @@ Resposta:
     "data": {
         "SocialAPI": {
             "pf_id": "{snow_flake}",
-            "phones": [
-              {
-                "phone": "081*****7151",
-                "phone_id": "{snow_flake}"
-              }
-            ],
             "emails": [
               {
                 "email": "***dre@bracon***",
                 "email_id": "{snow_flake}" 
+              }
+            ],
+            "phones": [
+              {
+                "phone": "081*****7151",
+                "phone_id": "{snow_flake}"
               }
             ]
         }
