@@ -55,8 +55,8 @@ Resposta:
             ],
             "cellphones": [
               {
-                "phone": "081*****7151",
-                "phone_id": "{snow_flake}"
+                "cellphones": "081*****7151",
+                "cellphones_id": "{snow_flake}"
               }
             ]
         }
