@@ -129,7 +129,7 @@ Resposta:
 
 Retorna o token do usuário, com o campo superUsuario="U", indicando login de usuário segurado e status="limited", token limitado
 
-1.  Verificar se existe na collection  [Verification Code](https://github.com/GrupoBRA/SocialAPI-v2-Doc/wiki/Collection#verificationcode)  um documento com o pf_id referente ao informado no payload, retornar o ultimo código ativo referente ao pf_id.
+1.  Verificar se existe na collection  [Verification Code](https://github.com/GrupoBRA/SocialAPI-v2-Doc/wiki/Collection#verificationcode)  um documento com o pf_id e o resource_id referente ao informado no payload.
     
     *_Caso não encontrado, retornar status code 404;_
     
