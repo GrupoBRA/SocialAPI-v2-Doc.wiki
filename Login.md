@@ -53,7 +53,7 @@ Resposta:
                 "email_id": "{snow_flake}" 
               }
             ],
-            "phones": [
+            "cellphones": [
               {
                 "phone": "081*****7151",
                 "phone_id": "{snow_flake}"
