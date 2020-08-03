@@ -22,7 +22,7 @@ Retorna as informações de contato de uma pessoa, os emails e telefones, censur
     * _Caso tenha informado um instituidor, retornar status code 405._
     * _Caso tenha informado um usuário sem matriculas, retornar status code 412._
 
-5. Retornar todos os emails e telefones cadastrados para o usuário, sem filtrar por oid:
+5. Retornar todos os emails e telefones cadastrados para o usuário, filtrando pelo oid informado no payload:
 
     * _Caso o usuário não possua emails e telefones, retornar 417;_
 
