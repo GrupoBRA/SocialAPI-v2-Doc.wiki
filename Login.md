@@ -187,7 +187,8 @@ Resposta:
 > 200 | 400 | 401 | 403 | 404 | 405 | 409 | 412 | 417
 
 
-## Challenge 
+# Challenge 
+
 Endpoints usados para certificar que o usuário está autorizado a adicionar uma forma de contanto (email ou celular)
 
 ### POST: /v1/person/login/challenge/questions/
