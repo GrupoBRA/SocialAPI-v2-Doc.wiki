@@ -1,5 +1,5 @@
 
-Endpoints usados na aplicação de votação
+Endpoints usados para efetuar login por um segurado
 
 ### POST: /v1/person/login/contact/
 
