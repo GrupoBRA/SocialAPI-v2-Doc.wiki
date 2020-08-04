@@ -155,7 +155,9 @@ Retorna o token do usuário, com o campo superUsuario="U", indicando login de us
     * _Caso tenha matrícula de ativo ou pensionista, seguir para o próximo passo._
     * _Caso tenha informado um pensionario ou não exista matrícula para o usuário, retornar status code 417._
 
-8. Retornar token de usuário com validade de 15 minutos e status="limited"
+8. Validar o email ou celular pelo resource_id informado;
+
+9. Retornar token de usuário com validade de 15 minutos e status="limited";
     
 Header:
 > Authorization: Bearer {JWT}  //token de aplicação
@@ -183,3 +185,139 @@ Resposta:
 }
 ```
 > 200 | 400 | 401 | 403 | 404 | 405 | 409 | 412 | 417
+
+
+## Challenge 
+Endpoints usados para certificar que o usuário está autorizado a adicionar uma forma de contanto (email ou celular)
+
+### POST: /v1/person/login/challenge/questions/
+
+Retorna as perguntas e opções de resposta do challenge
+
+1. Verificar se o pf_id informado é um pf_id válido;
+
+    * _Caso contrário, retornar status code 404;_
+
+2. Iniciar a captura de informações do usuário para gerar as perguntas do challenge:
+	- rg: data de emissão
+	- nome dos pais: nome do meio, ultimo nome
+	- naturalidade: cidade/UF
+	- matricula: número
+	- data ingresso
+
+3. Gerar respostas aleatórias de acordo com as perguntas;
+
+4. Concatenar os headers das perguntas e assinar com um HMAC;
+
+5. Retornar um objeto com as perguntas e respostas e a assinatura dos headers das perguntas;
+
+Header:
+> Authorization: Bearer {JWT}  //token de aplicação
+
+Body:
+```Javascript
+{
+    "pf_id": "{snowflake_id}",
+    "oid": "{oid}",
+    "oeid": "{oeid}"
+}
+```
+
+Resposta:
+```Javascript
+{
+  "success": true,
+    "data": {
+        "SocialAPI": {
+            "questions":[
+              {
+                "nome_mae_meio": [
+                  "pereira", "josefina", "da silva", "costa", "Ferreira"
+                ]
+              },
+              {
+                "rg_data_emissao": [
+                  "2010-01-01", "2012-05-10", "2013-10-20", "2015-06-15", "2008-08-01"
+                ]
+              },
+              {
+                "naturalidade": [
+                  "São Paulo - SP", "Olinda - PE", "Cuibá - MT", "Buenos Aires - PE", "Guarulhos - SP"
+                ]
+              },
+              {
+                "nome_pai_ultimo": [
+                  "Silva", "Pereira", "Costa", "Filho", "Bueno"
+                ]
+              },
+              {
+                "matricula": [
+                  "0123", "4569", "1290", "2100", "4232"
+                ]
+              }
+            ],
+            "signature": "6eaa3c39c802f58be2c88f46bef79d24893e5e7e73eaa144cafcee67ec8df8a8"
+        }
+    }
+}
+```
+> 200 | 400 | 403 | 404
+
+### POST /v1/person/login/challenge/answers/
+
+Envia a resposta do challenge
+
+1. Verificar se a assinatura informada confere com os headers das respostas;
+	- _Caso contrário, retornar 400_ 
+
+2. Verificar se existe um usuário com o pf_id informado;
+    * _Caso não encontrado, retornar status code 404;_
+ 
+3. Verificar se o celular ou email informado é válido;
+	 - _Caso contrário, retornar 406;_
+	 - _Caso seja informado celular e email, considerar apenas o celular;_
+	
+4. Verificar se o email ou celular informado já existe para outro segurado e se o mesmo já está validado;
+	 - _Caso verdadeiro, retornar status code 409;_ 
+
+5. Verificar se as respostas informadas estão corretas;
+    * _Caso contrário, retornar status code 405;_
+
+6. Adicionar o email ou celular ao segurado;
+
+7. Enviar o código de acesso a aplicação para o celular ou email informado;
+
+Header:
+> Authorization: Bearer {JWT}  //Token aplicação
+
+Body:
+```Javascript
+{
+	"pf_id": "{snow_flake}",
+    "oid": "{oid}",
+    "oeid": "{oeid}",
+    "answers": [
+	    {
+	      "nome_mae_meio":"pereira"
+	    },
+	    {
+	      "rg_data_emissao": "2010-01-01"
+	    },
+	    {
+	      "naturalidade": "São Paulo - SP"
+	    },
+	    {
+	      "nome_pai_ultimo": "Filho"
+	    },
+	    {
+	      "matricula": "2100"
+	    }
+	],
+    "cellphone": "81988776655", // ou null
+	"email": "teste@teste.com", // ou null
+	"signature": "6eaa3c39c802f58be2c88f46bef79d24893e5e7e73eaa144cafcee67ec8df8a8"
+}
+```
+
+Resposta:
+> 200 | 400 | 404 | 405 | 406 | 409 
