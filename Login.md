@@ -65,6 +65,65 @@ Resposta:
 ```
 > 200 | 400 | 401 | 403 | 404 | 405 | 412 | 417
 
+### POST: /v2/person/login/contact/
+
+Retorna as informações de contato de uma pessoa, os emails e telefones, censurados, usando apenas o CPF
+
+1. Enviar uma requisição para [este-endpoint](https://github.com/GrupoBRA/playbook/blob/master/re-captch-verify-token.md#post-httpswwwgooglecomrecaptchaapisiteverify) utilizando o valor do campo "response-token" do payload para verificar se o captcha é válido;
+
+    * _Caso contrário, retornar status code 401;_
+
+2. Verificar se existe na tabela "pf_cpf" um documento com a chave "pf_cpf" equivalente ao "cpf" presente no payload desta requisição.
+
+    * _Caso não exista, retornar status code 404;_
+
+3. Consultar neste [endpoint](https://github.com/GrupoBRA/RecadAPI-v2-Doc/wiki/Higienize-Segurado#obtendo-o-status-de-auto-recadastramento-de-um-segurado) as matrículas do usuário no órgão informado no payload.
+    * _Caso tenha matrícula de ativo ou pensionista, seguir para o próximo passo._
+    * _Caso tenha informado um instituidor, retornar status code 405._
+    * _Caso tenha informado um usuário sem matriculas, retornar status code 412._
+
+4. Retornar todos os emails e telefones cadastrados para o usuário, filtrando pelo oid informado no payload:
+
+    * _Caso o usuário não possua emails e telefones, retornar 417;_
+
+Header:
+> Authorization: Bearer {JWT}  //token de aplicação
+
+Body:
+```Javascript
+{
+    "cpf": "123.456.789.10",
+    "oid": "{oid}",
+    "oeid": "{oeid}",
+    "response-token": "{re-captch-response-token}"
+}
+```
+
+Resposta:
+```Javascript
+{
+  "success": true,
+    "data": {
+        "SocialAPI": {
+            "pf_id": "{snow_flake}",
+            "emails": [
+              {
+                "email": "***dre@bracon***",
+                "email_id": "{snow_flake}" 
+              }
+            ],
+            "cellphones": [
+              {
+                "cellphones": "081*****7151",
+                "cellphones_id": "{snow_flake}"
+              }
+            ]
+        }
+    }
+}
+```
+> 200 | 400 | 401 | 403 | 404 | 405 | 412 | 417
+
 ### POST /v1/person/login/email/send-code/
 
 Envia para o email o código para acessar a aplicação
