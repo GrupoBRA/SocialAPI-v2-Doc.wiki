@@ -5,7 +5,7 @@ Endpoints usados para efetuar login por um segurado
 
 Retorna as informações de contato de uma pessoa, os emails e telefones, censurados
 
-1. Enviar uma requisição para [este-endpoint](https://github.com/GrupoBRA/Rh-Doc/wiki/Servidor#post-v1servidorexchange) utilizando o valor do campo "response-token" do payload para verificar se o captcha é válido;
+1. Enviar uma requisição para [este-endpoint](https://github.com/GrupoBRA/playbook/blob/master/re-captch-verify-token.md#post-httpswwwgooglecomrecaptchaapisiteverify) utilizando o valor do campo "response-token" do payload para verificar se o captcha é válido;
 
     * _Caso contrário, retornar status code 401;_
 
