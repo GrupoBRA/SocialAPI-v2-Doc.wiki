@@ -379,5 +379,16 @@ Body:
 }
 ```
 
+```Javascript
+{
+  "success": true,
+  "data": {
+    "SocialAPI": {
+      "resource_id": "{cellphone_id | email_id criado}"
+    }
+  } 
+}
+```
+
 Resposta:
 > 200 | 400 | 404 | 405 | 406 | 409 
