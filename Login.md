@@ -384,7 +384,7 @@ Body:
   "success": true,
   "data": {
     "SocialAPI": {
-      "resource_id": "{cellphone_id | email_id criado}"
+      "resource_id": "{cellphone_id | email_id inserido}"
     }
   } 
 }
