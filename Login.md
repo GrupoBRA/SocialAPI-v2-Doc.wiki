@@ -24,7 +24,6 @@ Retorna as informações de contato de uma pessoa, os emails e telefones, censur
 
 5. Retornar todos os emails e telefones cadastrados para o usuário, filtrando pelo oid informado no payload:
 
-    * _Caso o usuário não possua emails e telefones, retornar 417;_
 
 Header:
 > Authorization: Bearer {JWT}  //token de aplicação
@@ -63,7 +62,7 @@ Resposta:
     }
 }
 ```
-> 200 | 400 | 401 | 403 | 404 | 405 | 412 | 417
+> 200 | 400 | 401 | 403 | 404 | 405 | 412
 
 ### POST: /v2/person/login/contact/
 
@@ -83,8 +82,6 @@ Retorna as informações de contato de uma pessoa, os emails e telefones, censur
     * _Caso tenha informado um usuário sem matriculas, retornar status code 412._
 
 4. Retornar todos os emails e telefones cadastrados para o usuário, filtrando pelo oid informado no payload:
-
-    * _Caso o usuário não possua emails e telefones, retornar 417;_
 
 Header:
 > Authorization: Bearer {JWT}  //token de aplicação
@@ -122,7 +119,7 @@ Resposta:
     }
 }
 ```
-> 200 | 400 | 401 | 403 | 404 | 405 | 412 | 417
+> 200 | 400 | 401 | 403 | 404 | 405 | 412
 
 ### POST /v1/person/login/email/send-code/
 
