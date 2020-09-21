@@ -825,6 +825,7 @@ Retorno:
               "ctc_emissao": "2001-01-01",
               "periodos": [
                 {
+                  "pf_ctc_contr_hist_id": "{snowflake-id}",
                   "ctc_contr_nulo": "N",
                   "ctc_contr_nulo_motivo": "S",
                   "ctc_contr_empregador": "ACME S/A.",
