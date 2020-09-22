@@ -76,8 +76,8 @@ Payload:
 {
    "pf_id":"{pf_id}",
    "pf_ctc_id": "{pf_ctc_id}",
-   "pf_ctc_contr_nulo": "S", // F = Faltas, L = Licenças, LS = Licença sem vencimentos, S = Suspensões, D = Disponibilidade, O = Outros
-   "pf_ctc_contr_nulo_motivo": "S",
+   "pf_ctc_contr_nulo": "S", 
+   "pf_ctc_contr_nulo_motivo": "S", // F = Faltas, L = Licenças, LS = Licença sem vencimentos, S = Suspensões, D = Disponibilidade, O = Outros
    "pf_ctc_contr_empregador": "ACME S/A",
    "pf_ctc_contr_inicio":"2001-01-01",
    "pf_ctc_contr_term":"2001-12-31",
