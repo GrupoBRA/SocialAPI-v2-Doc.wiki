@@ -86,7 +86,14 @@ Retorno:
           "pne_grau": "PCD_*",
           "raca_cor": "uzviwp",
           "nat": 4349,
-          "nac": 35
+          "nac": 35,
+          "tutor": {
+            "pf_id": "{snow_flake}",
+            "nome": "nome do tutor",
+            "nascimento": "2000-12-31",
+            "cpf": "12345678999",
+            "rg": "22312412431"
+          }
         },
         "familia": {
           "ytdld6": [
