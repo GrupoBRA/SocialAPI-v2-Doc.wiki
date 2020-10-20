@@ -13,14 +13,9 @@ Retorno:
    "success":true,
    "data":{
       "SocialAPI":{
-         "revisions":[
-            {
-               "pf_id_tutor": "{snowflake-id}",
-               "uupfid":"{uupfid}",
-               "data_hora": "YYYY-MM-DD HH:MM:SS"
-               }
-            }
-         ]
+          "pf_id_tutor": "{snowflake-id}",
+          "uupfid":"{uupfid}",
+          "data_hora": "YYYY-MM-DD HH:MM:SS"
       }
    }
 }
