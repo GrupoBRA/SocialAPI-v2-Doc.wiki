@@ -90,8 +90,9 @@ Retorno:
           "tutor": {
             "pf_id": "{snow_flake}",
             "nome": "nome do tutor",
-            "nascimento": "2000-12-31",
             "cpf": "12345678999",
+            "sexo": "m6rj36",
+            "nascimento": "2000-12-31",
             "rg": "22312412431"
           }
         },
