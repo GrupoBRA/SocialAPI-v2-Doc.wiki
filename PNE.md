@@ -80,6 +80,8 @@ Retorno:
 
 # Hashes
 
+## pne_tipo
+
 * Hash principal -> atgzyu
 * Nenhuma -> Nenhuma
 * Física -> j3viga
@@ -89,6 +91,9 @@ Retorno:
 * Múltipla -> k48ibz
 * Reabilitado -> i9s723
 * Não informado -> zjlz1t
+
+## pne_grau
+
 * LEVE -> PCD_LEVE
 * MODERADA -> PCD_MODERADA
 * GRAVE -> PCD_GRAVE
