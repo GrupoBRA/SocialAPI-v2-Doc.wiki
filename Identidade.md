@@ -140,7 +140,7 @@ Retorno:
 * Conselho Regional de Corretores de Imóveis -> CRECI
 * Conselho Regional de Economia -> CORECON
 * Conselho Regional de Enfermagem -> COREN
-* Conselho Regional de Engenharia, Arquitetura e Agronomia - CREA
+* Conselho Regional de Engenharia, Arquitetura e Agronomia -> CREA
 * Conselho Regional de Estatística -> CONRE
 * Conselho Regional de Farmácia -> CRF
 * Conselho Regional de Fisioterapia e Terapia Ocupacional -> CREFITO
