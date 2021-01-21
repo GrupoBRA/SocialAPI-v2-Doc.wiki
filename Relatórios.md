@@ -64,7 +64,8 @@ Payload:
    "categoria": [1, 2],
    "cargo": "PROFESSOR",
    "type":"servidores",
-   "fields": []
+   "fields": [],
+   "filters": []
 }
 ```
 
