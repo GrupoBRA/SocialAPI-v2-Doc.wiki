@@ -32,7 +32,7 @@ categoria, matricula, data_admissao, matricula_pensionista, lotacao, cargo, carg
 }
 ```
 
-## Opções do tipo select para o relatório dinâmico
+## Opções do tipo select para filtro no relatório dinâmico
 Com esse tipo de filtro é possivel escolher mais de uma opção
 
 #### Categoria
