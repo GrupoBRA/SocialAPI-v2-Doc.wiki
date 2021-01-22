@@ -19,15 +19,33 @@ categoria, matricula, data_admissao, matricula_pensionista, lotacao, cargo, carg
 ```Javascript 
 {
     "filters": [
-        "categoria": [1, 2, 3]  // lista - multiplas opçôes
-        "data_admissao": {"inicio": "2020-01-01", "fim": "2020-01-01"}  // data exata
-        "cargo_data_ingresso": {"inicio": "2020-01-01", "fim": "2021-01-01"}  // data intervalo
-        "matricula": {"value": "12356", "tipo": "exato"}  // texto exato
-        "nome": {"value": "andre", "tipo": "similar"}  // texto similar
-        "idade": {"value": 21, "tipo": "exato"}  // numero exato
-        "ctps_total_dias": {"value": 100, "tipo": "maior"}  // numero maior
-        "curso_conclusao": {"value": 2022, "tipo": "menor"}  // numero menor
-        "paridade": true  // boolean
+        {
+            "categoria": [1, 2, 3]  // lista - multiplas opçôes
+        },
+        {
+            "data_admissao": {"inicio": "2020-01-01", "fim": "2020-01-01"}  // data exata
+        },
+        {
+            "cargo_data_ingresso": {"inicio": "2020-01-01", "fim": "2021-01-01"}  // data intervalo
+        },
+        {
+            "matricula": {"value": "12356", "tipo": "exato"}  // texto exato
+        },
+        {
+            "nome": {"value": "andre", "tipo": "similar"}  // texto similar
+        },
+        {
+            "idade": {"value": 21, "tipo": "exato"}  // numero exato
+        },
+        {
+            "ctps_total_dias": {"value": 100, "tipo": "maior"}  // numero maior
+        },
+        {
+            "curso_conclusao": {"value": 2022, "tipo": "menor"}  // numero menor
+        },
+        {
+            "paridade": true  // boolean
+        }
     ]
 }
 ```
