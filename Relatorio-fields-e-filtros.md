@@ -23,10 +23,10 @@ categoria, matricula, data_admissao, matricula_pensionista, lotacao, cargo, carg
             "categoria": {"value": [1, 2, 3], "type": "lista"}  // lista - multiplas opçôes
         },
         {
-            "data_admissao": {"inicio": "2020-01-01", "fim": "2020-01-01", "type": "data_exata"}  // data exata
+            "data_admissao": {"value": {"inicio": "2020-01-01", "fim": "2020-01-01"}, "type": "data_exata"}  // data exata
         },
         {
-            "cargo_data_ingresso": {"inicio": "2020-01-01", "fim": "2021-01-01", "type": "data_intervalo"}  // data intervalo
+            "cargo_data_ingresso": {"value": {"inicio": "2020-01-01", "fim": "2021-01-01"}, "type": "data_intervalo"}  // data intervalo
         },
         {
             "matricula": {"value": "12356", "type": "texto_exato"}  // texto exato
