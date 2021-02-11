@@ -196,6 +196,9 @@ Com esse tipo de filtro é possivel escolher mais de uma opção
 #### endereco_uf
  Deve ser informado uma ou mais das 27 siglas dos estados
 
+#### endereco_cidade
+ Pode ser informado os nomes das cidades pesquisando na ufcidade-api
+
 #### end_classificacao
  - R -> Residencial
  - C -> Comercial
