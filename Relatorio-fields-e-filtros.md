@@ -146,7 +146,7 @@ Com esse tipo de filtro é possivel escolher mais de uma opção
  - oyultc -> Intelectual
  - k48ibz -> Múltipla
  - i9s723 -> Reabilitado
- - zjlz1t -> Não informado
+ - zjlz1t -> Outro
 
 #### pne_grau
  - PCD_LEVE -> leve
