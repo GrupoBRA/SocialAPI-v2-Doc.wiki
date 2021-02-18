@@ -13,7 +13,7 @@ categoria, matricula, data_admissao, matricula_pensionista, lotacao, cargo, carg
  - Numero exato, maior ou menor
    - numero_previdenciario, idade, curso_conclusao, ctc_contrato_dias_liquidos, ctc_contrato_dias_descontar, idade_dependente
  - Boolean
-   - paridade, ipref_saude, exposto_agente_nocivo, efetivo_magisterio, professor_superior, pne, ctc_contrato_sem_contribuicao, ctc_contrato_cargo_especial, dependente_irrf, dependente_previdenciario
+   - paridade, ipref_saude, exposto_agente_nocivo, efetivo_magisterio, professor_superior, pne, ctc_contrato_cargo_especial, dependente_irrf, dependente_previdenciario
 
 ### Exemplo de filtro
 ```Javascript 
