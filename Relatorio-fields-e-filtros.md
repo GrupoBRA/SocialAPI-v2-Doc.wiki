@@ -11,7 +11,7 @@ categoria, matricula, data_admissao, matricula_pensionista, lotacao, cargo, carg
  - Texto exato ou similar
    - matricula, matricula_pensionista, portaria, rpps_antigo, sequencial, nome, cpf, nome_social, nome_pai, nome_mae, telefone_fixo, telefone_celular, telefone_obs, email, endereco_rua, endereco_numero, endereco_complemento, endereco_cep, endereco_bairro, endereco_cidade, endereco_obs, rg_numero, titulo_numero, titulo_secao, titulo_zona, cnh_numero, cnh_obs, ppn_numero, reservista, curso_nome, certidao_numero, certidao_livro, certidao_pagina, carteira_numero, ctps_numero, ctps_serie, ctps_contrato_cnpj, ctc_numero, ctc, ctc_emitente, ctc_cnpj, ctc_contrato_cnpj, ctc_contrato_cargo, ctc_contrato_empregador, observacao_1, observao_2, dependente_observacao
  - Numero exato, maior ou menor
-   - numero_previdenciario, idade, curso_conclusao, ctps_total_dias, ctc_dias_rpps, ctc_dias_rgps, ctc_dias_publicos, ctc_dias_privados, ctc_contrato_dias_liquidos, ctc_contrato_dias_descontar, idade_dependente
+   - numero_previdenciario, idade, curso_conclusao, ctc_contrato_dias_liquidos, ctc_contrato_dias_descontar, idade_dependente
  - Boolean
    - paridade, ipref_saude, exposto_agente_nocivo, efetivo_magisterio, professor_superior, pne, ctc_contrato_sem_contribuicao, ctc_contrato_cargo_especial, dependente_irrf, dependente_previdenciario
 
