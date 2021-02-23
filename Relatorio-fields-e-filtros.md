@@ -259,11 +259,11 @@ Com esse tipo de filtro é possivel escolher mais de uma opção
  Deve ser informado os ids das cidades a serem pesquisadas
 
 #### curso_tipo
- - Graduação -> G
- - Pós-Graduação/Especialização -> PG
- - Mestrado -> M
- - Doutorado -> D
- - Pós-Doutorado -> PD
+ - G -> Graduação
+ - PG -> Pós-Graduação/Especialização
+ - M -> Mestrado
+ - D -> Doutorado
+ - PD -> Pós-Doutorado
 
 #### curso_situacao
  - C -> Concluído 
