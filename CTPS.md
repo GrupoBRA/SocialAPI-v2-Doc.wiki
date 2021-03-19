@@ -75,6 +75,16 @@ Payload:
 ```
 
 Retorno:
+```Javascript
+{
+   "success":true,
+   "data":{
+      "SocialAPI": {
+        "pf_ctps_id": "5224736318004296453"
+      }
+   }
+}
+```
 
 > Status code: 201
 
