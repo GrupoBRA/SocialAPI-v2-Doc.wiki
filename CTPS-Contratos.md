@@ -58,7 +58,7 @@ Payload:
 ```Javascript
 {
    "pf_id":"{pf_id}",
-   "pf_ctps_contr_id": "{pf_ctps_contr_id}",
+   "pf_ctps_id": "{pf_ctps_id}",
    "pf_ctps_contr_inicio":"2001-01-01",
    "pf_ctps_contr_term":"2001-12-31",
    "pf_ctps_contr_cnpj":"12658085000189",
