@@ -90,7 +90,7 @@ Body:
     "nascimento": "2000-12-31"
     "oid": "{oid}"
     "oeid": "{oeid}",
-    "response_token": "{re-captch-response-token}"
+    "response_token": "{re-captch-response-token}"  // usar o bypass "re-captch-bypass" para testar em alpha
 }
 ```
 
