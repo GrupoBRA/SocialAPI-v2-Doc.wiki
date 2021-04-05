@@ -56,7 +56,7 @@ Resposta:
 
 ### POST: /v2/pessoa-fisica/login/
 
-Retorna o token do usuário, com o campo superUsuario="U", indicando login de usuário que fará sua própria coleta de documentos, este token tem acesso a apenas alguns módulos da aplicação
+Retorna o token do usuário, com o campo superUsuario="U", indicando login de usuário que fará sua própria coleta de documentos, este token tem acesso a apenas alguns módulos da aplicação, o token tem validade de 1 hora
 
 1. Verificar se existe na tabela "pf_cpf" um documento com a chave "pf_cpf" equivalente ao "cpf" presente no payload desta requisição.
 
@@ -77,10 +77,6 @@ Retorna o token do usuário, com o campo superUsuario="U", indicando login de us
 5. Verificar se o pf_id retornado no item 2 é títular(categoria_cod 1 ou 2) ou pensionista da matrícula retornada no item 4;
 
     * _Caso contrário, retornar status code 405;_
-
-6. Consultar o status de higienização do usuário segurado neste [endpoint](https://github.com/GrupoBRA/RecadAPI-v2-Doc/wiki/Higienize-Segurado#obtendo-o-status-de-auto-recadastramento-de-um-segurado).
-    * _Caso o status seja 'released' ou não possua status, retornar [token](https://github.com/GrupoBRA/AccountAPI-v2-Doc/wiki/Token) de usuário com suas informações e validade de 1 hora._
-    * _Caso o status seja 'done' ou 'locked' retornar [token](https://github.com/GrupoBRA/AccountAPI-v2-Doc/wiki/Token) de usuário com suas informações e validade de 5 minutos._
     
 Header:
 > Authorization: Bearer {JWT}  //token de aplicação
