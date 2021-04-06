@@ -74,7 +74,7 @@ Retorna o token do usuário, com o campo superUsuario="U", indicando login de us
 
     * _Caso contrário, retornar status code 406;_
 
-5. Verificar se o pf_id retornado no item 2 é títular(categoria_cod 1 ou 2) ou pensionista da matrícula retornada no item 4;
+5. Verificar se o pf_id retornado no item 2 é títular(categoria_cod 1, 2, 5 ou 6) ou pensionista da matrícula retornada no item 4;
 
     * _Caso contrário, retornar status code 405;_
     
