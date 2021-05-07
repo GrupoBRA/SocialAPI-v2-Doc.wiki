@@ -12,7 +12,7 @@ Retorna o token do usuário, com o campo superUsuario="U", indicando login de us
 
     * _Caso contrário, retornar status code 403;_
 
-3. Verificar se o cadastro retornado no item anterior está no dominio do orgão/entidade informado no paylaod;
+3. Verificar se o cadastro retornado no item anterior está no dominio do orgão informado no paylaod;
 
     * _Caso contrário, retornar status code 401;_
 
@@ -37,7 +37,6 @@ Body:
     "cpf": "123.456.789.10",
     "nascimento": "2000-12-31"
     "oid": "{oid}"
-    "oeid": "{oeid}"
 }
 ```
 
@@ -89,7 +88,6 @@ Body:
     "cpf": "123.456.789.10",
     "nascimento": "2000-12-31"
     "oid": "{oid}"
-    "oeid": "{oeid}",
     "response_token": "{re-captch-response-token}"  // usar o bypass "re-captch-bypass" para testar em alpha
 }
 ```
@@ -146,7 +144,6 @@ Body:
     "cpf": "123.456.789.10",
     "nascimento": "2000-12-31"
     "oid": "{oid}"
-    "oeid": "{oeid}",
     "device_id": "{str}",
     "device_signature": "{str}"
 }
