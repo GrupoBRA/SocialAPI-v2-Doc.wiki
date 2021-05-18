@@ -12,6 +12,7 @@
       "pf_cert": "123123XX",
       "pf_cert_livro": "",
       "pf_cert_pagina": "",
+      "pf_cert_termo": "",
       "pf_cert_tipo": "",
       "author": {
         "oid": "{oid}",
@@ -36,6 +37,7 @@ Payload:
    "pf_cert": "123123XX",
    "pf_cert_livro": "",
    "pf_cert_pagina": "",
+   "pf_cert_termo": "",
    "pf_cert_tipo": "", // N = Nascimento, C = Casamento
    "device":{
       "id":"7df0723b4c86ab59711ea26c66642c47",
@@ -63,6 +65,7 @@ Payload:
    "pf_cert": "123123XX",
    "pf_cert_livro": "",
    "pf_cert_pagina": "",
+   "pf_cert_termo": "",
    "pf_cert_tipo": "",
    "device":{
       "id":"7df0723b4c86ab59711ea26c66642c47",
