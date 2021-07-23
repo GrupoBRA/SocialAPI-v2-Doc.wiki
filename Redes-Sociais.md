@@ -1,6 +1,6 @@
 # Obtendo as redes sociais de uma pessoa física
 
-### Endpoint: /v1/pessoa-fisica/redes-sociais/{pf_id}/
+### Endpoint: /v1/pessoa-fisica/rede-social/{pf_id}/
 
 > GET
 
