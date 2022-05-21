@@ -1,7 +1,7 @@
 
 Endpoints usados para efetuar login por um segurado
 
-### POST: /v1/person/login/contact/
+### POST /v1/person/login/contact/
 
 Retorna as informações de contato de uma pessoa, os emails e telefones, censurados
 1. Se o campo "captch-by-pass" estiver presente contendo a informação de data/hora e uma assinatura HMAC desse valor, verificar se esta assinatura foi criando utilizando o `DEVICE_SIGNATURE_SECRET` do OnyxERP e, verificar se a data/hora informada está dentro do intervalo de 6 horas para mais ou para menos em relação ao horário do server e seguir para o passo 3;
@@ -68,7 +68,7 @@ Resposta:
 ```
 > 200 | 400 | 401 | 403 | 404 | 405 | 412
 
-### POST: /v2/person/login/contact/
+### POST /v2/person/login/contact/
 
 Retorna as informações de contato de uma pessoa, os emails e telefones, censurados, usando apenas o CPF
 
@@ -185,7 +185,7 @@ Body:
 Resposta:
 > 200 | 404 | 405 
 
-### POST: /v1/person/login/
+### POST /v1/person/login/
 
 Retorna o token do usuário, com o campo superUsuario="U", indicando login de usuário segurado e status="limited", token limitado
 
@@ -251,7 +251,7 @@ Resposta:
 
 Endpoints usados para certificar que o usuário está autorizado a adicionar uma forma de contanto (email ou celular)
 
-### POST: /v1/person/login/challenge/questions/
+### POST /v1/person/login/challenge/questions/
 
 Retorna as perguntas e opções de resposta do challenge
 
@@ -402,3 +402,96 @@ Body:
 
 Resposta:
 > 200 | 400 | 404 | 405 | 406 | 409 
+
+
+## User Domain
+
+### GET /v1/person/login/user-domain/
+
+Retorna as entidades nas quais o usuário-segurado está cadastrado e possui matrícula de servidor(ativo e/ou inativo) e/ou pensionista.
+
+1. Verificar na RhAPI em quais órgãos o servidor possui matrícula(s);
+
+2. Retornar os órgãos nos quais foram encontradas matrículas para este servidor, conforme o exemplo abaixo;
+
+
+Header:
+> Authorizarion: Bearer {JWT}
+ 
+Resposta:
+
+```Javascript
+{
+  "success": true,
+  "data": {
+    "SocialAPI": [
+      {
+        "oid": "4bf8e55d68d7fc622fa89b63d91570",
+        "label": "Guarulhos/SP",
+        "entidades": [
+          {
+            "oeid": "3893661735371a3c49cfee472e1699",
+            "label": "IPREF",
+            "tipo": "RPPS" //Prefeitura|Câmara|RPPS
+          }
+        ]
+      },
+      {
+        "oid": "9f9d3826d823bcc6dfb0d6fa038469",
+        "label": "Mafra/SC",
+        "entidades": [
+          {
+            "oeid": "e184da3009889c2a5c59006a04976f",
+            "label": "RPPS",
+            "tipo": "RPPS" //Prefeitura|Câmara|RPPS
+          }
+        ]
+      }
+    ]
+  }
+}
+```
+> 200 | 403 | 404
+
+
+## Trocando de entidade
+
+### PATCH /v1/user-domain/change/
+
+Troca a entidade do usuário, gerando um novo token
+
+1. Verificar se na collection "usuario" no array "orgao_entity" existe a entidade informada no payload.
+
+    * _Caso não exista, retornar status code 404;_
+
+2. Verificar se a entidade informada no payload encontra-se ativa para o uusário;
+
+    * _Caso contrário, retornar status code 405;_
+
+3. Retornar o token do usuário com as novas informações.
+
+Header:
+> Authorization: Bearer {JWT}
+
+> Content-Checksum: SHA1{payload}
+
+Body:
+```Javascript
+{
+    "oid": "{oid}",
+    "oeid": "{oeid}"
+}
+```
+
+Resposta:
+```Javascript
+{
+    "success": true,
+    "data": {
+        "AccountAPI": {
+            "access_token": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE1NjUxODg1OTEsImlzcyI6Ik9ueXhwcmV2IiwiZXhwIjoxNTY1MjMxNzkxLCJuYmYiOjE1NjUxODg1OTAsImRhdGEiOnsiYXBwIjp7ImFwaUlkIjoiMjJlNmVjYjVhZGFhIiwiYXBwQ29kIjozMiwiYXBwT3NDb2QiOjEsIm5hbWUiOiJGb3BhZyIsImFwaWtleSI6IjIyZTZlY2I1YWRhYSIsInNlY3VyaXR5IjoiSSIsImxhdW5jaGVySWdub3JlIjoiTiIsImNhY2hlIjoiSSIsInZlcnNpb24iOiIxLjAuMCJ9LCJ1c2VyIjp7InBmQ29kIjo5OTksInVzdWFyaW9Db2QiOjI1Niwib3JnYW9Db2QiOjEsIm9yZ2FvRW50aWRhZGVDb2QiOjEsInByaXZDb2QiOjE1LCJzdXBlclVzdWFyaW8iOiJTIiwibm9tZSI6IkFORFJFIFBFUkVJUkEgTEVJVEUiLCJ1dWlkIjoiZDQ2MTIwZDRlMTk1ZjJjNWE3ZGFkN2JkYjhmYTYwIiwibG9naW4iOiIwNDYyMTQ2NTM3NiIsImZvdG8iOiJodHRwczpcL1wvc3RvcmFnZS1hbHBoYTIub255eGVycC5jb20uYnJcLzJmNGJjZGJlM2I3Yjg3NzZkZjU5NDUxZmEzNDk1Yi5wbmciLCJjZWx1bGFyIjpudWxsLCJlbWFpbCI6bnVsbCwidXNlci1sZW5ndGgiOjgsInBmaWQiOiI1MDE0OTA4NjE3ODc2NjgwNzU1Iiwib2lkIjoiNTA4YjM4NjdmOTFmYTBlMzNjYmI1ODkyYjY0NDNjIiwib2VpZCI6IjYxNTNlYWM5MGQzOTI3ZjVmYWE5MWViYzM2YWRiOCIsImZ1c29Ib3JhcmlvIjoiLTMiLCJtb2VkYSI6ImJyYXppbGlhbl9yZWFsIiwiaWRpb21hIjoicHQtYnIiLCJkYXRhIjoiYnJhemlsaWFuX2RhdGVfZm9ybWF0IiwibGF1bmNoZXIiOiJfYmxhbmsifX19.yu1p6e-rdaQSejprBNjRiv8a-5P8Ko3acIGMefxjbbM"
+        }
+    }
+}
+```
+> 200 | 400 | 404 | 405 | 406
