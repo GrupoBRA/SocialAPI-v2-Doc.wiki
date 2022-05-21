@@ -55,17 +55,9 @@ Resposta
   "success": true,
   "data": {
     "SocialAPI": [
-      {
-        "message_id": "{snowflake-id}",
-        "pf_id": "5405255321377019675",
-        "oid": "{snowflake-id}",
-        "oeid": "{snowflake-id}",
-        "title": "Boas vindas!",
-        "body": "Olá, seja bem-vindo ao App OnyxERP® ;)",
-        "read": false,
-        "uupfid": "{snowflake-id}",
-        "data_hora": "YYYY-MM-DD HH:mm:ss"
-      }
+      "{message_id}",
+      "{message_id}",
+      "{message_id}"
     ]
   }
 }
