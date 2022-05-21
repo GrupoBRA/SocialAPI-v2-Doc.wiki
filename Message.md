@@ -1,0 +1,18 @@
+Collection utilizada para armazenar as mensagens a serem exibidas no app do OnyxERP®.
+
+```JSON
+{
+  "_id": "ObjectID()",
+  "pf_id": "5405255321377019675",
+  "title": "",
+  "body": "",
+  "read": true,
+  "status": [
+    {
+      "active": true,
+      "uupfid": "{snowflake-id}",
+      "data_hora": "YYYY-MM-DD HH:mm:ss"
+    }
+  ]
+}
+```
