@@ -4,25 +4,28 @@ Endpoints usados para efetuar login por um segurado
 ### POST: /v1/person/login/contact/
 
 Retorna as informações de contato de uma pessoa, os emails e telefones, censurados
-
-1. Enviar uma requisição para [este-endpoint](https://github.com/GrupoBRA/playbook/blob/master/re-captch-verify-token.md#post-httpswwwgooglecomrecaptchaapisiteverify) utilizando o valor do campo "response-token" do payload para verificar se o captcha é válido;
+1. Se o campo "captch-by-pass" estiver presente contendo a informação de data/hora e uma assinatura HMAC desse valor, verificar se esta assinatura foi criando utilizando o `DEVICE_SIGNATURE_SECRET` do OnyxERP e, verificar se a data/hora informada está dentro do intervalo de 6 horas para mais ou para menos em relação ao horário do server e seguir para o passo 3;
 
     * _Caso contrário, retornar status code 401;_
 
-2. Verificar se existe na tabela "pf_cpf" um documento com a chave "pf_cpf" equivalente ao "cpf" presente no payload desta requisição.
+2. Enviar uma requisição para [este-endpoint](https://github.com/GrupoBRA/playbook/blob/master/re-captch-verify-token.md#post-httpswwwgooglecomrecaptchaapisiteverify) utilizando o valor do campo "response-token" do payload para verificar se o captcha é válido;
+
+    * _Caso contrário, retornar status code 401;_
+
+3. Verificar se existe na tabela "pf_cpf" um documento com a chave "pf_cpf" equivalente ao "cpf" presente no payload desta requisição.
 
     * _Caso não exista, retornar status code 404;_
 
-3. Consultar se a data de nascimento do cadastro retornado no item anterior é equivalente a informada no payload;
+4. Consultar se a data de nascimento do cadastro retornado no item anterior é equivalente a informada no payload;
 
     * _Caso contrário, retornar status code 403;_
 
-4. Consultar neste [endpoint](https://github.com/GrupoBRA/RecadAPI-v2-Doc/wiki/Higienize-Segurado#obtendo-o-status-de-auto-recadastramento-de-um-segurado) as matrículas do usuário no órgão informado no payload.
+5. Consultar neste [endpoint](https://github.com/GrupoBRA/RecadAPI-v2-Doc/wiki/Higienize-Segurado#obtendo-o-status-de-auto-recadastramento-de-um-segurado) as matrículas do usuário no órgão informado no payload.
     * _Caso tenha matrícula de ativo ou pensionista, seguir para o próximo passo._
     * _Caso tenha informado um instituidor, retornar status code 405._
     * _Caso tenha informado um usuário sem matriculas, retornar status code 412._
 
-5. Retornar todos os emails e telefones cadastrados para o usuário, filtrando pelo oid informado no payload:
+6. Retornar todos os emails e telefones cadastrados para o usuário, filtrando pelo oid informado no payload:
 
 
 Header:
@@ -35,7 +38,8 @@ Body:
     "nascimento": "2000-12-31",
     "oid": "{oid}",
     "oeid": "{oeid}",
-    "response-token": "{re-captch-response-token}"
+    "response-token": "{re-captch-response-token}",
+    "captch-by-pass": "2022-01-01_00:00:01-2bb18b40266e498c6009b6ca54f9c838ee8fc0f53b5cccc02340be835a8fbb05"
 }
 ```
 
