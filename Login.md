@@ -259,18 +259,22 @@ Retorna as perguntas e opções de resposta do challenge
 
     * _Caso contrário, retornar status code 404;_
 
-2. Iniciar a captura de informações do usuário para gerar as perguntas do challenge:
+2. Verificar se o usuário não está com bloqueio temporário e/ou permanente no challenge vigente;
+
+    * _Caso contrário, retornar status code 405;_
+
+3. Iniciar a captura de informações do usuário para gerar as perguntas do challenge:
 	- rg: data de emissão
 	- nome dos pais: nome do meio, ultimo nome
 	- naturalidade: cidade/UF
 	- matricula: número
 	- data ingresso
 
-3. Gerar respostas aleatórias de acordo com as perguntas;
+4. Gerar respostas aleatórias de acordo com as perguntas;
 
-4. Concatenar os headers das perguntas e assinar com um HMAC;
+5. Concatenar os headers das perguntas e assinar com um HMAC;
 
-5. Retornar um objeto com as perguntas e respostas e a assinatura dos headers das perguntas;
+6. Retornar um objeto com as perguntas e respostas e a assinatura dos headers das perguntas;
 
 Header:
 > Authorization: Bearer {JWT}  //token de aplicação
@@ -328,25 +332,30 @@ Resposta:
 
 Envia a resposta do challenge
 
-1. Verificar se a assinatura informada confere com os headers das respostas;
+1. Verificar se o usuário não está com bloqueio temporário e/ou permanente no challenge vigente;
+
+    * _Caso contrário, retornar status code 412;_
+
+2. Verificar se a assinatura informada confere com os headers das respostas;
 	- _Caso contrário, retornar 400_ 
 
-2. Verificar se existe um usuário com o pf_id informado;
+3. Verificar se existe um usuário com o pf_id informado;
     * _Caso não encontrado, retornar status code 404;_
  
-3. Verificar se o celular ou email informado é válido;
+4. Verificar se o celular ou email informado é válido;
 	 - _Caso contrário, retornar 406;_
 	 - _Caso seja informado celular e email, considerar apenas o celular;_
 	
-4. Verificar se o email ou celular informado já existe para outro segurado e se o mesmo já está validado;
+5. Verificar se o email ou celular informado já existe para outro segurado e se o mesmo já está validado;
 	 - _Caso verdadeiro, retornar status code 409;_ 
 
-5. Verificar se as respostas informadas estão corretas;
+6. Verificar se as respostas informadas estão corretas;
     * _Caso contrário, retornar status code 405;_
+    * _Aplicar bloqueio temporário no challenge com duração exponencial em relação ao número de tentativas incorretas;_
 
-6. Adicionar o email ou celular ao segurado;
+7. Adicionar o email ou celular ao segurado;
 
-7. Enviar o código de acesso a aplicação para o celular ou email informado;
+8. Enviar o código de acesso a aplicação para o celular ou email informado;
 
 Header:
 > Authorization: Bearer {JWT}  //Token aplicação
