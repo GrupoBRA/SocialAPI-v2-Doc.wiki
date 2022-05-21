@@ -2,7 +2,8 @@ Collection utilizada para armazenar as mensagens a serem exibidas no app do Onyx
 
 ```JSON
 {
-  "_id": "{snowflake-id}",
+  "_id": "ObjectID()",
+  "message_id": "{snowflake-id}",
   "pf_id": "5405255321377019675",
   "oid": "{snowflake-id}",
   "oeid": "{snowflake-id}",
