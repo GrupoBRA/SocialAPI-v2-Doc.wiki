@@ -23,6 +23,7 @@ Resposta
         "pf_id": "5405255321377019675",
         "oid": "{snowflake-id}",
         "oeid": "{snowflake-id}",
+        "type": "PERICIA_MEDICA",
         "title": "Boas vindas!",
         "body": "Olá, seja bem-vindo ao App OnyxERP® ;)",
         "read": false,
