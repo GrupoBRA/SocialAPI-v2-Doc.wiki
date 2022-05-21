@@ -471,7 +471,6 @@ Troca a entidade do usuário, gerando um novo token
 Header:
 > Authorization: Bearer {JWT}
 
-> Content-Checksum: SHA1{payload}
 
 Body:
 ```Javascript
