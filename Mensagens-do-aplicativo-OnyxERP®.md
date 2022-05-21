@@ -23,7 +23,9 @@ Resposta
         "oeid": "{snowflake-id}",
         "title": "Boas vindas!",
         "body": "Olá, seja bem-vindo ao App OnyxERP® ;)",
-        "read": false
+        "read": false,
+        "uupfid": "{snowflake-id}",
+        "data_hora": "YYYY-MM-DD HH:mm:ss"
       }
     ]
   }
