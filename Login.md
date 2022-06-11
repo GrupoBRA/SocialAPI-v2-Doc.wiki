@@ -430,6 +430,9 @@ Resposta:
         "label": "Guarulhos/SP",
         "entidades": [
           {
+            "matricula": "4940",
+            "categoria": "EFETIVO",
+            "servidor_id": "{snowflake-id}",
             "oeid": "3893661735371a3c49cfee472e1699",
             "label": "IPREF",
             "tipo": "RPPS" //Prefeitura|Câmara|RPPS
@@ -441,6 +444,9 @@ Resposta:
         "label": "Mafra/SC",
         "entidades": [
           {
+            "matricula": "4940",
+            "categoria": "EFETIVO",
+            "servidor_id": "{snowflake-id}",
             "oeid": "e184da3009889c2a5c59006a04976f",
             "label": "RPPS",
             "tipo": "RPPS" //Prefeitura|Câmara|RPPS
