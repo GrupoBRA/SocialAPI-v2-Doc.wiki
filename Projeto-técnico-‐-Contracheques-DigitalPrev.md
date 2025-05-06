@@ -169,7 +169,7 @@ Resposta:
     ],
     "nao_encontrados": [
       // Páginas onde nenhum CPF pôde ser extraído ou com CPF que não foram encontrados na base do OnyxERP®
-      10, 15, 20
+      15, 10
     ]
   }
 }
