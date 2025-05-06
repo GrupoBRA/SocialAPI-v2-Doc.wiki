@@ -38,22 +38,21 @@ Criar as seguintes tabelas no banco da Social para a indexação dos arquivos ex
 | oeid          | VARCHAR(35)        | INDEX                                |
 | mes           | TINYINT            | NOT NULL                             |
 | ano           | SMALLINT           | NOT NULL                             |
-| arquivo       | VARCHAR(255)       | NOT NULL                             
-|
-| arquivo_hash  | VARCHAR(64)       | NOT NULL / UNIQUE                             
+| arquivo       | VARCHAR(255)       | NOT NULL                             |
+| arquivo_hash  | VARCHAR(64)        | NOT NULL / UNIQUE                    |
 | raw_data      | TEXT               | NULLABLE / DEFAULT NULL              |
 | status        | ENUM('A','V','R')  | NOT NULL / DEFAULT('A')              |
 | uupfid        | VARCHAR(35)        | NOT NULL                             |
 | data_hora     | DATETIME           | NOT NULL                             |
 
 ### Registro(`contracheque_registro`)
-| Column                  | Type         | Constraints                                     
+| Column                   | Type         | Constraints                                     
 |--------------------------|--------------|--------------------------------------|
-| id                       | INTEGER      | PRIMARY KEY |
-| pf_id                    | VARCHAR(35)  | INDEX |
-| pagina                   | TINYINT(3)   | NOT NULL |
-| arquivo                  | VARCHAR(255) | NOT NULL | 
-| data_hora                | DATETIME     | NOT NULL |
+| id                       | INTEGER      | PRIMARY KEY                          |
+| pf_id                    | VARCHAR(35)  | INDEX                                |
+| pagina                   | TINYINT(3)   | NOT NULL                             |
+| arquivo                  | VARCHAR(255) | NOT NULL                             | 
+| data_hora                | DATETIME     | NOT NULL                             |
 | contracheque_arquivo_id  | INTEGER      | FOREIGN KEY(`contracheque_arquivo`)  |
 
 
@@ -89,18 +88,18 @@ Utilizando os dados do token do usuário ou o `{oid}` na QueryString da URL, exe
 Resposta:
 ```JSON
 {
-	"mais_resultados": true,
-	"resultados": [
-		{
-			"mes": 01,
-			"ano": 2025,
-			"contracheques": 100,
-			"segurados": 90, // 10 segurados estão em 2 páginas distintatas, logo: 2 contracheques
-			"status": "A",
-			"uupdif": "5403600818138761067",
-			"data_hora": "2025-01-01 00:00:01"
-		}
-	]
+  "mais_resultados": true,
+  "resultados": [
+    {
+      "mes": 1,
+      "ano": 2025,
+      "contracheques": 100,
+      "segurados": 90, // 10 segurados estão em 2 páginas distintatas, logo: 2 contracheques
+      "status": "A",
+      "uupdif": "5403600818138761067",
+      "data_hora": "2025-01-01 00:00:01"
+    }
+  ]
 }
 ```
 Status:
@@ -114,15 +113,15 @@ Após aplicar as verificações de propriedade, listar os dados do registro com 
 Resposta:
 ```JSON
 {
-	"id": 999,
-	"oid": "XYZ",
-	"oeid": "ZYX",
-	"mes": 01,
-	"ano": 2025,
-	"arquivo_url": "https://storage3.onyxerp.com.br/fopag/{arquivo_hash}",
-	"raw_data": {}, // Dados da extração executada mapeando os CPF para as páginas do PDF
-	"uupdif": "5403600818138761067",
-	"data_hora": "2025-01-01 00:00:01"
+  "id": 999,
+  "oid": "XYZ",
+  "oeid": "ZYX",
+  "mes": 1,
+  "ano": 2025,
+  "arquivo_url": "https://storage3.onyxerp.com.br/fopag/{arquivo_hash}",
+  "raw_data": {}, // Dados da extração executada mapeando os CPF para as páginas do PDF
+  "uupdif": "5403600818138761067",
+  "data_hora": "2025-01-01 00:00:01"
 }
 ```
 Status:
@@ -141,10 +140,10 @@ O processo se dará da seguinte forma:
 Request:
 ```JSON
 {
-	"oid": "XYZ",
-	"oeid": "ZYX",
-	"mes": 1,
-	"ano": 2025,
+  "oid": "XYZ",
+  "oeid": "ZYX",
+  "mes": 1,
+  "ano": 2025
 }
 ```
 Multi-part form: (file)
@@ -152,28 +151,27 @@ Multi-part form: (file)
 Resposta:
 ```JSON
 {
-	"id": 999,
-	"oid": "XYZ",
-	"oeid": "ZYX",
-	"mes": 1,
-	"ano": 2025,
-	"uupdif": "5403600818138761067",
-	"data_hora": "2025-01-01 00:00:01"
-	"status": "A", // Aguardando validação
-	"arquivo_url": "https://storage3.onyxerp.com.br/fopag/{arquivo_hash}",
-	"raw_data": {// Dados da extração executada mapeando os CPFs para as páginas do PDF
-		"encontrados": [
-			{
-				"pf_id": "6435183219272900584",
-				"pagina": 10 // Página onde o contracheque deste segurado foi encontrado
-			}
-		],
-		"nao_encontrados": [
-			// Páginas onde nenhum CPF pôde ser extraído ou com CPF que não foram encontrados na base do OnyxERP®
-			15,
-			10
-		]
-	}
+  "id": 999,
+  "oid": "XYZ",
+  "oeid": "ZYX",
+  "mes": 1,
+  "ano": 2025,
+  "uupdif": "5403600818138761067",
+  "data_hora": "2025-01-01 00:00:01",
+  "status": "A", // Aguardando validação
+  "arquivo_url": "https://storage3.onyxerp.com.br/fopag/{arquivo_hash}",
+  "raw_data": {// Dados da extração executada mapeando os CPFs para as páginas do PDF
+    "encontrados": [
+      {
+        "pf_id": "6435183219272900584",
+        "pagina": 10 // Página onde o contracheque deste segurado foi encontrado
+      }
+    ],
+    "nao_encontrados": [
+      // Páginas onde nenhum CPF pôde ser extraído ou com CPF que não foram encontrados na base do OnyxERP®
+      10, 15, 20
+    ]
+  }
 }
 ```
 Status:
@@ -182,14 +180,14 @@ Status:
 Error 409 - Arquivo já processado:
 ```JSON
 {
-	"id": 999,
-	"oid": "XYZ",
-	"oeid": "ZYX",
-	"mes": 1,
-	"ano": 2025,
-	"status": "V",
-	"uupdif": "5403600818138761067",
-	"data_hora": "2025-01-01 00:00:01"
+  "id": 999,
+  "oid": "XYZ",
+  "oeid": "ZYX",
+  "mes": 1,
+  "ano": 2025,
+  "status": "V",
+  "uupdif": "5403600818138761067",
+  "data_hora": "2025-01-01 00:00:01"
 }
 ```
 
@@ -202,18 +200,11 @@ Se o `status` for alterado de "A"(Aguardando) para`V`(Validado), os registros do
 Request: 
 ```JSON
 {
-	"oid": "XYZ",
-	"oeid": "ZYX",
-	"mes": 1,
-	"ano": 2025,
-	"status": "A|V|R",  // Aguardando | Validado | Rejeitado
-}
-```
-Multi-part form: (file)
-Resposta:
-```JSON
-{
-	"encontrados": [
+  "oid": "XYZ",
+  "oeid": "ZYX",
+  "mes": 1,
+  "ano": 2025,
+  "status": "A|V|R",  // Aguardando | Validado | Rejeitado
 }
 ```
 Status:
@@ -222,14 +213,14 @@ Status:
 Em caso de conflito com oid/oeid/mes/ano, retornar o seguinte JSON com status 409
 ```JSON
 {
-	"id": 999,
-	"oid": "XYZ",
-	"oeid": "ZYX",
-	"mes": 1,
-	"ano": 2025,
-	"status": "V",
-	"uupdif": "5403600818138761067",
-	"data_hora": "2025-01-01 00:00:01"
+  "id": 999,
+  "oid": "XYZ",
+  "oeid": "ZYX",
+  "mes": 1,
+  "ano": 2025,
+  "status": "V",
+  "uupdif": "5403600818138761067",
+  "data_hora": "2025-01-01 00:00:01"
 }
 ```
 Status:
@@ -245,15 +236,15 @@ Se o arquivo não existir mais no storage, ele deverá ser gerado novamente a pa
 Resposta:
 ```JSON
 {
-	"resultados": [
-		{
-			"id": 999,
-			"contracheque_arquivo_id": 999,
-			"mes": 01,
-			"ano": 2025,
-			"arquivo_url": "https://storage3.onyxerp.com.br/fopag/{arquivo_hash}"
-		}
-	]
+  "resultados": [
+    {
+      "id": 999,
+      "contracheque_arquivo_id": 999,
+      "mes": 1,
+      "ano": 2025,
+      "arquivo_url": "https://storage3.onyxerp.com.br/fopag/{arquivo_hash}"
+    }
+  ]
 }
 ```
 Status:
@@ -271,8 +262,8 @@ Os seguintes filtros serão usados:
 
 A tabela com os registros sera composta pelas seguintes colunas:
 
-|\#   | Entidade     | Competência   | Registros | Segurados | Status |
-|-----|--------------|---------------|-----------|-------------|------|
+|\#   | Entidade     | Competência   | Registros | Segurados | Status          |
+|-----|--------------|---------------|-----------|-------------|---------------|
 | 999 | IPREV        | 02/2025       | 100       | 90          | Em análise    |
 | 998 | IPREV        | 01/2025       | 100       | 90          | Validado      |
 
