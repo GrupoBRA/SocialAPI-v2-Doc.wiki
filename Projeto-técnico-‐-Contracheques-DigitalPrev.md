@@ -1,8 +1,8 @@
 # Objetivo
-Criar ferramenta que possibilite o pessoal do Grupo BRA fazer upload de arquivo PDF contendo os contracheques de segurados da folha do Instituto e disponibilizar para visualização e download pelos titulares através do aplicativo móvel DigitalPrev®.
+Criar ferramenta, no ambiente OnyxPrev®, que possibilite realizar upload de arquivo PDF contendo os contracheques de segurados da folha do Instituto e disponibilizar para visualização e download pelos titulares através do aplicativo móvel DigitalPrev®.
 
 # Especificações
-O usuário deverá selecionar o Órgão para o qual o arquivo será importado, validar as informações extraídas e indexadas pela aplicação e confirmar a importação e disponibilização imediata dos dados aos segurados através do aplicativo.
+O usuário deverá selecionar o Órgão e período para o qual o arquivo será importado, validar as informações extraídas e indexadas pela aplicação e confirmar a importação e disponibilização imediata dos dados aos segurados, daquele órgão, através do aplicativo móvel DigitalPrev®.
 
 ### Arquivo
 Para que seja possível uma extração dos dados com precisão, o arquivo de contracheques a ser processado deverá atender às seguintes características:
@@ -19,8 +19,7 @@ Ao submeter o arquivo para indexação dos contracheques por segurado, a aplica�
  - Arquivo PDF contendo somente o contracheque deste segurado(CPF)
 
 ### Disponibilização
-
-Uma nova tela deverá ser criada para visualização e download do contracheque pelo titular, com as seguintes características:
+Uma nova tela deverá ser criada no aplicativo móvel DigitalPrev®, para visualização e download do contracheque pelo titular, com as seguintes características:
 - Seletor de Mês e Ano para visualização, com as opções de competência disponíveis para o segurado
 - Visualizador do arquivo em tela
 - Botão para download do arquivo
@@ -28,7 +27,7 @@ Uma nova tela deverá ser criada para visualização e download do contracheque 
 # Infra
 
 ## Banco de Dados
-Criar as seguintes tabelas no banco da Social para a indexação dos arquivos extraídos com CPF e competência.
+Criar as seguintes tabelas no banco de dados da Social para a indexação dos arquivos extraídos com CPF e competência.
 
 ### Contracheques(`contracheque_arquivo`)
 | Column        | Type               | Constraints                          |
@@ -55,10 +54,7 @@ Criar as seguintes tabelas no banco da Social para a indexação dos arquivos ex
 | data_hora                | DATETIME     | NOT NULL                             |
 | contracheque_arquivo_id  | INTEGER      | FOREIGN KEY(`contracheque_arquivo`)  |
 
-
-#### Indexes
-`contracheque_arquivo`
-
+#### Indexes(`contracheque_arquivo`)
 | **Nome** | **Coluna** |
 |--------------------------------|-----------------------|
 | `idx_arquivo_oid` | `oid` |
@@ -77,7 +73,7 @@ Criar as seguintes tabelas no banco da Social para a indexação dos arquivos ex
 | `idx_registro_pf_id_arquivo_id` | `pf_id, contracheque_arquivo_id` |
 
 ## Endpoints
-Para dar suporte a tela administrativa a ser utilizada pelos agentes da BRA e as novas telas do aplicativo DigitalPrev, serão criados os seguintes endpoints:
+Para dar suporte a tela administrativa a ser utilizada pelos agentes da BRA e as novas telas do aplicativo DigitalPrev®, serão criados os seguintes endpoints:
 
 
 1. Listar todos os arquivos processados para um determinado Órgão/Entidade independente do status
@@ -301,5 +297,5 @@ Ainda nesta tela o usuário poderá alterar as seguintes informações do proces
 
 Caso ao salvar o endpoint retorne status 409, um modal será exibido ao usuário com as informações do processamento com o qual este está conflitando com um link para o usuário acessá-lo caso queira conferir.
 
-### DigitalPrev
+### DigitalPrev®
 Seguir o modelo da tela "Contribuições" já existente no aplicativo, onde o usuário seleciona um Exercício e nas opções para as quais existirem registros um novo seletor deverá ser exibido com as opções de meses com registros disponíveis para download, ao selecionar uma visualização do arquivo será exibida no próprio aplicativo e com a opção uma de download. 
