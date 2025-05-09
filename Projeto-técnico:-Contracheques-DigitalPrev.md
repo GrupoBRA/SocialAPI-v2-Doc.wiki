@@ -87,6 +87,8 @@ Resposta:
   "mais_resultados": true,
   "resultados": [
     {
+      "oid":  "XYZ",
+      "oeid":  "ZYX",
       "mes": 1,
       "ano": 2025,
       "contracheques": 100,
