@@ -87,6 +87,7 @@ Resposta:
   "mais_resultados": true,
   "resultados": [
     {
+      "id":  999,
       "oid":  "XYZ",
       "oeid":  "ZYX",
       "mes": 1,
