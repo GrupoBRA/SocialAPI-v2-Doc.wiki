@@ -117,6 +117,7 @@ Resposta:
   "oeid": "ZYX",
   "mes": 1,
   "ano": 2025,
+  "status": "A",
   "arquivo_url": "https://storage3.onyxerp.com.br/fopag/{arquivo_hash}",
   "raw_data": {}, // Dados da extração executada mapeando os CPF para as páginas do PDF
   "uupdif": "5403600818138761067",
