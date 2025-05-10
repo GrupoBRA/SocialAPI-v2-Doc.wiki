@@ -84,7 +84,7 @@ Utilizando os dados do token do usuário ou o `{oid}` na QueryString da URL, exe
 Resposta:
 ```JSON
 {
-  "mais_resultados": true,
+  "paginas": 10,
   "resultados": [
     {
       "id":  999,
