@@ -91,40 +91,43 @@ Resposta:
   "total": 10,
   "processamentos": [
     {
-	  "id": 999,
+      "id": 999,
       "file_id": "071cc69d4f9753d05469b3de230d33.jpg",
-      "type: "dhar00",
+      "type": "dhar00",
       "classificacao": "identidade",
       "status": "C",
       "texto_bruto": "...94910159-1...",
       "uupfid": "5403600818138761067",
-      "data_hora": "2025-01-01 00:00:01"
+      "data_hora": "2025-01-01 00:00:01",
       "resultados": [
-	    {
-			"id": 1999,
-			"campo": "registro_geral",
-			"valor": "94910159-1",
-			"precisao": 0.9994201,
-			"posicao_texto_bruto": [365, 375],
-			"coordenadas_pagina": [
-				{
-					"x": 0.8527778,
-					"y": 0.37109375
-				},
-				{
-					"x": 0.89444447,
-					"y": 0.37109375
-				},
-				{
-					"x": 0.89444447,
-					"y": 0.38046876
-				},
-				{
-					"x": 0.8527778,
-					"y": 0.38046876
-				}
-			]
-		}
+        {
+          "id": 1999,
+          "campo": "registro_geral",
+          "valor": "94910159-1",
+          "precisao": 0.9994201,
+          "posicao_texto_bruto": [
+            365,
+            375
+          ],
+          "coordenadas_pagina": [
+            {
+              "x": 0.8527778,
+              "y": 0.37109375
+            },
+            {
+              "x": 0.89444447,
+              "y": 0.37109375
+            },
+            {
+              "x": 0.89444447,
+              "y": 0.38046876
+            },
+            {
+              "x": 0.8527778,
+              "y": 0.38046876
+            }
+          ]
+        }
       ],
     }
   ]
@@ -145,33 +148,33 @@ Adiciona um documento à fila de processamento para extração das informações
 Request payload:
 ```
 {
-	"file_id": "071cc69d4f9753d05469b3de230d33.jpg",
-	"classificacao": "identidade"
+  "file_id": "071cc69d4f9753d05469b3de230d33.jpg",
+  "classificacao": "identidade"
 }
 ```
 Resposta(Sucesso):
 ```
 {
-	"id": 999,
-	"status": "A",
-    "uupfid": "5403600818138761067",
-    "data_hora": "2025-01-01 00:00:01"
+  "id": 999,
+  "status": "A",
+  "uupfid": "5403600818138761067",
+  "data_hora": "2025-01-01 00:00:01"
 }
 ```
-Resposta(duplicado):
+Resposta(Duplicado):
 ```
 {
-	"id": 999,
-	"file_id": "071cc69d4f9753d05469b3de230d33.jpg",
-	"type: "dhar00",
-	"classificacao": "identidade",
-	"status": "C",
-	"texto_bruto": "...94910159-1...",
-	"uupfid": "5403600818138761067",
-	"data_hora": "2025-01-01 00:00:01"
-	"resultados": [
-		// Conforme o exemplo no endpoint GET /v2/document/{pf_id}/ ...
-	]
+  "id": 999,
+  "file_id": "071cc69d4f9753d05469b3de230d33.jpg",
+  "type": "dhar00",
+  "classificacao": "identidade",
+  "status": "C",
+  "texto_bruto": "...94910159-1...",
+  "uupfid": "5403600818138761067",
+  "data_hora": "2025-01-01 00:00:01",
+  "resultados": [
+    // Conforme o exemplo no endpoint GET /v2/document/{pf_id}/ ...
+  ]
 }
 ```
 Status-codes:
@@ -181,17 +184,17 @@ Lista o status de um processamento submetido à fila
 Resposta:
 ```
 {
-	"id": 999,
-	"file_id": "071cc69d4f9753d05469b3de230d33.jpg",
-	"type: "dhar00",
-	"classificacao": "identidade",
-	"status": "C",
-	"texto_bruto": "...94910159-1...",
-	"uupfid": "5403600818138761067",
-	"data_hora": "2025-01-01 00:00:01"
-	"resultados": [
-		// Conforme o exemplo no endpoint GET /v2/document/{pf_id}/ ...
-	]
+  "id": 999,
+  "file_id": "071cc69d4f9753d05469b3de230d33.jpg",
+  "type": "dhar00",
+  "classificacao": "identidade",
+  "status": "C",
+  "texto_bruto": "...94910159-1...",
+  "uupfid": "5403600818138761067",
+  "data_hora": "2025-01-01 00:00:01",
+  "resultados": [
+    // Conforme o exemplo no endpoint GET /v2/document/{pf_id}/ ...
+  ]
 }
 ```
 
@@ -200,9 +203,9 @@ Registro o feedback do usuário acerca de um processamento já concluído.
 Request payload:
 ```
 {
-	"feedback": 1 | 0,
-	"comentario": "...",
-	"resultado_processamento_id": 9999 // Caso o feedback esteja vinculado a um campo específico.
+  "feedback": 1 | 0,
+  "comentario": "...",
+  "resultado_processamento_id": 9999 // Caso o feedback esteja vinculado a um campo específico.
 }
 ```
 ## Queue
