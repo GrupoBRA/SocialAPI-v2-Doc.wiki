@@ -148,8 +148,9 @@ Adiciona um documento à fila de processamento para extração das informações
 Request payload:
 ```
 {
+  "pf_id": "...",
   "file_id": "071cc69d4f9753d05469b3de230d33.jpg",
-  "classificacao": "identidade"
+  "file_type": "zmspog"
 }
 ```
 Resposta(Sucesso):
